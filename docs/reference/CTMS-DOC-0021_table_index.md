@@ -25,10 +25,10 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [core](#core): 1 page, 1 table
 - [licensing](#licensing): 4 pages, 7 tables
-- [security](#security): 4 pages, 7 tables
+- [security](#security): 5 pages, 10 tables
 - [study](#study): 4 pages, 5 tables
 
-48 tables on 37 pages.
+51 tables on 38 pages.
 
 ## 3. Tables by page
 
@@ -257,6 +257,14 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0015.2](../security/CTMS-DOC-0015_ai_dependencies.md#4-local-infrastructure-dependencies) | Local infrastructure dependencies | Local infrastructure dependencies | 4 rows, 4 columns | The local components the platform depends on (databases, vector store, model server), with the role and location of each. |
 | [0015.3](../security/CTMS-DOC-0015_ai_dependencies.md#5-external-models) | External models | External models | 3 rows, 5 columns | The hosted models the platform may call, with the use of each, the data classes permitted and the conditions that apply. |
 | [0015.4](../security/CTMS-DOC-0015_ai_dependencies.md#6-datasets-and-knowledge-sources) | Datasets and knowledge sources | Datasets and knowledge sources | 7 rows, 5 columns | The reference datasets and knowledge sources, with their data class, use and licence handling. |
+
+#### [CTMS-DOC-0046 Registration through the shared Node auth package](../security/CTMS-DOC-0046_registration.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0046.1](../security/CTMS-DOC-0046_registration.md#2-where-the-pieces-are) | Pieces of the registration function | Where the pieces are | 6 rows, 4 columns | Each piece that takes part in registration, where it lives, who owns it, and whether CTMS already has it. |
+| [0046.2](../security/CTMS-DOC-0046_registration.md#3-how-a-person-registers) | Steps of registration | How a person registers | 8 rows, 4 columns | Each step of registration, what it checks and what it writes, so that the behaviour CTMS inherits is known. |
+| [0046.3](../security/CTMS-DOC-0046_registration.md#6-how-ctms-differs-from-the-two-sites) | Differences that matter for CTMS | How CTMS differs from the two sites | 8 rows, 5 columns | Where the inherited registration behaviour does not meet what CTMS has already decided, so each gap can be settled before registration is built. |
 
 ### study
 

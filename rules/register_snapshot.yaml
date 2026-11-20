@@ -270,3 +270,9 @@ documents:
   document_type: design
   rel_path: docs/compliance
   status: ACTIVE
+- asset_no: CTMS-DOC-0046
+  channel: security
+  feature: registration
+  document_type: techspec
+  rel_path: docs/security
+  status: ACTIVE

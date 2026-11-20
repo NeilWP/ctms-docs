@@ -22,9 +22,9 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 - [compliance](#compliance): 1 page, 1 diagram
 - [compliance, external](#compliance-external): 10 pages, 10 diagrams
 - [core](#core): 1 page, 1 diagram
-- [security](#security): 1 page, 4 diagrams
+- [security](#security): 2 pages, 5 diagrams
 
-26 diagrams on 17 pages.
+27 diagrams on 18 pages.
 
 ## 3. Diagrams by page
 
@@ -150,6 +150,12 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 | [0016.2](../security/CTMS-DOC-0016_data_landscape.md#3-which-data-class-may-reach-which-destination) | Which data class may reach which destination | Which data class may reach which destination | Flowchart, 10 nodes, 7 links | Which data classes may reach local models, external models and public services, with the blocked paths marked. |
 | [0016.3](../security/CTMS-DOC-0016_data_landscape.md#4-model-call-sequence) | Model call sequence | Model call sequence | Sequence diagram, 7 participants, 15 messages | Sequence of a model call through the prompt gate, including the data-class check and the audit entry. |
 | [0016.4](../security/CTMS-DOC-0016_data_landscape.md#5-fallback-when-an-external-model-is-unavailable) | Fallback when an external model is unavailable | Fallback when an external model is unavailable | Flowchart, 6 nodes, 5 links | What happens when an external model is unavailable: the call falls back to a local model, or stops if the data class forbids an external one. |
+
+#### [CTMS-DOC-0046 Registration through the shared Node auth package](../security/CTMS-DOC-0046_registration.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0046.1](../security/CTMS-DOC-0046_registration.md#3-how-a-person-registers) | Registration and email verification | How a person registers | Sequence diagram, 4 participants, 10 messages | The calls between the browser, the Node API, the database and the mail server from the register form to an active account. |
 
 ## 4. Maintenance
 
