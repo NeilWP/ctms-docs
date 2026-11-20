@@ -40,6 +40,22 @@ The formula builder is made of formula elements, held in two layers in a governe
 
 The build checks the dictionary: unique ids and code points, every atom a single character, every part of a compound pointing at something that exists, every layout given the children it needs, every slot used in a translation declared, and no compound containing itself.
 
+**Methods** are the third layer: the common statistical tests, each built from compounds. A method names:
+
+- its **inputs**, each with the kinds of measure it accepts (continuous, ordinal, yes or no, categories, count) and the **rules it commands** (for example exactly 2 groups, at least 5 subjects per group, the same subjects as another input, one row per subject, several rows per subject for repeated measures);
+- its **assumptions** and when to use it;
+- its **steps**, each a formula built from compounds where one exists (the Welch t statistic is the difference of two means over the square root of two variances over counts) and described in words where it is a procedure (ranking, fitting a model);
+- its **outputs** and its **decision rule**, and, for model-based methods, the model;
+- its **code for each package**, with the inputs as placeholders.
+
+The first ten methods are the tests cited in the questionnaire cards: paired t-test, Wilcoxon signed-rank test, independent t-test, Mann-Whitney U test, ANCOVA, mixed model for repeated measures, chi-square test, Kruskal-Wallis test, Fisher's exact test and ordinal logistic regression. The build checks that every method input rule is a known rule, that every placeholder in a package's code is an input, and that every slot in a step formula is an input, a step or a named quantity.
+
+### Data elements and assigning data
+
+Each questionnaire in the questionnaire register lists its **data elements**: the scores and items an analysis can use, each with a stable id (for example Q_KCCQ12.SUMMARY), a kind of measure and a range. Elements that come from the design of the trial (arm, visit, subject) are listed beside them. This is the first form of the questionnaire-as-metadata idea in section 2.
+
+The Assign Data page lets a person choose a method and assign a data element to each input. An element can only be assigned where its kind of measure is accepted. The rules each input commands are checked as far as the element's definition allows (for example the number of levels of a 0 to 10 ordinal score) and the rest are marked as checked when the data arrives. The page then shows the method's code for each package with the assigned columns filled in, and an illustrative query that gathers those elements for each subject and visit. The response table the query reads is not built yet, so the query is illustrative.
+
 The dictionary is written entirely by us. No wording, layout or list from any third-party source is copied into it.
 
 ### Check-only rule

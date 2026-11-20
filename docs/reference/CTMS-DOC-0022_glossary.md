@@ -70,6 +70,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 
 ### D
 
+- **Data element**: A score or item that analysis can use, with a stable id, a kind of measure and a range. Listed under each questionnaire in the questionnaire register, with elements from the trial design (arm, visit, subject).
 - **Data Manager**: A role: a person who manages data quality, queries and database lock on pseudonymised data.
 - **Division**: A part of the security matrix such as Trials, Data or Quality Assurance. Roles and capabilities are held within a division, and the Manage menu shows a manager when the person holds anything in its division.
 - **DMC**: Data Monitoring Committee, the independent group that reviews accumulating safety and efficacy data.
@@ -115,6 +116,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 
 - **ICH**: International Council for Harmonisation, which publishes guidelines such as E6(R3) on GCP.
 - **IMPD**: Investigational Medicinal Product Dossier, the quality and non-clinical data on the product under test.
+- **Input rule**: A rule an input of a method commands, such as the kind of measure it accepts, the number of levels, a minimum number of subjects, or that it covers the same subjects as another input. Checked as data is assigned, and again when the data arrives.
 - **ISO**: International Organization for Standardization. The platform is built to be auditable against ISO management standards.
 
 [Back to top](#glossary)
@@ -141,6 +143,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 - **M11**: ICH M11, the structured clinical protocol template and exchange format.
 - **MCP**: Model Context Protocol, a standard way for models to call tools and read resources.
 - **MedDRA**: Medical Dictionary for Regulatory Activities, the licensed vocabulary for coding adverse events.
+- **Method**: In the formula dictionary, a statistical test or procedure built from compounds. It names its inputs and the rules they command, its assumptions, its steps, its outputs, its decision rule and its code for each statistical package.
 - **MIT**: A permissive open-source licence.
 - **MSC**: Member State Concerned, an EU country reviewing a CTIS application.
 - **MSSO**: The Maintenance and Support Services Organization that licenses MedDRA.
