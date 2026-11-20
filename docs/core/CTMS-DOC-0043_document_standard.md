@@ -33,7 +33,7 @@ Applies to every numbered document (CTMS-DOC) and to the root standard CTMS-STD-
 | DR-04 | table, diagram | Every table and every diagram has a description line, "*Provides: <text>*", directly under its caption. | Written by a person; the validator flags a missing line |
 | DR-05 | table, diagram | The description says what the item shows, in 30 to 300 characters, and is written by a person. | The validator checks length, forbidden words and generated text |
 | DR-06 | table | Every row of a table has the same number of cells as its header. | The validator |
-| DR-07 | index | CTMS-DOC-0021 lists every table and every diagram once, and is current. | collate.py regenerates; the validator checks |
+| DR-07 | index | The index of tables and the index of diagrams each list every table, or every diagram, once, grouped by host page with a link to its section, and are current. | collate.py regenerates; the validator checks |
 | DR-08 | document | A numbered document has the frontmatter keys below; the root standard has the root keys. | The validator |
 | DR-09 | document | A numbered document has exactly one level-1 heading, equal to its frontmatter title. | The validator |
 | DR-10 | document | A document whose feature starts external_, in a channel that holds outside instruments, carries external_ref in its frontmatter. | ctms.py refuses a missing extref; the validator checks it |
@@ -77,8 +77,8 @@ rules:
     text: "Every row of a table has the same number of cells as its header."
   DR-07:
     applies: index
-    text: "CTMS-DOC-0021 lists every table and every diagram once, and is current."
-    index_document: CTMS-DOC-0021
+    text: "The index of tables (feature table_index) and the index of diagrams (feature diagram_index) each list every table, or every diagram, once, grouped by the page that holds it, with a link to its section, and are current."
+    index_features: [table_index, diagram_index]
   DR-08:
     applies: document
     text: "A numbered document has the frontmatter keys below; the root standard has the root keys."

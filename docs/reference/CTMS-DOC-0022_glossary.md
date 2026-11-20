@@ -2,7 +2,7 @@
 doc_id: CTMS-DOC-0022
 title: "Glossary"
 doc_type: standard
-channel: core
+channel: reference
 version: "0.1"
 status: DRAFT
 owner: SITE_ADMIN

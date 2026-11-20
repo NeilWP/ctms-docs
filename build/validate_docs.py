@@ -19,13 +19,19 @@ CAP_T = re.compile(r"^\*\*Table (\S+?)\. (.+)\*\*\s*$")
 CAP_F = re.compile(r"^\*\*Figure (\S+?)\. (.+)\*\*\s*$")
 META_RE = re.compile(r"^\*Provides: (.+)\*\s*$")
 HEAD_RE = re.compile(r"^#{1,6}\s+(.*)$")
-INDEX_DOC = "0021"
+INDEX_FEATURES = {"table_index": "Table", "diagram_index": "Figure"}   # the generated index documents, by feature name
 KIND_NAMES = {"flowchart": "Flowchart", "graph": "Flowchart", "sequencediagram": "Sequence diagram",
               "classdiagram": "Class diagram", "erdiagram": "Entity-relationship diagram",
               "statediagram": "State diagram", "gantt": "Gantt chart", "journey": "User journey", "pie": "Pie chart"}
 
 
 # ---------------------------------------------------------------- shared helpers
+def index_kind(path):
+    """'Table' or 'Figure' if the file is one of the generated index documents, else None."""
+    m = re.match(r"^CTMS-DOC-\d{4}_(\w+)\.md$", path.name)
+    return INDEX_FEATURES.get(m.group(1)) if m else None
+
+
 def cells(line):
     return [c.strip() for c in line.strip().strip("|").split("|")]
 
@@ -166,7 +172,7 @@ def audit(root):
 
     docs = doc_files(root)
     for path, short, ident in docs:
-        if short == INDEX_DOC:
+        if index_kind(path):
             continue
         text = path.read_text(encoding="utf-8")
         fm_raw, body = split_doc(text)
@@ -231,27 +237,27 @@ def audit(root):
             if nodes > R["DR-11"]["max_nodes"]:
                 flag("DR-11", ident, label, f"{nodes} nodes; at most {R['DR-11']['max_nodes']}")
 
-    # DR-07: the index document lists every table and diagram once, with a description
-    idx_path = next((p for p, s, _ in docs if s == INDEX_DOC), None)
-    idx_ident = R["DR-07"]["index_document"]
-    if idx_path is None:
-        flag("DR-07", idx_ident, "index", "the index document does not exist")
-    else:
-        idx = idx_path.read_text(encoding="utf-8")
-        listed = {"Table": set(), "Figure": set()}
-        for ln in idx.split("\n"):
-            m = re.match(r"^\| ([TF])-\d{3} \| (\S+) \|", ln)
+    # DR-07: each index document lists every table, or every diagram, once, grouped by the page that holds it, with a link
+    idx_docs = {index_kind(p): (p, i) for p, _, i in docs if index_kind(p)}
+    for kind in ("Table", "Figure"):
+        if kind not in idx_docs:
+            flag("DR-07", "-", f"{kind} index", "the index document does not exist")
+            continue
+        ipath, iident = idx_docs[kind]
+        idx = ipath.read_text(encoding="utf-8")
+        listed = set()
+        for ln in idx.splitlines():
+            m = re.match(r"^\| \[(\S+?)\]\((\S+?)(?:#\S*)?\) \|", ln)
             if m:
-                listed["Table" if m.group(1) == "T" else "Figure"].add(m.group(2))
-        own = {f"{INDEX_DOC}.1", f"{INDEX_DOC}.2"}
-        for kind in ("Table", "Figure"):
-            expect = ids[kind] | (own if kind == "Table" else set())
-            for x in sorted(expect - listed[kind]):
-                flag("DR-07", idx_ident, f"{kind} {x}", "not listed in the index")
-            for x in sorted(listed[kind] - expect):
-                flag("DR-07", idx_ident, f"{kind} {x}", "listed in the index but not in any document")
+                listed.add(m.group(1))
+                if not (ipath.parent / m.group(2)).resolve().exists():
+                    flag("DR-07", iident, f"{kind} {m.group(1)}", f"link target {m.group(2)} does not exist")
+        for x in sorted(ids[kind] - listed):
+            flag("DR-07", iident, f"{kind} {x}", "not listed in the index")
+        for x in sorted(listed - ids[kind]):
+            flag("DR-07", iident, f"{kind} {x}", "listed in the index but not in any document")
         if "EXCEPTION:" in idx:
-            flag("DR-07", idx_ident, "index", f"{idx.count('EXCEPTION:')} items show as exceptions in the index")
+            flag("DR-07", iident, "index", f"{idx.count('EXCEPTION:')} items show as exceptions in the index")
 
     # DR-12 and DR-13: naming convention and register
     regs = {r["asset_no"]: r for r in REG.get("documents", [])}

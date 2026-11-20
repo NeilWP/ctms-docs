@@ -121,16 +121,16 @@ documents:
   rel_path: docs/licensing
   status: ACTIVE
 - asset_no: CTMS-DOC-0021
-  channel: core
+  channel: reference
   feature: table_index
   document_type: design
-  rel_path: docs/core
+  rel_path: docs/reference
   status: ACTIVE
 - asset_no: CTMS-DOC-0022
-  channel: core
+  channel: reference
   feature: glossary
   document_type: standard
-  rel_path: docs/core
+  rel_path: docs/reference
   status: ACTIVE
 - asset_no: CTMS-DOC-0023
   channel: architecture
@@ -257,4 +257,10 @@ documents:
   feature: document_standard
   document_type: standard
   rel_path: docs/core
+  status: ACTIVE
+- asset_no: CTMS-DOC-0044
+  channel: reference
+  feature: diagram_index
+  document_type: design
+  rel_path: docs/reference
   status: ACTIVE
