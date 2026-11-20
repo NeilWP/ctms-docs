@@ -17,9 +17,17 @@ Register of external software the platform runs on or ships with. Policy is CTMS
 
 ## 2. Platform and infrastructure
 
+Databases are listed by what the platform runs or may adopt. Only SQL Server 2025 is in use for the register today; the other database entries are recorded now so that a licence decision exists before any of them is chosen. Which of them enter the platform is an architecture decision, not implied by this list.
+
 | Software | Used for | Licence | Cost | Notes | Status |
 |---|---|---|---|---|---|
 | Microsoft SQL Server 2025 | Register and study data | Microsoft commercial licence (edition determines terms) | Paid, per edition | Confirm the edition of the local instance; Developer edition is not for production | RESTRICTED |
+| PostgreSQL | Alternative relational store (open decision in CTMS-STD-001 section 12); a Postgres instance already exists on the NAS | PostgreSQL Licence (permissive, BSD-style) | Free | Keep copyright notice; extensions carry their own licences, record each | TO_VERIFY |
+| MongoDB Community Server | Document store, if adopted for unstructured study content | Server Side Public Licence (SSPL), not an OSI open-source licence | Free to run | Offering MongoDB as a service to third parties triggers SSPL source-release obligations; legal review before any hosted or multi-tenant use; drivers are separately Apache 2.0 | RESTRICTED |
+| MongoDB Atlas | Hosted MongoDB, if used | MongoDB cloud terms | Paid | Counts as an external service: residency and data class rules of CTMS-DOC-0014 apply | TO_VERIFY |
+| Neo4j Community Edition | Graph store, for example for regulatory and subject-relationship graphs | GPL v3 | Free | Copyleft; no role-based access control, no online backup and a single database in the Community edition, which matters for Level 3 and 4 data (CTMS-DOC-0012); review before distributing | RESTRICTED |
+| Neo4j Enterprise or Aura | Graph store with access control, if adopted | Neo4j commercial licence or Aura terms | Paid | Required if role-based access to graph data is needed; Aura is an external service under CTMS-DOC-0014 | TO_VERIFY |
+| SQLite | Embedded local storage, if used by tooling | Public domain | Free | None | TO_VERIFY |
 | Windows 11 Pro | Host OS | Microsoft licence | Paid | Host only | TO_VERIFY |
 | Ollama | Local model serving | MIT | Free | Keep notice | TO_VERIFY |
 | Qdrant | Vector store | Apache 2.0 | Free (managed cloud is separate) | Local deployment only | TO_VERIFY |
@@ -63,3 +71,5 @@ Register of external software the platform runs on or ships with. Policy is CTMS
 - Confirm the SQL Server edition and licence for any production use.
 - Choose the software bill of materials tool.
 - Decide whether PostgreSQL replaces SQL Server (open decision in CTMS-STD-001 section 12), which would change this register.
+- Decide whether MongoDB and Neo4j are adopted at all. If MongoDB is hosted for other organisations, take legal advice on SSPL. If graph data holds anything above Level 2, Neo4j Community cannot enforce role access and Enterprise or another store is needed.
+- Confirm which vector, cache and search stores beyond Qdrant are wanted (for example Redis or OpenSearch) and add them.
