@@ -77,6 +77,25 @@ Given channel `study` and feature `study_object`:
 
 Transforms: **Pascal** = capitalise each `_` segment and join; **kebab** = replace `_` with `-`; **UPPER** = uppercase. These are the only permitted transforms.
 
+# 4a. Collations and external reference names
+
+A **collation** is a set of controlled documents on one subject, held in one channel folder under `docs/`. A channel may be split into an **internal** collation (our own policies, standards and designs) and an **external** collation (the instruments of outside bodies and how we meet them). The split is carried by an optional prefix on the document feature name.
+
+**Table STD-001.2. Collation prefixes and external reference names**
+
+| Item | Rule | Example |
+|---|---|---|
+| Internal collation | Feature name starts `internal_`; the prefix does not count towards the three-word limit | `internal_data_management` |
+| External collation | Feature name starts `external_` followed by the body's own short identifier | `external_ich_e6r3` |
+| External identifier | Use the identifier the issuing body itself uses, lower snake_case: ICH, ISO, IEC, CFR, CDISC, GDPR, EU regulation or directive number | `external_gdpr_2016_679` |
+| External reference field | A document in an external collation carries `external_ref` in its frontmatter, set with `--extref`, holding the official identifier exactly as the body writes it | `external_ref: "ICH E6(R3)"` |
+| One instrument per document | An external document covers one instrument, or one closely bound family from one body | `external_ich_e2_safety` for ICH E2A, E2B(R3) and E2F |
+| Requirement mapping | An external document holds a table mapping each requirement to an internal control code and the internal document that meets it | Table in `CTMS-DOC-0033` |
+| Control codes | Internal controls carry a stable code, two letters and two digits, that is never reused or renumbered | `DM-04` |
+| Verification | The external reference is checked against the issuing body's text, with date and reviewer, before a mapping is marked verified | Status `TO_VERIFY` until then |
+
+The tool enforces the first, second, fourth and fifth rows: `ctms.py new document` refuses an `external_` feature without `--extref`, and refuses `--extref` on any other feature.
+
 # 5. Folder structure (MVC, atomic)
 
 ```
