@@ -30,46 +30,90 @@ The Analytics Manager holds formulas as engine-neutral typed expression trees bu
 
 A formula, together with its mapping, can be exported to any statistical package (R, SAS, Python, SPSS, Stata and others) along with the query that retrieves the responses for that package to analyse. No execution engine is assumed. Each package has an adapter that translates the same formula tree, and a symbol with no translation for a chosen package is flagged at export.
 
-## 4. Statistical dictionary
+## 4. Dictionary of formula elements
 
-The formula builder draws on a governed dictionary of statistical symbols and functions. Each entry records the symbol, a plain-English meaning, argument types, the LaTeX rendering and one translation per target package. The dictionary is a CTMS data file (YAML), versioned and approved like other registered objects.
+The formula builder is made of formula elements: the symbols and structures that statistical equations are written with. Examples are Greek letters (such as theta, mu, sigma), the operators (add, subtract, multiply, divide), the relations (equals, less than), the sum and product signs with limits above and below, the square root, the fraction, exponents and subscripts, accents (bar, hat) and large brackets. Each element is one entry in a governed dictionary, a CTMS data file (YAML), versioned and approved like other registered objects.
 
-Sources for seeding it:
+Each entry records:
 
-- ISO 3534-1, Statistics: vocabulary and symbols, Part 1 (informative Annex A lists recommended symbols).
-- OpenMath content dictionaries s_data1 and s_dist1 (mean, median, mode, moment, sdev, variance and distributions), which align with the Content MathML statistics elements.
-- Our own additions for trial-specific measures, recorded as such.
+- the Unicode code point or the structure name (the characters themselves are standard Unicode and cannot be owned);
+- our own name and our own plain-English meaning, written by us;
+- the slots it takes and what may go in them (for example a sum takes a lower limit, an upper limit and a body);
+- its type rules (what it accepts and what it returns);
+- its LaTeX rendering and one translation per target statistical package.
+
+The dictionary is written entirely by us. No wording, layout or list from any third-party source is copied into it.
+
+### Check-only rule
+
+External references are used only to check that our entries are correct, never as a source to copy from. We read, compare and record that we checked; we write every entry ourselves.
+
+- ISO 3534-1 (Statistics, vocabulary and symbols): copyrighted by ISO. Read for checking only. Nothing is copied.
+- OpenMath content dictionaries s_data1 and s_dist1: copying or deriving from them is allowed only on conditions (credit, a statement that the work is derived, a different name, and onward terms that keep those conditions). Copying would therefore create a licence obligation, so they are check-only.
+- NIST/SEMATECH e-Handbook of Statistical Methods and NIST Statistical Reference Datasets: NIST states that material on its sites, unless marked as copyrighted, is public information that may be copied (credit requested). Used for checking definitions and for certified test results our calculations are compared against. The notices on these specific pages are still to be confirmed. The position is a US one.
+
+### Fonts
+
+The glyph artwork is separate from the symbol. Only open-licensed maths fonts are used (for example STIX Two or Latin Modern, SIL Open Font Licence, to be verified) or the fonts bundled with the editor.
 
 ## 5. Formula editor
 
-The editor is how a person builds a formula. The working proposal is the open source MathLive web component (virtual keyboard, equation display, MathJSON output) with a palette generated from the dictionary, so a person picks symbols and functions from a list and sees the equation as it is written in a textbook. MathQuill, KaTeX-only input and commercial editors have not been compared yet.
+The editor is how a person builds a formula. The working proposal is the open source MathLive web component (virtual keyboard, equation display, MathJSON output) with a palette generated from the element dictionary, so a person picks elements from a list and sees the equation as it is written in a textbook. MathQuill, KaTeX-only input and commercial editors have not been compared yet.
 
-## 6. Proprietary engine and IP protection
+## 6. Proprietary engine, deployment and IP
 
-The formula engine (expression tree, validation, mapping and the export adapters to R, SAS, Python, SPSS, Stata and others, plus query generation) is to be proprietary and written in Rust. It runs server-side as a standalone compiled Rust application (a service with its own API), called by the CTMS Node API and never by the browser directly. Only the compiled binary is deployed, with no source on the server. Code that is compiled to WebAssembly and sent to a browser can be extracted, so the browser only hosts the editor and never the engine or the adapters.
+The formula engine (expression tree, validation, mapping and the export adapters to R, SAS, Python, SPSS, Stata and others, plus query generation) is proprietary and written in Rust. It is a standalone compiled application (a service with its own API), called by the CTMS Node API and never by the browser directly. The browser hosts only the editor.
+
+CTMS is designed to run locally inside the network of the organisation that uses it. It is not designed to be hosted on a public website under any circumstances. This keeps customer data and any licensed content inside the customer's own network.
+
+Because the compiled binary is installed on the customer's own servers, it can be copied by them. IP protection therefore rests on compilation, licence keys and contract terms, and not on keeping the code off their machines.
 
 Rust is not among the languages permitted by decision CTMS-DOC-0002 (Python, R, T-SQL, JS for UI only, PowerShell for host admin only). A new decision document is needed to add it before any Rust is written.
 
-## 7. Licensing
+## 7. Licensed statistical content and the License Manager
 
-Governed by CTMS-DOC-0017 (licence policy) and registered in CTMS-DOC-0020 (software licences). Nothing below may be used in production until it is entered there and verified against the licence text. All statuses are TO_VERIFY at the date of this document.
+Customers may import a full set of standard statistical tests from sources they hold a licence for. A section called the License Manager records, for each imported set:
 
-| Item | Believed terms | Points to check | Status |
+- the licence holder, the source and version;
+- the date the licence was issued, its permitted use and its expiry;
+- an optional copy of the proof of licence;
+- who attested to it and when, with the wording that the licence covers loading the content into CTMS on their own network.
+
+The attestation is taken on trust, with a record kept so an audit shows we asked and who confirmed. The licence is the customer's, not ours. Imported content is stored only in that customer's installation and is never shared with, or visible to, another customer, and is never shipped with CTMS.
+
+On import, each test is broken down and matched against the dictionary of formula elements (section 4), so licensed tests are built from our own elements.
+
+The live proof-of-concept site (precmed.nrgpix.com) is publicly hosted. No licensed content may ever be loaded on it.
+
+## 8. Public demonstration
+
+The public version uses only formulas that are in the public domain, strung together to show how elements combine into a very complex formula. It does not reproduce any existing formula that is subject to licence terms. The aim is that a person can see how the builder is used and how powerful it is.
+
+## 9. Licensing
+
+Governed by CTMS-DOC-0017 (licence policy) and registered in CTMS-DOC-0020 (software licences). Nothing below may be used in production until it is entered there and verified against the licence text. All statuses are TO_VERIFY at the date of this document unless stated.
+
+| Item | Believed terms | Use here | Status |
 |---|---|---|---|
-| MathLive | MIT | Commercial use and redistribution inside a proprietary product; keep the copyright notice | TO_VERIFY |
-| MathLive Compute Engine (if used) | MIT | As above; confirm it is a separate package with its own licence | TO_VERIFY |
-| OpenMath content dictionaries | OpenMath Society royalty-free policy plus a notice in each dictionary | Derived works need credit and a statement that they are not the original; contributed dictionaries keep their authors' terms | TO_VERIFY |
-| ISO 3534-1 | Copyrighted ISO standard, paid | The text and Annex A are not ours to copy. Use it as a reference only, record our own wording and cite the standard, or buy a licence | RESTRICTED |
-| Rust and its libraries | Rust is MIT/Apache-2.0; each crate has its own licence | Audit every crate before release (for example with a licence scanner); avoid strong copyleft in a proprietary engine | TO_VERIFY |
-| Output for third-party packages (R, SAS, SPSS, Stata) | Generated text only | Confirm that producing code for a package needs no licence from its vendor; running it may | TO_VERIFY |
+| Unicode characters | Standard character set; characters are not owned | Element code points | TO_VERIFY (check Unicode data file terms if data files are used) |
+| MathLive | MIT | Editor | TO_VERIFY |
+| MathLive Compute Engine (if used) | MIT | Optional | TO_VERIFY |
+| Open maths fonts (STIX Two, Latin Modern) | SIL Open Font Licence | Display | TO_VERIFY |
+| ISO 3534-1 | Copyrighted ISO standard, paid | Check-only, nothing copied | RESTRICTED |
+| OpenMath s_data1, s_dist1 | Derived works allowed on conditions | Check-only, nothing copied | RESTRICTED |
+| NIST e-Handbook, NIST StRD | NIST public information, credit requested | Check-only; test reference values | TO_VERIFY |
+| Rust and its libraries | Rust is MIT/Apache-2.0; each crate has its own licence | Engine | TO_VERIFY (audit every crate; avoid strong copyleft) |
+| Output for third-party packages (R, SAS, SPSS, Stata) | Generated text only | Export | TO_VERIFY |
+| Customer-supplied licensed test sets | The customer's own licence | Imported on their network | Attested by customer (section 7) |
 
-The licence of our own engine, and what we may grant to sponsors and customers, is a separate decision.
+The licence of our own engine, and what we may grant to customers, is a separate decision. This is not legal advice and the position needs confirming with a lawyer before any marketplace listing.
 
-## 8. Open points
+## 10. Open points
 
 - Whether the stable item ID is shared across questionnaires or versions (proposed: yes).
 - Which standard concept systems are supported first.
 - Whether to add Rust as a permitted language (new decision document).
 - The editor choice after comparing alternatives to MathLive.
-- Whether to buy ISO 3534-1 or write our own definitions.
-- The data shapes for items, concepts, responses, formulas and mappings, to be detailed in later versions of this document.
+- Confirming the NIST notices for the e-Handbook and StRD.
+- Entering the items above in CTMS-DOC-0020.
+- The data shapes for items, concepts, responses, formulas, mappings and elements, to be detailed in later versions of this document.
