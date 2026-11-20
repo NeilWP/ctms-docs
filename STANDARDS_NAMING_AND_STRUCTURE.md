@@ -85,8 +85,10 @@ A **collation** is a set of controlled documents on one subject, held in one cha
 
 | Item | Rule | Example |
 |---|---|---|
-| Internal collation | Feature name starts `internal_`; the prefix does not count towards the three-word limit | `internal_data_management` |
-| External collation | Feature name starts `external_` followed by the body's own short identifier | `external_ich_e6r3` |
+| Internal collation | Feature name starts `internal_`; the prefix does not count towards the three-word limit; the document is filed in the `internal/` sub-folder of its channel | `docs/compliance/internal/CTMS-DOC-0028_internal_data_management.md` |
+| External collation | Feature name starts `external_` followed by the body's own short identifier; the document is filed in the `external/` sub-folder of its channel | `docs/compliance/external/CTMS-DOC-0033_external_ich_e6r3.md` |
+| Index documents | A register or overview of a channel stays at the channel folder root, outside both sub-folders | `docs/compliance/CTMS-DOC-0027_compliance_register.md` |
+| Moving a document | A document that predates the rule is moved with `ctms.py move <number> --to internal` or `--to external`; the register records the move and the number does not change | `CTMS-DOC-0004` |
 | External identifier | Use the identifier the issuing body itself uses, lower snake_case: ICH, ISO, IEC, CFR, CDISC, GDPR, EU regulation or directive number | `external_gdpr_2016_679` |
 | External reference field | A document in an external collation carries `external_ref` in its frontmatter, set with `--extref`, holding the official identifier exactly as the body writes it | `external_ref: "ICH E6(R3)"` |
 | One instrument per document | An external document covers one instrument, or one closely bound family from one body | `external_ich_e2_safety` for ICH E2A, E2B(R3) and E2F |
@@ -94,7 +96,7 @@ A **collation** is a set of controlled documents on one subject, held in one cha
 | Control codes | Internal controls carry a stable code, two letters and two digits, that is never reused or renumbered | `DM-04` |
 | Verification | The external reference is checked against the issuing body's text, with date and reviewer, before a mapping is marked verified | Status `TO_VERIFY` until then |
 
-The tool enforces the first, second, fourth and fifth rows: `ctms.py new document` refuses an `external_` feature without `--extref`, and refuses `--extref` on any other feature.
+The tool enforces the folder rules and the external reference rules: `ctms.py new document` refuses an `external_` feature without `--extref`, and refuses `--extref` on any other feature.
 
 # 5. Folder structure (MVC, atomic)
 
