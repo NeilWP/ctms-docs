@@ -1,6 +1,6 @@
 ---
 doc_id: CTMS-DOC-0002
-title: "Scripting language choices for the PrecMed landscape"
+title: "Scripting language choices for the CTMS landscape"
 doc_type: decision
 channel: core
 version: "0.1"
@@ -10,19 +10,19 @@ created: 2026-11-20
 migrated_from: ""
 ---
 
-# Scripting language choices for the PrecMed landscape
+# Scripting language choices for the CTMS landscape
 
 **Decision status: PROPOSED. Needs approval by the project owner before it binds.**
 
 ## 1. Context
 
-The PrecMed landscape has several kinds of code with different needs: a browser front end, cloud functions, a relational database, a .NET backend, data engineering and automation, statistical analysis for clinical outputs, machine learning, and Windows host administration. Left unmanaged this produces a different language for every task, which widens the skills, review and validation burden and makes the platform harder for agents to maintain consistently. For an ISO audit and GxP-style validation, each additional language is a further set of tools, versions and controls to qualify.
+The CTMS landscape has several kinds of code with different needs: a browser front end, cloud functions, a relational database, a .NET backend, data engineering and automation, statistical analysis for clinical outputs, machine learning, and Windows host administration. Left unmanaged this produces a different language for every task, which widens the skills, review and validation burden and makes the platform harder for agents to maintain consistently. For an ISO audit and GxP-style validation, each additional language is a further set of tools, versions and controls to qualify.
 
 ## 2. Decision
 
 Use one general scripting language, **Python 3.12**, for tooling, automation, data engineering and ETL, machine learning and cloud functions. Use specialist languages only where a specialist job demands them.
 
-- **Python 3.12:** the register tool (`precmed-tools`), ETL and ingestion jobs, ML (PyTorch), analytics glue, and AWS Lambda functions. Proposed Lambda runtime: Python 3.12. If accepted, this closes open decision 12.4 of CTMS-STD-001.
+- **Python 3.12:** the register tool (`ctms-tools`), ETL and ingestion jobs, ML (PyTorch), analytics glue, and AWS Lambda functions. Proposed Lambda runtime: Python 3.12. If accepted, this closes open decision 12.4 of CTMS-STD-001.
 - **R (with RStudio):** statistical analysis whose outputs feed the statistical analysis plan and the clinical study report, using pinned package versions (renv).
 - **T-SQL (SQL Server 2025):** all database objects (tables, procedures, views, functions). No business rules outside the database that belong in it.
 - **JavaScript (React, JSX):** the browser front end only, presentation and wiring, with no business rules.

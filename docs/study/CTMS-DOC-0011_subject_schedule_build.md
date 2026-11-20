@@ -16,7 +16,7 @@ migrated_from: "rewritten for clinical trial subjects; originally derived from t
 
 This brief tells generators how to turn the Subject Schedule Catalogue (`study/subject_schedule`, `spec.yaml`) into the physical persistence layer that holds a trial's schedule of assessments. The generated solution holds the **schedule only**. It must not record what actually happened at a visit; that belongs to the Visit Execution Register, which is built from its own brief.
 
-**Governing rules.** Every object is created through the register-backed tool (`pm.py new ...`) and named by the platform standard (CTMS-STD-001): snake_case, singular, in the `study` schema, register numbers in script names. A generator must not invent names.
+**Governing rules.** Every object is created through the register-backed tool (`ctms.py new ...`) and named by the platform standard (CTMS-STD-001): snake_case, singular, in the `study` schema, register numbers in script names. A generator must not invent names.
 
 ## 2. Generation rules
 

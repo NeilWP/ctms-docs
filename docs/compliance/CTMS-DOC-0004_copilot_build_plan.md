@@ -21,7 +21,7 @@ compliance documents (validation protocols, deviation analyses, CAPAs) with
 per-answer citations and a full audit trail. It complements a QMS (Veeva Vault,
 MasterControl, TrackWise) and CSV tools (KNEAT, COMOS) — it does not replace them.
 
-## How it slots into precmed
+## How it slots into CTMS
 
 This becomes **Module E** of `docs/REGULATORY_ENGINE_PLAN.md` and a new React
 channel `src/channels/compliance/`, mirroring `channels/ctis/` (Model /
@@ -43,7 +43,7 @@ Controller / Validator / pages). It **reuses**, not duplicates:
 ### E1. Knowledge base & retrieval
 - [ ] `documents` + `document_chunks` tables (Postgres), per-client namespace column, chunk text + metadata (SOP id, effective date, section, doc type)
 - [ ] Ingestion pipeline: upload → parse (PDF / DOCX / XLSX) → chunk → embed → store. Handle SOPs, validation reports, deviation records, regulatory PDFs
-- [ ] **pgvector** index (precmed's chosen stack) instead of FAISS; per-namespace filtering enforced in the query, not just by convention
+- [ ] **pgvector** index (CTMS's chosen stack) instead of FAISS; per-namespace filtering enforced in the query, not just by convention
 - [ ] Hybrid retrieval: vector + BM25/full-text, reranked; return chunk + source pointer (doc, page, section, effective date)
 - [ ] Re-index on document supersession; keep superseded chunks flagged `historical` for "as-was" queries
 - [ ] React: Knowledge Base page — upload, list, per-doc status (indexed / stale / superseded), namespace switcher

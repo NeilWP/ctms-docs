@@ -13,7 +13,7 @@ document_class: root standard (exempt from register numbering and from the docs/
 
 This is the **root standard**. It defines the naming, numbering and folder conventions, so it cannot itself be issued under them: it sits **outside** the numbered scheme and outside the `docs/` folder, at the top of the documentation repository, under the fixed file name `STANDARDS_NAMING_AND_STRUCTURE.md` and the fixed reference `CTMS-STD-001`. It is the only document with a reference that is not allocated by the register. The repository `README.md` is the landing page (the platform rationale); it is a presentation page, not a controlled document, and is the only other file exempt from the document numbering.
 
-**From this point on, every other document follows this standard.** Each further document is registered as an asset of kind `document` (`python pm.py new document ...`), receives a register number `CTMS-DOC-NNNN`, is held at `docs/CTMS-DOC-NNNN_<slug>.md` with the number as `doc_id` in its frontmatter, and goes through the document control rules in section 11. Likewise every code, database, cloud, BI and analytics asset is created through the register-backed tool (section 9a), with names derived by section 4 and folders laid out by section 5. A document, file or folder that does not follow these conventions is a non-conformance, with the single exception of this root standard and the bootstrap scripts that create the register itself.
+**From this point on, every other document follows this standard.** Each further document is registered as an asset of kind `document` (`python ctms.py new document ...`), receives a register number `CTMS-DOC-NNNN`, is held at `docs/CTMS-DOC-NNNN_<slug>.md` with the number as `doc_id` in its frontmatter, and goes through the document control rules in section 11. Likewise every code, database, cloud, BI and analytics asset is created through the register-backed tool (section 9a), with names derived by section 4 and folders laid out by section 5. A document, file or folder that does not follow these conventions is a non-conformance, with the single exception of this root standard and the bootstrap scripts that create the register itself.
 
 # 1. Purpose
 
@@ -59,14 +59,14 @@ Given channel `study` and feature `study_object`:
 | Index | `ix_<table>_<columns>` | `ix_study_object_stage` |
 | API route | `/api/v1/<channel>/<feature-kebab>/<action-or-id>` | `/api/v1/study/study-object/{id}` |
 | BFF channel handler | `<channel>.<feature>` | `study.study_object` |
-| Lambda function | `precmed-<env>-<channel>-<feature-kebab>-<verb>` | `precmed-prod-study-study-object-get` |
+| Lambda function | `ctms-<env>-<channel>-<feature-kebab>-<verb>` | `ctms-prod-study-study-object-get` |
 | Register number | `CTMS-<KIND3>-<NNNN>`, allocated by the register, never typed by hand | `CTMS-LMB-0001` |
 | Lambda source folder | `aws/lambda/<channel>/<feature>/<verb>/` | `aws/lambda/study/study_object/get/` |
 | Lambda handler | file `handler.js`, export `handler` | `handler.handler` |
-| IAM role | `<lambda-name>-role` | `precmed-prod-study-study-object-get-role` |
+| IAM role | `<lambda-name>-role` | `ctms-prod-study-study-object-get-role` |
 | Log group | `/aws/lambda/<lambda-name>` | as named |
-| API Gateway | `precmed-<env>-<channel>-api` | `precmed-prod-study-api` |
-| S3 bucket | `precmed-<env>-<channel>-<purpose>-<region>` | `precmed-prod-study-documents-eu-west-2` |
+| API Gateway | `ctms-<env>-<channel>-api` | `ctms-prod-study-api` |
+| S3 bucket | `ctms-<env>-<channel>-<purpose>-<region>` | `ctms-prod-study-documents-eu-west-2` |
 | Permission (capability) | `<FEATURE_UPPER>_<ACTION_UPPER>` | `STUDY_OBJECT_READ` |
 | Role | `UPPER_SNAKE` | `TRIAL_MANAGER` |
 | Audit event | `<feature>.<action>` lower snake, dot-separated | `study_object.view` |
@@ -116,8 +116,8 @@ Rules: a view never calls the API; a model never imports a view; a controller ne
 
 # 7. AWS standards
 
-- Resource name prefix `precmed-<env>-`. Names are lowercase kebab.
-- **Mandatory tags** on every resource: `Project=precmed`, `Environment`, `Channel`, `Feature`, `Owner`, `DataClass` (1 to 4), `ComplianceScope` (e.g. `gxp`, `none`), `ManagedBy`.
+- Resource name prefix `ctms-<env>-`. Names are lowercase kebab.
+- **Mandatory tags** on every resource: `Project=ctms`, `Environment`, `Channel`, `Feature`, `Owner`, `DataClass` (1 to 4), `ComplianceScope` (e.g. `gxp`, `none`), `ManagedBy`.
 - One Lambda = one verb on one feature. No shared mega-handlers.
 - One IAM role per Lambda, least privilege, no wildcard actions or resources.
 - Region restricted to an approved EU/UK region for data sovereignty (section 12). No cross-region replication of Restricted data.
@@ -151,13 +151,13 @@ data:
 api:
   - GET /api/v1/study/study-object/{id}
 lambdas:
-  - precmed-<env>-study-study-object-get
+  - ctms-<env>-study-study-object-get
 audit_events: [study_object.view, study_object.create, study_object.update]
 ```
 
 # 9a. Register and scaffolding tool
 
-Every asset (React feature, Lambda, SQL table, procedure, view or function, ETL job, BI dataset or report, R or Python analysis, PyTorch model, data-file set, controlled document) is created only through `precmed-tools` (`pm.py new`). The tool validates names against this standard, derives every name by the section 4 rules, allocates the next number from the register (SQL Server 2025, database `precmed_registry`, schema `reg`), writes the files from templates carrying that number in their header, and appends to a hash-chained event trail. Assets are retired with a reason, never deleted. `pm.py check` proves every numbered file is registered and every active asset has a file. The register database is the system of record; `register/assets.yaml` is its exported snapshot. Kinds, name rules and templates live in `config/kinds.yaml` and are changed only by a controlled change to that file.
+Every asset (React feature, Lambda, SQL table, procedure, view or function, ETL job, BI dataset or report, R or Python analysis, PyTorch model, data-file set, controlled document) is created only through `ctms-tools` (`ctms.py new`). The tool validates names against this standard, derives every name by the section 4 rules, allocates the next number from the register (SQL Server 2025, database `ctms_registry`, schema `reg`), writes the files from templates carrying that number in their header, and appends to a hash-chained event trail. Assets are retired with a reason, never deleted. `ctms.py check` proves every numbered file is registered and every active asset has a file. The register database is the system of record; `register/assets.yaml` is its exported snapshot. Kinds, name rules and templates live in `config/kinds.yaml` and are changed only by a controlled change to that file.
 
 # 10. Verification (audit evidence)
 

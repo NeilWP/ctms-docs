@@ -16,7 +16,7 @@ migrated_from: "rewritten for clinical trial subjects; originally derived from t
 
 This brief tells software generators, schema builders and migration tools how to turn the Subject Register Catalogue (`study/subject_register`, `spec.yaml`) into the physical persistence layer for a clinical trial. It supports: subject master data, protocol-required data capture, safety reporting, auditability, regulatory traceability and CDISC mapping.
 
-**Governing rules.** Every object is created through the register-backed tool (`pm.py new ...`) and named by the platform standard (CTMS-STD-001): snake_case, singular, inside the `study` schema, with register numbers in script names. The examples below use those names. A generator must not invent names.
+**Governing rules.** Every object is created through the register-backed tool (`ctms.py new ...`) and named by the platform standard (CTMS-STD-001): snake_case, singular, inside the `study` schema, with register numbers in script names. The examples below use those names. A generator must not invent names.
 
 ## 2. Architecture
 
