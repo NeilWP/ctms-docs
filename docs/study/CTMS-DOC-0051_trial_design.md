@@ -40,9 +40,24 @@ A team shapes the design together over several iterations, often meeting every t
 
 By the fourth iteration the team may find it needs a new questionnaire, or to change one that subjects are already completing: adding questions, or removing them. A questionnaire that is in flight is therefore versioned.
 
+### 3.0 Validation: draft, review, approved or rejected
+
+A questionnaire is not used with subjects until it has been validated. Every version goes through the same route:
+
+1. **Draft.** The author builds and edits it. Nothing in a draft is given to subjects.
+2. **In review.** The author submits it. The draft is frozen while it is reviewed.
+3. **Approved** (accepted) or **Rejected.** The reviewers record the outcome, their comments and the date. An approved version can be made live. A rejected version cannot, and records why. The author starts a new draft from it to correct the points raised, so the rejected version stays on record.
+
+Rules:
+
+- The reviewer cannot be the author of the version they review. Who reviews is by role (for example a clinician for clinical content and a researcher or data manager for measurement), and a reviewer's decision is attributed and timed.
+- Only an approved version can go live. Approval alone does not start collection; making it live is a separate recorded step.
+- A change to a live questionnaire is a new version that starts again as a draft and goes through the same route. The earlier version stays live until the new one is approved and made live, and then it is retired. Subjects in the middle of a questionnaire are not switched without a recorded decision.
+- Approval, rejection, going live and retirement are decisions: each records who, when, why and at which review, and is written to the audit trail. Nothing is deleted.
+
 ### 3.1 Versions
 
-- A questionnaire has versions. A new version is made for any change after the questionnaire has gone live, with a reason and the review that decided it. A version is draft, live or retired, with the dates it applied.
+- A questionnaire has versions. A new version is made for any change after the questionnaire has gone live, with a reason and the review that decided it. A version is draft, in review, approved, rejected, live or retired, with the dates it applied.
 - Every item (question) has a stable id that never changes across versions. A reworded or re-scaled item is a new item that replaces the old one, so the two are never confused in analysis.
 - Every response records the questionnaire version it was given under.
 
@@ -78,7 +93,8 @@ These are names and purposes for review. They would be created through the CTMS 
 | 4 | design_decision | Decisions: what, why, who, review, and the questionnaire version it produced |
 | 5 | design_review | Each fortnightly review: date, attendees, summary |
 | 6 | design_snapshot | The unchangeable copy of the design at a review |
-| 7 | questionnaire_version | The versions of a questionnaire: number, status, dates, reason, review |
+| 7 | questionnaire_version | The versions of a questionnaire: number, status (draft, in review, approved, rejected, live, retired), dates, reason, review |
+| questionnaire_review | Each review of a version: reviewer, role, outcome (approved or rejected), comments, date |
 | 8 | questionnaire_item | Items with stable ids: text, kind of measure, range, live or hidden, and why |
 | 9 | response | One completed questionnaire: subject, visit, questionnaire, version, who administered it, when |
 | 10 | response_answer | One answer: response, item, value, who entered it, when; superseded entries kept |
@@ -99,6 +115,8 @@ Every table carries who and when, and changes are written to the audit trail (ha
 - How a phase relates to the previous one: a new population, or the same population again. Whether a phase copies the earlier design and starts a new design record is to be decided.
 - Whether the hypothesis section has a fixed structure (question, null and alternative hypotheses, primary and secondary endpoints, population) or a free structure with prompts.
 - How a section is agreed: by the trial manager alone, or by a recorded confirmation from named roles.
+- How many reviewers a questionnaire needs, and which roles must approve it before it can go live.
+- Whether a rejected version can be reopened for correction or always needs a new draft (proposed: a new draft).
 - Whether a response entered by a subject (electronic collection) and one entered by a clinician are held in the same table with a flag, as proposed here.
 - Histology and other clinical records that are not questionnaires: whether they are captured as questionnaires or as their own structured records.
 - Retention rules for hidden responses and for snapshots, against data protection requirements.
