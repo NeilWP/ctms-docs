@@ -23,12 +23,12 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [compliance](#compliance): 2 pages, 3 tables
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
-- [core](#core): 1 page, 1 table
+- [core](#core): 2 pages, 2 tables
 - [licensing](#licensing): 4 pages, 7 tables
 - [security](#security): 5 pages, 10 tables
 - [study](#study): 7 pages, 10 tables
 
-56 tables on 41 pages.
+57 tables on 42 pages.
 
 ## 3. Tables by page
 
@@ -199,6 +199,12 @@ Every table in the numbered documents and the root standard, grouped by the page
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
 | [0043.1](../core/CTMS-DOC-0043_document_standard.md#3-rules) | Document rules | Rules | 13 rows, 4 columns | The thirteen rules a document must meet, each with a stable code, what it applies to, the requirement and how it is checked. |
+
+#### [CTMS-DOC-0053 Everything on the site is tooled: the retrofit and the checks](../core/CTMS-DOC-0053_tooling_retrofit.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0053.1](../core/CTMS-DOC-0053_tooling_retrofit.md#2-what-was-retrofitted) | What was retrofitted | What was retrofitted | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### licensing
 
