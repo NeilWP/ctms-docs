@@ -33,6 +33,7 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 | Qdrant | Vector store | Apache 2.0 | Free (managed cloud is separate) | Local deployment only | TO_VERIFY |
 | Apache Superset | Analytics (later) | Apache 2.0 | Free | Not yet deployed | TO_VERIFY |
 | TrueNAS CORE | NAS hosting | BSD licences | Free | Infrastructure only | TO_VERIFY |
+| TrueNAS SCALE | NAS hosting, Linux-based successor to CORE, if adopted | Mixed open-source licences, Debian-based with GPL components; iXsystems terms apply to commercial support | Free; paid support optional | Infrastructure only; the licences of apps and containers run on it are recorded separately; check iXsystems terms if used for production hosting | TO_VERIFY |
 
 ## 3. Application stack
 
@@ -71,5 +72,6 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 - Confirm the SQL Server edition and licence for any production use.
 - Choose the software bill of materials tool.
 - Decide whether PostgreSQL replaces SQL Server (open decision in CTMS-STD-001 section 12), which would change this register.
+- Decide whether the NAS stays on TrueNAS CORE or moves to TrueNAS SCALE; CORE is the BSD line and SCALE the Linux line, and the choice changes the licence mix and the support position.
 - Decide whether MongoDB and Neo4j are adopted at all. If MongoDB is hosted for other organisations, take legal advice on SSPL. If graph data holds anything above Level 2, Neo4j Community cannot enforce role access and Enterprise or another store is needed.
 - Confirm which vector, cache and search stores beyond Qdrant are wanted (for example Redis or OpenSearch) and add them.
