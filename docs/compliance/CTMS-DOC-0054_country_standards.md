@@ -91,3 +91,11 @@ The four hard-coded regions become a read from the Knowledge Base: country name,
 - The jurisdiction list and the one-namespace-per-country approach.
 - Starting with EU only.
 - Official sources only, with summaries for licensed standards.
+
+## 12. Versioning and machine-readable metadata (added on approval)
+
+- **Versioning** is built: `compliance.standard_version` (CTMS-TBL-0007) holds each version with `effective_from`, `effective_to`, `status` (draft, approved, superseded) and `supersedes_version_id`, so the chain can be walked and any date answered "as it was".
+- **Metadata schema** CTMS-DFL-0010 (`public/data/compliance/standards_metadata/standards_metadata.yaml`) defines every field of a standard version and of a chunk: name, type, whether required, allowed values, description and an example. Ingestion validates against it; the agent filters and cites by it.
+- **Chunk register** `compliance.standard_chunk` (CTMS-TBL-0009) holds one row per citable section with a stable `chunk_ref`, `section_ref`, language, text hash, Qdrant `vector_id` and `embedding_model`. The Qdrant payload carries the same fields plus the version's jurisdiction, dates, status and licence status, so retrieval filters before the vector search.
+- **Self-description**: every table and column carries a description in the database, and `register/data_dictionary_RDB8.yaml` is regenerated from it, so an agent can read the structure without guessing.
+- Tables built so far: jurisdiction (CTMS-TBL-0005), standard (0006), standard_version (0007), standard_source (0008), standard_chunk (0009). Not yet built: the cross-country map, ingestion, the agent.
