@@ -32,15 +32,13 @@ A formula, together with its mapping, can be exported to any statistical package
 
 ## 4. Dictionary of formula elements
 
-The formula builder is made of formula elements: the symbols and structures that statistical equations are written with. Examples are Greek letters (such as theta, mu, sigma), the operators (add, subtract, multiply, divide), the relations (equals, less than), the sum and product signs with limits above and below, the square root, the fraction, exponents and subscripts, accents (bar, hat) and large brackets. Each element is one entry in a governed dictionary, a CTMS data file (YAML), versioned and approved like other registered objects.
+The formula builder is made of formula elements, held in two layers in a governed dictionary (a CTMS data file, YAML, versioned and approved like other registered objects, CTMS-DFL-0009).
 
-Each entry records:
+**Atoms** are single, indivisible symbols: one Unicode character each, such as a Greek letter, a Latin letter, a digit, an operator, a relation, a bracket or a combining mark, plus a small set of **layouts** that arrange things (superscript, subscript, fraction, root, over-mark, big operator with limits, stack). Every atom has a unique Unicode code point, a name and a LaTeX form. Operators, relations and logic atoms also carry the slots they take and their translation to each statistical package. The characters themselves are standard Unicode and cannot be owned.
 
-- the Unicode code point or the structure name (the characters themselves are standard Unicode and cannot be owned);
-- our own name and our own plain-English meaning, written by us;
-- the slots it takes and what may go in them (for example a sum takes a lower limit, an upper limit and a body);
-- its type rules (what it accepts and what it returns);
-- its LaTeX rendering and one translation per target statistical package.
+**Compounds** are defined as an arrangement of atoms, slots, text and layouts. A normal distribution, for example, is the letter N, a bracket, a slot for the mean (default mu), a comma, a slot for the variance (default sigma squared, which is sigma with a superscript 2) and a closing bracket. Compounds can also refer to other compounds (the standard error is the sample standard deviation over the square root of the count). Every compound can therefore be taken apart into atoms, and the page shows what each is built from and, for every atom, which compounds use it. Compounds carry their meaning, the slots they take and type, the type they give, their LaTeX form and one translation per target package (R, SAS, Python, SPSS, Stata, SQL).
+
+The build checks the dictionary: unique ids and code points, every atom a single character, every part of a compound pointing at something that exists, every layout given the children it needs, every slot used in a translation declared, and no compound containing itself.
 
 The dictionary is written entirely by us. No wording, layout or list from any third-party source is copied into it.
 
