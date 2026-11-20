@@ -25,11 +25,10 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [core](#core): 1 page, 1 table
 - [licensing](#licensing): 4 pages, 7 tables
-- [reference](#reference): 1 page, 1 table
 - [security](#security): 4 pages, 7 tables
 - [study](#study): 4 pages, 5 tables
 
-47 tables on 37 pages.
+46 tables on 36 pages.
 
 ## 3. Tables by page
 
@@ -222,14 +221,6 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0020.1](../licensing/CTMS-DOC-0020_software_licences.md#2-platform-and-infrastructure) | Platform and infrastructure | Platform and infrastructure | 13 rows, 7 columns | Register of platform and infrastructure software (databases, model server, vector store, analytics, NAS and host operating system), with use, licence, cost, notes and verification status. |
 | [0020.2](../licensing/CTMS-DOC-0020_software_licences.md#3-application-stack) | Application stack | Application stack | 13 rows, 6 columns | Register of application stack software (front end, back end, languages and libraries), with use, licence, notes and verification status. |
 | [0020.3](../licensing/CTMS-DOC-0020_software_licences.md#4-hosted-services) | Hosted services | Hosted services | 3 rows, 5 columns | Register of hosted services the platform uses or plans to use, with use, terms and notes. |
-
-### reference
-
-#### [CTMS-DOC-0022 Glossary](CTMS-DOC-0022_glossary.md)
-
-| No. | Title | Section | Size | Provides |
-|---|---|---|---|---|
-| [0022.1](CTMS-DOC-0022_glossary.md#2-terms) | Glossary of terms | Terms | 79 rows, 3 columns | Glossary of the terms, abbreviations and product names used across the CTMS documents, each with its meaning. |
 
 ### security
 
