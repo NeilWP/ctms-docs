@@ -303,7 +303,7 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0051.1](../study/CTMS-DOC-0051_trial_design.md#4-proposed-tables-not-created) | Proposed tables (not created) | Proposed tables (not created) | 12 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0051.1](../study/CTMS-DOC-0051_trial_design.md#4-proposed-tables-not-created) | Proposed tables (not created) | Proposed tables (not created) | 13 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ## 4. Maintenance
 
