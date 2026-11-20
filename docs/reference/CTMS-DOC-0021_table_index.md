@@ -20,7 +20,7 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [repository root](#repository-root): 1 page, 3 tables
 - [architecture, internal](#architecture-internal): 2 pages, 2 tables
 - [architecture, external](#architecture-external): 2 pages, 2 tables
-- [compliance](#compliance): 1 page, 1 table
+- [compliance](#compliance): 2 pages, 3 tables
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [core](#core): 1 page, 1 table
@@ -28,7 +28,7 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [security](#security): 4 pages, 7 tables
 - [study](#study): 4 pages, 5 tables
 
-46 tables on 36 pages.
+48 tables on 37 pages.
 
 ## 3. Tables by page
 
@@ -77,6 +77,13 @@ Every table in the numbered documents and the root standard, grouped by the page
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
 | [0027.1](../compliance/CTMS-DOC-0027_compliance_register.md#3-external-collation) | External collation | External collation | 10 rows, 6 columns | Register of external compliance instruments, each with its issuer, area, the document that maps it to our controls and its verification status. |
+
+#### [CTMS-DOC-0045 Regulatory watch through Lab_1](../compliance/CTMS-DOC-0045_regulatory_watch.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0045.1](../compliance/CTMS-DOC-0045_regulatory_watch.md#3-what-ctms-asks-for) | CTMS's subscription | What CTMS asks for | 4 rows, 4 columns | What CTMS registers for with the regulatory-watch service: its sector, its jurisdictions, and the part of its own catalogue each choice answers to. |
+| [0045.2](../compliance/CTMS-DOC-0045_regulatory_watch.md#5-where-ctms-shows-it) | How a change moves through CTMS | Where CTMS shows it | 5 rows, 4 columns | The steps from a change arriving to a recorded decision, who acts at each step, and what is written to the audit trail, so that an auditor can see that no change went unreviewed. |
 
 ### compliance, internal
 

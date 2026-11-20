@@ -264,3 +264,9 @@ documents:
   document_type: design
   rel_path: docs/reference
   status: ACTIVE
+- asset_no: CTMS-DOC-0045
+  channel: compliance
+  feature: regulatory_watch
+  document_type: design
+  rel_path: docs/compliance
+  status: ACTIVE
