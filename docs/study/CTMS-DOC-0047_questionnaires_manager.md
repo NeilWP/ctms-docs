@@ -91,18 +91,20 @@ The public version uses only formulas that are in the public domain, strung toge
 
 Governed by CTMS-DOC-0017 (licence policy) and registered in CTMS-DOC-0020 (software licences). Nothing below may be used in production until it is entered there and verified against the licence text. All statuses are TO_VERIFY at the date of this document unless stated.
 
-| Item | Believed terms | Use here | Status |
-|---|---|---|---|
-| Unicode characters | Standard character set; characters are not owned | Element code points | TO_VERIFY (check Unicode data file terms if data files are used) |
-| MathLive | MIT | Editor | TO_VERIFY |
-| MathLive Compute Engine (if used) | MIT | Optional | TO_VERIFY |
-| Open maths fonts (STIX Two, Latin Modern) | SIL Open Font Licence | Display | TO_VERIFY |
-| ISO 3534-1 | Copyrighted ISO standard, paid | Check-only, nothing copied | RESTRICTED |
-| OpenMath s_data1, s_dist1 | Derived works allowed on conditions | Check-only, nothing copied | RESTRICTED |
-| NIST e-Handbook, NIST StRD | NIST public information, credit requested | Check-only; test reference values | TO_VERIFY |
-| Rust and its libraries | Rust is MIT/Apache-2.0; each crate has its own licence | Engine | TO_VERIFY (audit every crate; avoid strong copyleft) |
-| Output for third-party packages (R, SAS, SPSS, Stata) | Generated text only | Export | TO_VERIFY |
-| Customer-supplied licensed test sets | The customer's own licence | Imported on their network | Attested by customer (section 7) |
+**Table 0047.1. Licensing**
+
+| No. | Item | Believed terms | Use here | Status |
+| --- | --- | --- | --- | --- |
+| 1 | Unicode characters | Standard character set; characters are not owned | Element code points | TO_VERIFY (check Unicode data file terms if data files are used) |
+| 2 | MathLive | MIT | Editor | TO_VERIFY |
+| 3 | MathLive Compute Engine (if used) | MIT | Optional | TO_VERIFY |
+| 4 | Open maths fonts (STIX Two, Latin Modern) | SIL Open Font Licence | Display | TO_VERIFY |
+| 5 | ISO 3534-1 | Copyrighted ISO standard, paid | Check-only, nothing copied | RESTRICTED |
+| 6 | OpenMath s_data1, s_dist1 | Derived works allowed on conditions | Check-only, nothing copied | RESTRICTED |
+| 7 | NIST e-Handbook, NIST StRD | NIST public information, credit requested | Check-only; test reference values | TO_VERIFY |
+| 8 | Rust and its libraries | Rust is MIT/Apache-2.0; each crate has its own licence | Engine | TO_VERIFY (audit every crate; avoid strong copyleft) |
+| 9 | Output for third-party packages (R, SAS, SPSS, Stata) | Generated text only | Export | TO_VERIFY |
+| 10 | Customer-supplied licensed test sets | The customer's own licence | Imported on their network | Attested by customer (section 7) |
 
 The licence of our own engine, and what we may grant to customers, is a separate decision. This is not legal advice and the position needs confirming with a lawyer before any marketplace listing.
 

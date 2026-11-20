@@ -26,9 +26,9 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [core](#core): 1 page, 1 table
 - [licensing](#licensing): 4 pages, 7 tables
 - [security](#security): 5 pages, 10 tables
-- [study](#study): 4 pages, 5 tables
+- [study](#study): 5 pages, 6 tables
 
-51 tables on 38 pages.
+52 tables on 39 pages.
 
 ## 3. Tables by page
 
@@ -292,6 +292,12 @@ Every table in the numbered documents and the root standard, grouped by the page
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
 | [0011.1](../study/CTMS-DOC-0011_subject_schedule_build.md#3-core-entities) | Core entities | Core entities | 8 rows, 4 columns | The core database tables of the subject schedule build, with the purpose and key columns of each. |
+
+#### [CTMS-DOC-0047 Questionnaire design](../study/CTMS-DOC-0047_questionnaires_manager.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0047.1](../study/CTMS-DOC-0047_questionnaires_manager.md#9-licensing) | Licensing | Licensing | 10 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ## 4. Maintenance
 

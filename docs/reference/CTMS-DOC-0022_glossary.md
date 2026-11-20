@@ -33,6 +33,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 - **Apache 2.0**: A permissive open-source licence requiring notices to be kept.
 - **API**: Application programming interface, the defined way one piece of software calls another.
 - **Asset**: Any registered CTMS object: a feature, function, table, procedure, data file, document or model, identified by a register number.
+- **Atom**: In the formula dictionary, a single, indivisible symbol: one Unicode character such as a Greek letter, a digit, an operator or a bracket. Every atom has a unique code point. Atoms carry no meaning of their own; meaning belongs to the compounds built from them.
 - **Audit trail**: Append-only, hash-chained record of who did what, when, and where required why.
 - **AWS**: Amazon Web Services, the planned cloud host for Lambda functions.
 
@@ -40,6 +41,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 
 ### B
 
+- **Bring your own licence**: The model in which a customer imports licensed statistical content under their own licence, attested in the License Manager and stored only in their own installation.
 - **BSD**: A family of permissive open-source licences.
 - **BYOK**: Bring your own key: each user supplies their own model provider key for the session, and the platform never stores it.
 
@@ -48,14 +50,17 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 ### C
 
 - **CAPA**: Corrective and preventive action, the quality process that responds to a deviation.
+- **Card Row**: The reusable control that shows data-driven cards, never more than five across, paged with a slide.
 - **CCI**: Commercially confidential information, which is redacted before public disclosure.
 - **CDASH**: CDISC Clinical Data Acquisition Standards Harmonization, standard fields for data capture forms.
 - **CDISC**: Clinical Data Interchange Standards Consortium, which publishes CDASH, SDTM, ADaM and controlled terminology.
 - **CFR**: United States Code of Federal Regulations, for example 21 CFR Part 11 on electronic records.
 - **Channel**: A functional area of the platform that groups features, such as study, core, compliance, security or licensing.
+- **Check-only rule**: The rule that external references such as ISO 3534-1, OpenMath and the NIST e-Handbook are used only to check CTMS entries, never copied from, so no licence obligation arises.
 - **Class A, B, C, D**: Data classes in CTMS-DOC-0014: subject data, study confidential, study internal and public reference.
 - **Clinician**: A role: a person who records or reviews subject-level clinical data at a site.
 - **Collation**: A set of controlled documents on one subject held in one channel folder, optionally split into internal and external halves.
+- **Compound**: In the formula dictionary, an element defined as an arrangement of atoms, slots, text and layouts, for example the normal distribution or a standard error. Every compound can be taken apart into atoms.
 - **Control code**: A stable two-letter, two-digit code for an internal control, such as DM-04, never reused or renumbered.
 - **CTIS**: Clinical Trials Information System, the EU portal for clinical trial applications under the Clinical Trials Regulation.
 - **CTMS**: The clinical trial management platform this documentation set governs.
@@ -66,6 +71,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 ### D
 
 - **Data Manager**: A role: a person who manages data quality, queries and database lock on pseudonymised data.
+- **Division**: A part of the security matrix such as Trials, Data or Quality Assurance. Roles and capabilities are held within a division, and the Manage menu shows a manager when the person holds anything in its division.
 - **DMC**: Data Monitoring Committee, the independent group that reviews accumulating safety and efficacy data.
 - **Dossier**: The assembled set of documents submitted to a regulator.
 - **DPIA**: Data protection impact assessment, required by GDPR for high-risk processing.
@@ -84,6 +90,7 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 ### F
 
 - **FDA**: United States Food and Drug Administration.
+- **Formula element**: Any entry in the formula dictionary: an atom, a layout or a compound.
 - **Frontmatter**: The YAML block at the top of a Markdown document holding its number, type, owner and status.
 
 [Back to top](#glossary)
@@ -120,8 +127,10 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 
 ### L
 
+- **Layout**: In the formula dictionary, a rule for arranging parts, such as superscript, subscript, fraction, root, over-mark, big operator with limits and stack.
 - **Level 1 to 4**: Sensitivity levels: Reference, Internal, Confidential, Restricted.
 - **LIBRARIAN**: A role: the only role that may write to the knowledge base.
+- **Licence register**: The sealed list of every external licence CTMS depends on, with each one's verification status, shown in the License Manager.
 - **LLM**: Large language model, a model that generates text from a prompt.
 - **LOINC**: Logical Observation Identifiers Names and Codes, a code system for measurements and observations.
 
@@ -179,11 +188,15 @@ Jump to a letter: [0-9](#0-9) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E]
 - **SAE**: Serious adverse event.
 - **SBOM**: Software bill of materials, a generated list of every software component and its licence.
 - **SDTM**: CDISC Study Data Tabulation Model, the standard shape for submitted tabulation data.
+- **Seal**: A recorded fingerprint (SHA-256) of a register or dictionary file, with a log of who changed it, when and why. The build fails if the file does not match its seal, so a quiet change cannot ship.
 - **SITE_ADMIN**: A role: administrator of an organisation or site workspace, owner of its naming conventions.
+- **Slide Out Row**: The reusable table control in which a master row opens to show child rows beneath it, opened by an icon or a tap on the row.
+- **Slot**: A named place in a compound that takes a value or an expression, with a type, for example the mean and variance of a normal distribution.
 - **SOP**: Standard operating procedure.
 - **SSPL**: Server Side Public Licence, the licence MongoDB uses; not an OSI open-source licence.
 - **Subject**: A person enrolled in a trial. The platform never uses "patient" except in the term of art patient-reported outcome.
 - **SUSAR**: Suspected unexpected serious adverse reaction, which has strict reporting deadlines.
+- **Symbol Dictionary**: The read-only page, and the sealed data behind it, that lists every atom, layout and compound a formula is built from and how each is written in R, Python, SAS, SPSS, Stata and SQL.
 
 [Back to top](#glossary)
 
