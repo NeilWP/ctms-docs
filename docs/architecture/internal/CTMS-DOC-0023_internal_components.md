@@ -17,6 +17,10 @@ What the platform is made of inside the controlled environment, and how the part
 
 ## 2. Components
 
+**Figure 0023.1. Components**
+
+*Provides: The platform's components (front end, services, stores, local AI and tooling) and how they depend on one another.*
+
 ```mermaid
 flowchart TB
   subgraph UI["Front end (React)"]
@@ -70,21 +74,23 @@ flowchart TB
 
 **Table 0023.1. Components**
 
-| Component | Responsibility | Technology | Status |
-|---|---|---|---|
-| Audit writer | Writes every action to the hash-chained trail | .NET, SQL Server | Planned |
-| Authorisation | Role, study membership and sensitivity checks before any read or write | .NET, stored procedures | Planned |
-| collate.py | Numbers and sorts register tables, captions tables, rebuilds the index of tables | Python | Built |
-| ctms.py | Creates, names, numbers and registers every asset | Python, SQL Server | Built |
-| ctms_registry | Issues numbers and holds asset history and event trail | SQL Server 2025 | Built |
-| Engine API | Single entry point for the front end | .NET | Proof of concept (compliance channel) |
-| Knowledge base | Documents and reference content, written only by the librarian role | Markdown, YAML | Built |
-| Ollama and local models | Local inference, no network egress | Ollama | Built (host) |
-| Prompt gate | Checks the data class of each prompt before any model call | .NET | Planned |
-| publish_docs.py | Refreshes collations, checks the register, commits and pushes documentation | Python, git | Built |
-| Qdrant | Retrieval store for reference content | Qdrant | Built (local) |
-| Study databases | Study data, pseudonymised where required | SQL Server | Planned |
-| Study Workbench | Study setup and oversight screens | React | Built (prototype) |
+*Provides: The platform's components, with the responsibility, technology and build status of each.*
+
+| No. | Component | Responsibility | Technology | Status |
+| --- | --- | --- | --- | --- |
+| 1 | Audit writer | Writes every action to the hash-chained trail | .NET, SQL Server | Planned |
+| 2 | Authorisation | Role, study membership and sensitivity checks before any read or write | .NET, stored procedures | Planned |
+| 3 | collate.py | Numbers and sorts register tables, captions tables, rebuilds the index of tables | Python | Built |
+| 4 | ctms.py | Creates, names, numbers and registers every asset | Python, SQL Server | Built |
+| 5 | ctms_registry | Issues numbers and holds asset history and event trail | SQL Server 2025 | Built |
+| 6 | Engine API | Single entry point for the front end | .NET | Proof of concept (compliance channel) |
+| 7 | Knowledge base | Documents and reference content, written only by the librarian role | Markdown, YAML | Built |
+| 8 | Ollama and local models | Local inference, no network egress | Ollama | Built (host) |
+| 9 | Prompt gate | Checks the data class of each prompt before any model call | .NET | Planned |
+| 10 | publish_docs.py | Refreshes collations, checks the register, commits and pushes documentation | Python, git | Built |
+| 11 | Qdrant | Retrieval store for reference content | Qdrant | Built (local) |
+| 12 | Study databases | Study data, pseudonymised where required | SQL Server | Planned |
+| 13 | Study Workbench | Study setup and oversight screens | React | Built (prototype) |
 
 ## 3. Layering rules
 
@@ -97,6 +103,10 @@ flowchart TB
 ## 4. Feature structure
 
 Every feature is a folder with model, view and controller, created by `ctms.py`. Features belong to a channel (a functional area). The channels in use are study, core, compliance, security, licensing and architecture.
+
+**Figure 0023.2. Feature structure**
+
+*Provides: How a channel contains features, how each feature divides into model, view and controller, and how it is registered.*
 
 ```mermaid
 flowchart LR

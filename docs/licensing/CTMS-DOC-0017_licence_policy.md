@@ -30,14 +30,16 @@ This standard governs how CTMS records, checks and complies with the licences of
 
 **Table 0017.1. Licence classes**
 
-| Class | Meaning | Examples | Handling |
-|---|---|---|---|
-| Permissive | Use, modify, redistribute with notice | MIT, BSD, Apache 2.0 | Keep notices; record in register |
-| Copyleft | Derived work carries the same terms | GPL, AGPL | Legal review before linking or distributing |
-| Community licence with use terms | Free but with acceptable-use or scale conditions | Llama community licences | Record conditions; confirm intended use complies |
-| Commercial or subscription | Paid or contract-based | SQL Server, MedDRA | Contract on file; seat and use limits tracked |
-| Public sector reuse | Published for reuse with conditions | EMA, ICH | Acknowledge source; keep official wording |
-| Provider API terms | Terms of service of a hosted model | Anthropic, Google | Data-use and retention terms checked against CTMS-DOC-0014 |
+*Provides: The licence classes (permissive, copyleft, community, commercial, public sector, provider terms), with what each means, examples and how each is handled.*
+
+| No. | Class | Meaning | Examples | Handling |
+| --- | --- | --- | --- | --- |
+| 1 | Permissive | Use, modify, redistribute with notice | MIT, BSD, Apache 2.0 | Keep notices; record in register |
+| 2 | Copyleft | Derived work carries the same terms | GPL, AGPL | Legal review before linking or distributing |
+| 3 | Community licence with use terms | Free but with acceptable-use or scale conditions | Llama community licences | Record conditions; confirm intended use complies |
+| 4 | Commercial or subscription | Paid or contract-based | SQL Server, MedDRA | Contract on file; seat and use limits tracked |
+| 5 | Public sector reuse | Published for reuse with conditions | EMA, ICH | Acknowledge source; keep official wording |
+| 6 | Provider API terms | Terms of service of a hosted model | Anthropic, Google | Data-use and retention terms checked against CTMS-DOC-0014 |
 
 ## 4. Roles
 

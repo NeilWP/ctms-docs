@@ -29,20 +29,26 @@ The United States rule on electronic records and electronic signatures. The EU c
 
 **Table 0036.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| 11.10(a) | Systems are validated for accuracy, reliability and the ability to discern invalid records | QM-05 | CTMS-DOC-0030 | Planned |
-| 11.10(b) | Accurate and complete copies of records can be produced for inspection | DM-07 | CTMS-DOC-0028 | Planned |
-| 11.10(c) | Records are protected and readily retrievable for the retention period | DM-07, DM-09 | CTMS-DOC-0028 | Planned |
-| 11.10(d) | System access is limited to authorised individuals | IS-01 | CTMS-DOC-0031 | Defined |
-| 11.10(e) | Secure, computer-generated, time-stamped audit trails record changes without hiding earlier entries | DM-04, IS-04 | CTMS-DOC-0028, CTMS-DOC-0031 | Planned |
-| 11.10(g) | Authority checks ensure only authorised individuals use the system, sign or alter a record | IS-01, IS-02 | CTMS-DOC-0031 | Defined |
-| 11.10(i) | Persons who develop, maintain or use the system have the training for their tasks | QM-06 | CTMS-DOC-0030 | Planned |
-| 11.10(k) | Documentation and change control over system operation and maintenance | QM-01, QM-04 | CTMS-DOC-0030 | Planned |
-| 11.50 and 11.70 | A signature shows printed name, date, time and meaning, and is linked to its record | IS-11 | CTMS-DOC-0031 | Planned |
-| 11.100, 11.200, 11.300 | Signatures are unique to one individual; identification codes and passwords are controlled | IS-03, IS-11 | CTMS-DOC-0031 | Planned |
+*Provides: Each requirement of 21 CFR Part 11, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 11.10(a) | Systems are validated for accuracy, reliability and the ability to discern invalid records | QM-05 | CTMS-DOC-0030 | Planned |
+| 2 | 11.10(b) | Accurate and complete copies of records can be produced for inspection | DM-07 | CTMS-DOC-0028 | Planned |
+| 3 | 11.10(c) | Records are protected and readily retrievable for the retention period | DM-07, DM-09 | CTMS-DOC-0028 | Planned |
+| 4 | 11.10(d) | System access is limited to authorised individuals | IS-01 | CTMS-DOC-0031 | Defined |
+| 5 | 11.10(e) | Secure, computer-generated, time-stamped audit trails record changes without hiding earlier entries | DM-04, IS-04 | CTMS-DOC-0028, CTMS-DOC-0031 | Planned |
+| 6 | 11.10(g) | Authority checks ensure only authorised individuals use the system, sign or alter a record | IS-01, IS-02 | CTMS-DOC-0031 | Defined |
+| 7 | 11.10(i) | Persons who develop, maintain or use the system have the training for their tasks | QM-06 | CTMS-DOC-0030 | Planned |
+| 8 | 11.10(k) | Documentation and change control over system operation and maintenance | QM-01, QM-04 | CTMS-DOC-0030 | Planned |
+| 9 | 11.50 and 11.70 | A signature shows printed name, date, time and meaning, and is linked to its record | IS-11 | CTMS-DOC-0031 | Planned |
+| 10 | 11.100, 11.200, 11.300 | Signatures are unique to one individual; identification codes and passwords are controlled | IS-03, IS-11 | CTMS-DOC-0031 | Planned |
 
 ## 4. Map
+
+**Figure 0036.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer 21 CFR Part 11.*
 
 ```mermaid
 flowchart LR

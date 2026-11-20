@@ -114,13 +114,15 @@ No module calls the Claude API directly — all paths go through this service, s
 
 **Table 0005.1. Phased Roadmap**
 
-| Phase | Scope | Demo-able outcome | Blocked on |
-|---|---|---|---|
-| 0 — Foundation | Scaffold the new backend folder (sibling to `precsion-med-react`, outside the React repo), local SQL Server dev instance, generalized MVC+Validator convention, reconcile the duplicate routing files | Backend boots, empty schema migrates cleanly against local SQL Server, React app still runs unchanged | Backend folder name confirmation (§7); local SQL Server stand-up |
-| 1 — Module A | Ingestion endpoint, semantic versioning + lineage table, CDISC Validator classes | Upload a raw dataset, promote it through `raw → standardized`, see lineage recorded | New NAS PostgreSQL instance + admin credentials (prompted for when this step is reached) |
-| 2 — Module B | Bibliography import + pgvector search, Claude-call service with audit logging (BYOK, key never persisted — §5), ICH M11 JSON/XML protocol shape | Import a BibTeX file, semantic-search references, generate a protocol section against the mocked Claude interaction | Mock Claude interaction first; real Anthropic call wired once the React BYOK key-entry UX is in place |
-| 3 — Module C | Fill in CTIS Package Builder & Validation pages, PackagingService + region mapping configs, RedactionScanner | Build a real CTIS Part I/II package from existing item-register data, redact it, download both variants | Phase 1 (artifacts to package), Phase 2 (Claude service) |
-| 4 — Module D | Superset guest-token endpoint + embedding, remote SQL Server deployment, temporal eTMF tables, Command Center + Lineage Visualizer UI | Command Center shows live dashboards, lineage graph, MSC/RFI status | New NAS Superset instance + admin credentials (prompted for when this step is reached); remote SQL Server deployment; Phases 1–3 for real data |
+*Provides: Phases of the regulatory research and dossier engine, with the scope of each, the outcome that can be demonstrated and what blocks it.*
+
+| No. | Phase | Scope | Demo-able outcome | Blocked on |
+| --- | --- | --- | --- | --- |
+| 1 | 0 — Foundation | Scaffold the new backend folder (sibling to `precsion-med-react`, outside the React repo), local SQL Server dev instance, generalized MVC+Validator convention, reconcile the duplicate routing files | Backend boots, empty schema migrates cleanly against local SQL Server, React app still runs unchanged | Backend folder name confirmation (§7); local SQL Server stand-up |
+| 2 | 1 — Module A | Ingestion endpoint, semantic versioning + lineage table, CDISC Validator classes | Upload a raw dataset, promote it through `raw → standardized`, see lineage recorded | New NAS PostgreSQL instance + admin credentials (prompted for when this step is reached) |
+| 3 | 2 — Module B | Bibliography import + pgvector search, Claude-call service with audit logging (BYOK, key never persisted — §5), ICH M11 JSON/XML protocol shape | Import a BibTeX file, semantic-search references, generate a protocol section against the mocked Claude interaction | Mock Claude interaction first; real Anthropic call wired once the React BYOK key-entry UX is in place |
+| 4 | 3 — Module C | Fill in CTIS Package Builder & Validation pages, PackagingService + region mapping configs, RedactionScanner | Build a real CTIS Part I/II package from existing item-register data, redact it, download both variants | Phase 1 (artifacts to package), Phase 2 (Claude service) |
+| 5 | 4 — Module D | Superset guest-token endpoint + embedding, remote SQL Server deployment, temporal eTMF tables, Command Center + Lineage Visualizer UI | Command Center shows live dashboards, lineage graph, MSC/RFI status | New NAS Superset instance + admin credentials (prompted for when this step is reached); remote SQL Server deployment; Phases 1–3 for real data |
 
 Phases 1–3 can proceed with the Claude call mocked/mimicked if a real key isn't supplied yet (BYOK means it may never be supplied by every user) — only Phase 4's Superset embedding strictly requires a real Superset instance to demo end-to-end (a static/storybook mock can stand in otherwise).
 
@@ -136,10 +138,12 @@ Resolved 2026-08-07:
 
 **Table 0005.2. Compliance Notes**
 
-| Requirement | Design element that satisfies it |
-|---|---|
-| 21 CFR Part 11 (electronic records/signatures, audit trail) | SQL Server temporal tables + shared `ClaudeAuditedCallService` (§5); no direct, unaudited write paths to regulated records |
-| EU Annex 11 (computerised systems) | Same temporal-table immutability; Validator-before-Controller enforcement gives a documented, testable control point |
-| CTIS Article 58 (sponsor audit trail obligations) | eTMF snapshot temporal tables (Module D) — every state change is a new immutable temporal row, never an overwrite |
-| CTIS Article 81(4) (public transparency vs. CCI/PII protection) | RedactionScanner (Module C) always emits paired Public/Confidential variants, never a single mutable document |
-| CDISC conformance (SEND/SDTM/ADaM) | Dedicated Validator classes (Module A) gating every version promotion, same pattern as the existing `CTISItemValidator` |
+*Provides: How the engine's design meets each compliance requirement, requirement against design element.*
+
+| No. | Requirement | Design element that satisfies it |
+| --- | --- | --- |
+| 1 | 21 CFR Part 11 (electronic records/signatures, audit trail) | SQL Server temporal tables + shared `ClaudeAuditedCallService` (§5); no direct, unaudited write paths to regulated records |
+| 2 | EU Annex 11 (computerised systems) | Same temporal-table immutability; Validator-before-Controller enforcement gives a documented, testable control point |
+| 3 | CTIS Article 58 (sponsor audit trail obligations) | eTMF snapshot temporal tables (Module D) — every state change is a new immutable temporal row, never an overwrite |
+| 4 | CTIS Article 81(4) (public transparency vs. CCI/PII protection) | RedactionScanner (Module C) always emits paired Public/Confidential variants, never a single mutable document |
+| 5 | CDISC conformance (SEND/SDTM/ADaM) | Dedicated Validator classes (Module A) gating every version promotion, same pattern as the existing `CTISItemValidator` |

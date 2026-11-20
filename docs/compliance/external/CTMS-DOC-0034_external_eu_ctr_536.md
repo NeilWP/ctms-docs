@@ -29,19 +29,25 @@ The EU regulation that governs the authorisation, conduct and transparency of cl
 
 **Table 0034.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| Authorisation | One application through the EU portal covers all member states concerned | CE-10, CE-01 | CTMS-DOC-0029 | Planned |
-| Transparency | Trial information and results summaries are published through the portal | CE-10 | CTMS-DOC-0029 | Planned |
-| Safety reporting | Suspected unexpected serious adverse reactions are reported electronically inside fixed times | CE-04 | CTMS-DOC-0029 | Planned |
-| Annual safety report | A development safety update is submitted each year | CE-04, CE-10 | CTMS-DOC-0029 | Planned |
-| Substantial modification | Changes with a substantial effect are assessed and notified before they are applied | QM-04, CE-10 | CTMS-DOC-0029, CTMS-DOC-0030 | Planned |
-| Informed consent | Consent requirements, including for vulnerable groups | CE-02, CE-07 | CTMS-DOC-0029 | Planned |
-| Protection of subjects | Subject rights, safety and wellbeing prevail over interests of science and society | CE-01, CE-07 | CTMS-DOC-0029 | Planned |
-| Trial master file and archiving | The master file is kept and archived for at least 25 years after the trial ends | CE-09, DM-07 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
-| Serious breach | A serious breach of the regulation or protocol is notified within seven days of awareness | QM-03, CE-10 | CTMS-DOC-0029, CTMS-DOC-0030 | Planned |
+*Provides: Each requirement of Regulation (EU) No 536/2014, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Authorisation | One application through the EU portal covers all member states concerned | CE-10, CE-01 | CTMS-DOC-0029 | Planned |
+| 2 | Transparency | Trial information and results summaries are published through the portal | CE-10 | CTMS-DOC-0029 | Planned |
+| 3 | Safety reporting | Suspected unexpected serious adverse reactions are reported electronically inside fixed times | CE-04 | CTMS-DOC-0029 | Planned |
+| 4 | Annual safety report | A development safety update is submitted each year | CE-04, CE-10 | CTMS-DOC-0029 | Planned |
+| 5 | Substantial modification | Changes with a substantial effect are assessed and notified before they are applied | QM-04, CE-10 | CTMS-DOC-0029, CTMS-DOC-0030 | Planned |
+| 6 | Informed consent | Consent requirements, including for vulnerable groups | CE-02, CE-07 | CTMS-DOC-0029 | Planned |
+| 7 | Protection of subjects | Subject rights, safety and wellbeing prevail over interests of science and society | CE-01, CE-07 | CTMS-DOC-0029 | Planned |
+| 8 | Trial master file and archiving | The master file is kept and archived for at least 25 years after the trial ends | CE-09, DM-07 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
+| 9 | Serious breach | A serious breach of the regulation or protocol is notified within seven days of awareness | QM-03, CE-10 | CTMS-DOC-0029, CTMS-DOC-0030 | Planned |
 
 ## 4. Map
+
+**Figure 0034.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer Regulation (EU) No 536/2014.*
 
 ```mermaid
 flowchart LR

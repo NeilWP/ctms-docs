@@ -29,8 +29,10 @@ Each control has a stable code that is never reused or renumbered, so external d
 
 **Table 0030.1. Controls**
 
+*Provides: The 10 controls of the quality management policy, each with a stable code, statement, owner role, evidence and status.*
+
 | Code | Control | Owner role | Evidence | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | QM-01 | Document and asset control: register-issued numbers, versions, approvals and retirement, never deletion | SITE_ADMIN | CTMS-STD-001, CTMS-DOC-0001 | Built |
 | QM-02 | Procedure management: every procedure is a controlled document with an owner and a review date | SITE_ADMIN | Document register | Planned |
 | QM-03 | Deviation and corrective action: deviations, incidents and serious breaches are recorded and closed with a corrective and preventive action | SITE_ADMIN | Deviation log | Planned |

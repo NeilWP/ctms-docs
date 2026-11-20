@@ -21,6 +21,8 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 
 **Table 0020.1. Platform and infrastructure**
 
+*Provides: Register of platform and infrastructure software (databases, model server, vector store, analytics, NAS and host operating system), with use, licence, cost, notes and verification status.*
+
 | No. | Software | Used for | Licence | Cost | Notes | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | SW-001 | Apache Superset | Analytics (later) | Apache 2.0 | Free | Not yet deployed | TO_VERIFY |
@@ -41,6 +43,8 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 
 **Table 0020.2. Application stack**
 
+*Provides: Register of application stack software (front end, back end, languages and libraries), with use, licence, notes and verification status.*
+
 | No. | Software | Used for | Licence | Notes | Status |
 | --- | --- | --- | --- | --- | --- |
 | SW-014 | .NET runtime and ASP.NET | Engine backend | MIT |  | TO_VERIFY |
@@ -60,6 +64,8 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 ## 4. Hosted services
 
 **Table 0020.3. Hosted services**
+
+*Provides: Register of hosted services the platform uses or plans to use, with use, terms and notes.*
 
 | No. | Service | Used for | Terms | Notes |
 | --- | --- | --- | --- | --- |

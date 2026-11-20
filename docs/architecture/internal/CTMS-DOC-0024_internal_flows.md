@@ -17,6 +17,10 @@ How data and requests move inside the controlled environment, where each part ru
 
 ## 2. Request and audit flow
 
+**Figure 0024.1. Request and audit flow**
+
+*Provides: The path of a request from user through the engine and authorisation to the study database, with an audit entry for both permitted and denied requests.*
+
 ```mermaid
 sequenceDiagram
   participant U as User or agent
@@ -44,6 +48,10 @@ sequenceDiagram
 ```
 
 ## 3. Hosts and network
+
+**Figure 0024.2. Hosts and network**
+
+*Provides: Where each part runs: the controlled desktop, the NAS and the hosted proof of concept, and how they connect.*
 
 ```mermaid
 flowchart TB
@@ -76,13 +84,19 @@ flowchart TB
 
 **Table 0024.1. Hosts**
 
-| Host | Runs | Reachable from | Notes |
-|---|---|---|---|
-| Controlled desktop | Engine API, SQL Server register, Ollama, tooling, front end | The desktop only | Ollama listens on localhost only, so nothing else can reach it |
-| Hosted proof of concept | Proof-of-concept database and tunnel | Public, through the tunnel | Proof of concept only; no Class A or B data |
-| NAS | Qdrant and other services | Local network | Not for subject data until the residency rules in CTMS-DOC-0014 are met |
+*Provides: The hosts the platform runs on, what runs on each, where each can be reached from and notes.*
+
+| No. | Host | Runs | Reachable from | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | Controlled desktop | Engine API, SQL Server register, Ollama, tooling, front end | The desktop only | Ollama listens on localhost only, so nothing else can reach it |
+| 2 | Hosted proof of concept | Proof-of-concept database and tunnel | Public, through the tunnel | Proof of concept only; no Class A or B data |
+| 3 | NAS | Qdrant and other services | Local network | Not for subject data until the residency rules in CTMS-DOC-0014 are met |
 
 ## 4. Change and publication flow
+
+**Figure 0024.3. Change and publication flow**
+
+*Provides: How a change moves from creation through numbering, collation and checking to publication, with code kept local and documents pushed.*
 
 ```mermaid
 flowchart LR

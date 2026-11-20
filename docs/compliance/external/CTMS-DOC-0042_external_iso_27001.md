@@ -29,19 +29,25 @@ The international standard for an information security management system. Certif
 
 **Table 0042.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| Clauses 4 and 5 | Context, scope and leadership commitment | QM-10 | CTMS-DOC-0030 | Planned |
-| Clause 6 | Information security risks are assessed and treated; a statement of applicable controls is kept | IS-12, QM-08 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
-| Clause 7 | Competence, awareness and controlled documented information | QM-06, QM-01 | CTMS-DOC-0030 | Planned |
-| Clause 9 | Monitoring, internal audit and management review | QM-07, QM-10 | CTMS-DOC-0030 | Planned |
-| Clause 10 | Nonconformity and continual improvement | QM-03 | CTMS-DOC-0030 | Planned |
-| Annex A, organisational | Access, suppliers, incidents, continuity and compliance controls | IS-01, IS-10, IS-06, IS-09 | CTMS-DOC-0031 | Planned |
-| Annex A, people | Screening, awareness and leaving procedures | IS-07, QM-06 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
-| Annex A, physical | Secure areas and equipment | IS-13 | CTMS-DOC-0031 | Planned |
-| Annex A, technological | Authentication, encryption, logging, vulnerabilities and secure configuration | IS-03, IS-05, IS-04, IS-08 | CTMS-DOC-0031 | Planned |
+*Provides: Each requirement of ISO/IEC 27001:2022, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Clauses 4 and 5 | Context, scope and leadership commitment | QM-10 | CTMS-DOC-0030 | Planned |
+| 2 | Clause 6 | Information security risks are assessed and treated; a statement of applicable controls is kept | IS-12, QM-08 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
+| 3 | Clause 7 | Competence, awareness and controlled documented information | QM-06, QM-01 | CTMS-DOC-0030 | Planned |
+| 4 | Clause 9 | Monitoring, internal audit and management review | QM-07, QM-10 | CTMS-DOC-0030 | Planned |
+| 5 | Clause 10 | Nonconformity and continual improvement | QM-03 | CTMS-DOC-0030 | Planned |
+| 6 | Annex A, organisational | Access, suppliers, incidents, continuity and compliance controls | IS-01, IS-10, IS-06, IS-09 | CTMS-DOC-0031 | Planned |
+| 7 | Annex A, people | Screening, awareness and leaving procedures | IS-07, QM-06 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
+| 8 | Annex A, physical | Secure areas and equipment | IS-13 | CTMS-DOC-0031 | Planned |
+| 9 | Annex A, technological | Authentication, encryption, logging, vulnerabilities and secure configuration | IS-03, IS-05, IS-04, IS-08 | CTMS-DOC-0031 | Planned |
 
 ## 4. Map
+
+**Figure 0042.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer ISO/IEC 27001:2022.*
 
 ```mermaid
 flowchart LR

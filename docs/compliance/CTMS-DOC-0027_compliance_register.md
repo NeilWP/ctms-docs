@@ -27,6 +27,8 @@ The compliance collation has two halves. The internal half is our own policies a
 
 **Table 0027.1. External collation**
 
+*Provides: Register of external compliance instruments, each with its issuer, area, the document that maps it to our controls and its verification status.*
+
 | No. | Identifier | Issuer | Area | Document | Verification |
 | --- | --- | --- | --- | --- | --- |
 | EB-001 | 21 CFR Part 11 | United States Food and Drug Administration | Electronic records (US) | CTMS-DOC-0036 | TO_VERIFY |
@@ -41,6 +43,10 @@ The compliance collation has two halves. The internal half is our own policies a
 | EB-010 | WMA Declaration of Helsinki | World Medical Association | Ethics | CTMS-DOC-0037 | TO_VERIFY |
 
 ## 4. How the halves connect
+
+**Figure 0027.1. How the halves connect**
+
+*Provides: How each external compliance instrument maps to the internal policies that meet its requirements.*
 
 ```mermaid
 flowchart LR

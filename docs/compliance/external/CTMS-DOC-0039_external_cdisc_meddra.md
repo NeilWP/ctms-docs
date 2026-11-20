@@ -29,17 +29,23 @@ The data standards regulators expect for captured, tabulated and analysed trial 
 
 **Table 0039.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| CDASH | Data capture forms use standard fields and terms | DM-06 | CTMS-DOC-0028 | Planned |
-| SDTM | Tabulation datasets follow the standard model for submission | DM-06 | CTMS-DOC-0028 | Planned |
-| ADaM | Analysis datasets follow the standard model and are traceable to SDTM | DM-06, DM-04 | CTMS-DOC-0028 | Planned |
-| Define-XML | Dataset metadata is complete and describes every variable | DM-03 | CTMS-DOC-0028 | Built |
-| Controlled terminology | Terminology versions are recorded and changes controlled | DM-03 | CTMS-DOC-0028 | Built |
-| MedDRA | Events are coded at a recorded version under a current licence | DM-06, QM-09 | CTMS-DOC-0028, CTMS-DOC-0030 | Planned |
-| WHO Drug Dictionary | Medications are coded at a recorded version under a current licence | DM-06, QM-09 | CTMS-DOC-0028, CTMS-DOC-0030 | Planned |
+*Provides: Each requirement of CDISC CDASH, SDTM, ADaM; MedDRA, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | CDASH | Data capture forms use standard fields and terms | DM-06 | CTMS-DOC-0028 | Planned |
+| 2 | SDTM | Tabulation datasets follow the standard model for submission | DM-06 | CTMS-DOC-0028 | Planned |
+| 3 | ADaM | Analysis datasets follow the standard model and are traceable to SDTM | DM-06, DM-04 | CTMS-DOC-0028 | Planned |
+| 4 | Define-XML | Dataset metadata is complete and describes every variable | DM-03 | CTMS-DOC-0028 | Built |
+| 5 | Controlled terminology | Terminology versions are recorded and changes controlled | DM-03 | CTMS-DOC-0028 | Built |
+| 6 | MedDRA | Events are coded at a recorded version under a current licence | DM-06, QM-09 | CTMS-DOC-0028, CTMS-DOC-0030 | Planned |
+| 7 | WHO Drug Dictionary | Medications are coded at a recorded version under a current licence | DM-06, QM-09 | CTMS-DOC-0028, CTMS-DOC-0030 | Planned |
 
 ## 4. Map
+
+**Figure 0039.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer CDISC CDASH, SDTM, ADaM; MedDRA.*
 
 ```mermaid
 flowchart LR

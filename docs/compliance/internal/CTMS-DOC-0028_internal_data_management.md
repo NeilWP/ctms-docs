@@ -29,8 +29,10 @@ Each control has a stable code that is never reused or renumbered, so external d
 
 **Table 0028.1. Controls**
 
+*Provides: The 12 controls of the data management policy, each with a stable code, statement, owner role, evidence and status.*
+
 | Code | Control | Owner role | Evidence | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | DM-01 | Data classification: every dataset carries class A, B, C or D, with handling rules per class | SITE_ADMIN | CTMS-DOC-0014 | Defined |
 | DM-02 | Pseudonymisation: subject identifiers are replaced by study codes outside the site; the key is held separately | DATA_MANAGER | CTMS-DOC-0013 | Defined |
 | DM-03 | Metadata and data dictionary: every dataset and register table is described, with controlled-terminology versions recorded | DATA_MANAGER | Register data dictionary | Built |

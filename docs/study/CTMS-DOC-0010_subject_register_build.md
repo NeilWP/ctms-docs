@@ -43,22 +43,24 @@ The catalogue defines metadata only. Generators produce tables, views, indexes, 
 
 **Table 0010.1. Core entities**
 
-| Table | From domain | Notes |
-|---|---|---|
-| study.subject | subject_identification | Subject identifier (naming convention), study, site, screening and randomisation numbers, arm label, status |
-| study.subject_consent | informed_consent | Form version, signed date, type, withdrawal |
-| study.subject_eligibility | eligibility | Criterion, met flag, assessor, screening attempt |
-| study.subject_demographics | demographics | Non-identifying only |
-| study.subject_medical_history | medical_history | MedDRA coded |
-| study.subject_concomitant_medication | concomitant_medications | WHO-DD coded |
-| study.subject_adverse_event | adverse_events | Seriousness, causality, outcome, report timestamps |
-| study.subject_vital_sign | vital_signs | Timestamped, visit-linked |
-| study.subject_clinical_measurement | clinical_measurements | Test code, value, unit, reference range |
-| study.subject_questionnaire | questionnaires | Instrument, score, mode, completion date |
-| study.subject_device_data | device_data | Device id, wear time, quality flag, derived measures |
-| study.subject_protocol_deviation | protocol_deviations | Category, importance, CAPA reference |
-| study.subject_disposition | disposition | Completion or discontinuation |
-| study.subject_identity_key | (separate) | Re-identification key, site-held, level 4, separate store and permissions |
+*Provides: The core database tables of the subject register build, the design domain each comes from and notes for the builder.*
+
+| No. | Table | From domain | Notes |
+| --- | --- | --- | --- |
+| 1 | study.subject | subject_identification | Subject identifier (naming convention), study, site, screening and randomisation numbers, arm label, status |
+| 2 | study.subject_consent | informed_consent | Form version, signed date, type, withdrawal |
+| 3 | study.subject_eligibility | eligibility | Criterion, met flag, assessor, screening attempt |
+| 4 | study.subject_demographics | demographics | Non-identifying only |
+| 5 | study.subject_medical_history | medical_history | MedDRA coded |
+| 6 | study.subject_concomitant_medication | concomitant_medications | WHO-DD coded |
+| 7 | study.subject_adverse_event | adverse_events | Seriousness, causality, outcome, report timestamps |
+| 8 | study.subject_vital_sign | vital_signs | Timestamped, visit-linked |
+| 9 | study.subject_clinical_measurement | clinical_measurements | Test code, value, unit, reference range |
+| 10 | study.subject_questionnaire | questionnaires | Instrument, score, mode, completion date |
+| 11 | study.subject_device_data | device_data | Device id, wear time, quality flag, derived measures |
+| 12 | study.subject_protocol_deviation | protocol_deviations | Category, importance, CAPA reference |
+| 13 | study.subject_disposition | disposition | Completion or discontinuation |
+| 14 | study.subject_identity_key | (separate) | Re-identification key, site-held, level 4, separate store and permissions |
 
 ## 6. Audit and history
 

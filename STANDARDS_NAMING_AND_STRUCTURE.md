@@ -40,40 +40,42 @@ Given channel `study` and feature `study_object`:
 
 **Table STD-001.1. Name derivation rules (the core standard)**
 
-| Layer | Rule | Result |
-|---|---|---|
-| Feature folder | `src/channels/<channel>/<feature>/` | `src/channels/study/study_object/` |
-| Model file | `<FeaturePascal>Model.js` in `model/` | `model/StudyObjectModel.js` |
-| View file | `<FeaturePascal>View.jsx` in `view/` | `view/StudyObjectView.jsx` |
-| Controller file | `<FeaturePascal>Controller.js` in `controller/` | `controller/StudyObjectController.js` |
-| React component | PascalCase, prefixed by feature | `StudyObjectList`, `StudyObjectForm` |
-| Hook | `use<FeaturePascal><Thing>` | `useStudyObjectQuery` |
-| Feature manifest | `feature.yaml` | `study_object/feature.yaml` |
-| Feature readme | `README.md` | `study_object/README.md` |
-| Database schema | `<channel>` | `study` |
-| Database table | `<feature>` (singular) or `<feature>_<entity>` | `study.study_object`, `study.study_object_version` |
-| Primary key | `<table>_id` | `study_object_id` |
-| Foreign key column | name of the referenced PK | `study_id` |
-| Columns | `snake_case`, no abbreviations except the glossary | `sensitivity_level` |
-| Stored procedure | `usp_<feature>_<verb>` | `usp_study_object_get`, `usp_study_object_save` |
-| View (DB) | `vw_<feature>_<purpose>` | `vw_study_object_current` |
-| Constraints | `pk_`, `fk_`, `uq_`, `ck_`, `df_` + table + column | `fk_study_object_study_id` |
-| Index | `ix_<table>_<columns>` | `ix_study_object_stage` |
-| API route | `/api/v1/<channel>/<feature-kebab>/<action-or-id>` | `/api/v1/study/study-object/{id}` |
-| BFF channel handler | `<channel>.<feature>` | `study.study_object` |
-| Lambda function | `ctms-<env>-<channel>-<feature-kebab>-<verb>` | `ctms-prod-study-study-object-get` |
-| Register number | `CTMS-<KIND3>-<NNNN>`, allocated by the register, never typed by hand | `CTMS-LMB-0001` |
-| Lambda source folder | `aws/lambda/<channel>/<feature>/<verb>/` | `aws/lambda/study/study_object/get/` |
-| Lambda handler | file `handler.js`, export `handler` | `handler.handler` |
-| IAM role | `<lambda-name>-role` | `ctms-prod-study-study-object-get-role` |
-| Log group | `/aws/lambda/<lambda-name>` | as named |
-| API Gateway | `ctms-<env>-<channel>-api` | `ctms-prod-study-api` |
-| S3 bucket | `ctms-<env>-<channel>-<purpose>-<region>` | `ctms-prod-study-documents-eu-west-2` |
-| Permission (capability) | `<FEATURE_UPPER>_<ACTION_UPPER>` | `STUDY_OBJECT_READ` |
-| Role | `UPPER_SNAKE` | `TRIAL_MANAGER` |
-| Audit event | `<feature>.<action>` lower snake, dot-separated | `study_object.view` |
-| Data file (content) | `<ID>.md`, ID = `<TYPE-PREFIX>-<NNN>` | `OBJ-002.md` |
-| Config / policy file | `<purpose>.yaml` snake_case | `access_policy.yaml` |
+*Provides: How every layer's name is derived from a channel and a feature name: folders, files, database objects, routes, AWS resources, roles and audit events.*
+
+| No. | Layer | Rule | Result |
+| --- | --- | --- | --- |
+| 1 | Feature folder | `src/channels/<channel>/<feature>/` | `src/channels/study/study_object/` |
+| 2 | Model file | `<FeaturePascal>Model.js` in `model/` | `model/StudyObjectModel.js` |
+| 3 | View file | `<FeaturePascal>View.jsx` in `view/` | `view/StudyObjectView.jsx` |
+| 4 | Controller file | `<FeaturePascal>Controller.js` in `controller/` | `controller/StudyObjectController.js` |
+| 5 | React component | PascalCase, prefixed by feature | `StudyObjectList`, `StudyObjectForm` |
+| 6 | Hook | `use<FeaturePascal><Thing>` | `useStudyObjectQuery` |
+| 7 | Feature manifest | `feature.yaml` | `study_object/feature.yaml` |
+| 8 | Feature readme | `README.md` | `study_object/README.md` |
+| 9 | Database schema | `<channel>` | `study` |
+| 10 | Database table | `<feature>` (singular) or `<feature>_<entity>` | `study.study_object`, `study.study_object_version` |
+| 11 | Primary key | `<table>_id` | `study_object_id` |
+| 12 | Foreign key column | name of the referenced PK | `study_id` |
+| 13 | Columns | `snake_case`, no abbreviations except the glossary | `sensitivity_level` |
+| 14 | Stored procedure | `usp_<feature>_<verb>` | `usp_study_object_get`, `usp_study_object_save` |
+| 15 | View (DB) | `vw_<feature>_<purpose>` | `vw_study_object_current` |
+| 16 | Constraints | `pk_`, `fk_`, `uq_`, `ck_`, `df_` + table + column | `fk_study_object_study_id` |
+| 17 | Index | `ix_<table>_<columns>` | `ix_study_object_stage` |
+| 18 | API route | `/api/v1/<channel>/<feature-kebab>/<action-or-id>` | `/api/v1/study/study-object/{id}` |
+| 19 | BFF channel handler | `<channel>.<feature>` | `study.study_object` |
+| 20 | Lambda function | `ctms-<env>-<channel>-<feature-kebab>-<verb>` | `ctms-prod-study-study-object-get` |
+| 21 | Register number | `CTMS-<KIND3>-<NNNN>`, allocated by the register, never typed by hand | `CTMS-LMB-0001` |
+| 22 | Lambda source folder | `aws/lambda/<channel>/<feature>/<verb>/` | `aws/lambda/study/study_object/get/` |
+| 23 | Lambda handler | file `handler.js`, export `handler` | `handler.handler` |
+| 24 | IAM role | `<lambda-name>-role` | `ctms-prod-study-study-object-get-role` |
+| 25 | Log group | `/aws/lambda/<lambda-name>` | as named |
+| 26 | API Gateway | `ctms-<env>-<channel>-api` | `ctms-prod-study-api` |
+| 27 | S3 bucket | `ctms-<env>-<channel>-<purpose>-<region>` | `ctms-prod-study-documents-eu-west-2` |
+| 28 | Permission (capability) | `<FEATURE_UPPER>_<ACTION_UPPER>` | `STUDY_OBJECT_READ` |
+| 29 | Role | `UPPER_SNAKE` | `TRIAL_MANAGER` |
+| 30 | Audit event | `<feature>.<action>` lower snake, dot-separated | `study_object.view` |
+| 31 | Data file (content) | `<ID>.md`, ID = `<TYPE-PREFIX>-<NNN>` | `OBJ-002.md` |
+| 32 | Config / policy file | `<purpose>.yaml` snake_case | `access_policy.yaml` |
 
 Transforms: **Pascal** = capitalise each `_` segment and join; **kebab** = replace `_` with `-`; **UPPER** = uppercase. These are the only permitted transforms.
 
@@ -83,18 +85,20 @@ A **collation** is a set of controlled documents on one subject, held in one cha
 
 **Table STD-001.2. Collation prefixes and external reference names**
 
-| Item | Rule | Example |
-|---|---|---|
-| Internal collation | Feature name starts `internal_`; the prefix does not count towards the three-word limit; the document is filed in the `internal/` sub-folder of its channel | `docs/compliance/internal/CTMS-DOC-0028_internal_data_management.md` |
-| External collation | Feature name starts `external_` followed by the body's own short identifier; the document is filed in the `external/` sub-folder of its channel | `docs/compliance/external/CTMS-DOC-0033_external_ich_e6r3.md` |
-| Index documents | A register or overview of a channel stays at the channel folder root, outside both sub-folders | `docs/compliance/CTMS-DOC-0027_compliance_register.md` |
-| Moving a document | A document that predates the rule is moved with `ctms.py move <number> --to internal` or `--to external`; the register records the move and the number does not change | `CTMS-DOC-0004` |
-| External identifier | Use the identifier the issuing body itself uses, lower snake_case: ICH, ISO, IEC, CFR, CDISC, GDPR, EU regulation or directive number | `external_gdpr_2016_679` |
-| External reference field | A document in an external collation carries `external_ref` in its frontmatter, set with `--extref`, holding the official identifier exactly as the body writes it | `external_ref: "ICH E6(R3)"` |
-| One instrument per document | An external document covers one instrument, or one closely bound family from one body | `external_ich_e2_safety` for ICH E2A, E2B(R3) and E2F |
-| Requirement mapping | An external document holds a table mapping each requirement to an internal control code and the internal document that meets it | Table in `CTMS-DOC-0033` |
-| Control codes | Internal controls carry a stable code, two letters and two digits, that is never reused or renumbered | `DM-04` |
-| Verification | The external reference is checked against the issuing body's text, with date and reviewer, before a mapping is marked verified | Status `TO_VERIFY` until then |
+*Provides: The rules for internal and external collations: name prefixes, sub-folders, official external reference names, control codes and how moves are recorded.*
+
+| No. | Item | Rule | Example |
+| --- | --- | --- | --- |
+| 1 | Internal collation | Feature name starts `internal_`; the prefix does not count towards the three-word limit; the document is filed in the `internal/` sub-folder of its channel | `docs/compliance/internal/CTMS-DOC-0028_internal_data_management.md` |
+| 2 | External collation | Feature name starts `external_` followed by the body's own short identifier; the document is filed in the `external/` sub-folder of its channel | `docs/compliance/external/CTMS-DOC-0033_external_ich_e6r3.md` |
+| 3 | Index documents | A register or overview of a channel stays at the channel folder root, outside both sub-folders | `docs/compliance/CTMS-DOC-0027_compliance_register.md` |
+| 4 | Moving a document | A document that predates the rule is moved with `ctms.py move <number> --to internal` or `--to external`; the register records the move and the number does not change | `CTMS-DOC-0004` |
+| 5 | External identifier | Use the identifier the issuing body itself uses, lower snake_case: ICH, ISO, IEC, CFR, CDISC, GDPR, EU regulation or directive number | `external_gdpr_2016_679` |
+| 6 | External reference field | A document in an external collation of a channel that holds outside instruments (currently `compliance`) carries `external_ref` in its frontmatter, set with `--extref`, holding the official identifier exactly as the body writes it. External views in other channels, such as architecture, do not | `external_ref: "ICH E6(R3)"` |
+| 7 | One instrument per document | An external document covers one instrument, or one closely bound family from one body | `external_ich_e2_safety` for ICH E2A, E2B(R3) and E2F |
+| 8 | Requirement mapping | An external document holds a table mapping each requirement to an internal control code and the internal document that meets it | Table in `CTMS-DOC-0033` |
+| 9 | Control codes | Internal controls carry a stable code, two letters and two digits, that is never reused or renumbered | `DM-04` |
+| 10 | Verification | The external reference is checked against the issuing body's text, with date and reviewer, before a mapping is marked verified | Status `TO_VERIFY` until then |
 
 The tool enforces the folder rules and the external reference rules: `ctms.py new document` refuses an `external_` feature without `--extref`, and refuses `--extref` on any other feature.
 

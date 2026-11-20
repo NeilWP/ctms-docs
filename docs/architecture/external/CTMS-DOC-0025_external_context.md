@@ -17,6 +17,10 @@ The platform seen from outside: who uses it, which organisations and systems it 
 
 ## 2. System context
 
+**Figure 0025.1. System context**
+
+*Provides: The platform in context: the people and agents who use it, and the regulators, study bodies and sites it exchanges information with.*
+
 ```mermaid
 flowchart LR
   subgraph PEOPLE["People and agents"]
@@ -63,16 +67,22 @@ flowchart LR
 
 **Table 0025.1. External parties**
 
-| Party | Direction | What passes | Status |
-|---|---|---|---|
-| CTIS | Out | Application dossier and reports | Planned; manual submission until an integration is decided |
-| Data Monitoring Committee | Out | Unblinded safety and efficacy reports, restricted | Planned |
-| Ethics committee | In and out | Review packs and opinions | Planned, manual |
-| EMA and FDA | In | Public reference content and guidance | In use as reference data |
-| Sites and wearables | In | Subject data under the study protocol | Planned |
-| Sponsor | Out | Status and oversight views | Planned |
+*Provides: The external parties the platform exchanges information with, the direction, what passes and the status of each.*
+
+| No. | Party | Direction | What passes | Status |
+| --- | --- | --- | --- | --- |
+| 1 | CTIS | Out | Application dossier and reports | Planned; manual submission until an integration is decided |
+| 2 | Data Monitoring Committee | Out | Unblinded safety and efficacy reports, restricted | Planned |
+| 3 | Ethics committee | In and out | Review packs and opinions | Planned, manual |
+| 4 | EMA and FDA | In | Public reference content and guidance | In use as reference data |
+| 5 | Sites and wearables | In | Subject data under the study protocol | Planned |
+| 6 | Sponsor | Out | Status and oversight views | Planned |
 
 ## 3. Boundary and trust
+
+**Figure 0025.2. Boundary and trust**
+
+*Provides: The trust boundary: which data classes stay inside, which controls sit at the edge and what may leave.*
 
 ```mermaid
 flowchart TB

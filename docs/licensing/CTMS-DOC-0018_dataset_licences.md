@@ -19,6 +19,8 @@ Register of external datasets, vocabularies and reference sources, with licence 
 
 **Table 0018.1. Register**
 
+*Provides: Register of external reference datasets (EMA, ICH, EUR-Lex, MedDRA, WHO-DD, CDISC, LOINC, PubMed, synthetic data), with use, licence or terms, cost, obligations and verification status.*
+
 | No. | Dataset | Used for | Licence or terms | Cost | Key obligations | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | DS-001 | CDISC CDASH and SDTM standards | Data capture and tabulation alignment | CDISC copyright licence for standards | Free to use per CDISC terms | Attribution; do not republish modified standards as CDISC | TO_VERIFY |

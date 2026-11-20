@@ -41,16 +41,18 @@ Data specification: `study/subject_schedule` data file (`spec.yaml`). Build rule
 
 **Table 0009.1. Domains**
 
-| Domain | Purpose |
-|---|---|
-| schedule_definition | The schedule as a whole: study, protocol version, arm, effective dates, status |
-| visit_definitions | Each visit: code (per the trial naming convention), name, target day, window before and after, mandatory or optional, visit type |
-| procedure_assignments | The matrix of which assessments and procedures occur at which visit, for which arm, and whether mandatory |
-| intervention_schedule | Investigational product or intervention per arm: product, dose, route, frequency, start and end relative to randomisation, dose-modification rules |
-| questionnaire_schedule | Which instruments are completed at which visits and in which mode |
-| device_schedule | Wearable provisioning, wear periods, data upload expectations and return |
-| visit_window_rules | Allowed windows, handling of missed and out-of-window visits, and unscheduled visits |
-| schedule_amendments | Protocol amendments: version, effective date, change summary and which subjects move to the new schedule |
+*Provides: The domains of the subject schedule of assessments, with the purpose of each.*
+
+| No. | Domain | Purpose |
+| --- | --- | --- |
+| 1 | schedule_definition | The schedule as a whole: study, protocol version, arm, effective dates, status |
+| 2 | visit_definitions | Each visit: code (per the trial naming convention), name, target day, window before and after, mandatory or optional, visit type |
+| 3 | procedure_assignments | The matrix of which assessments and procedures occur at which visit, for which arm, and whether mandatory |
+| 4 | intervention_schedule | Investigational product or intervention per arm: product, dose, route, frequency, start and end relative to randomisation, dose-modification rules |
+| 5 | questionnaire_schedule | Which instruments are completed at which visits and in which mode |
+| 6 | device_schedule | Wearable provisioning, wear periods, data upload expectations and return |
+| 7 | visit_window_rules | Allowed windows, handling of missed and out-of-window visits, and unscheduled visits |
+| 8 | schedule_amendments | Protocol amendments: version, effective date, change summary and which subjects move to the new schedule |
 
 ## 4. Visit codes and windows
 

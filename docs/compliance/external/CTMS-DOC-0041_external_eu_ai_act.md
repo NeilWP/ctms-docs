@@ -29,18 +29,24 @@ The EU regulation on artificial intelligence, in force since August 2024 and app
 
 **Table 0041.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| Article 4 | Staff have sufficient AI literacy | QM-06 | CTMS-DOC-0030 | Planned |
-| Article 5 | Prohibited practices are not used | AI-09 | CTMS-DOC-0032 | Planned |
-| Classification | Each use is classified by risk and the provider or deployer role recorded | AI-08, AI-01 | CTMS-DOC-0032 | Planned |
-| Article 10 | Data used for high-risk systems is governed and fit for purpose | DM-03, AI-01 | CTMS-DOC-0028, CTMS-DOC-0032 | Defined |
-| Article 12 | Events are logged automatically over the system's life | AI-05 | CTMS-DOC-0032 | Defined |
-| Article 14 | A natural person oversees the system and can intervene | AI-03 | CTMS-DOC-0032 | Planned |
-| Article 15 | Accuracy, robustness and cybersecurity are appropriate and monitored | AI-06, IS-12 | CTMS-DOC-0031, CTMS-DOC-0032 | Planned |
-| Article 50 | People are told they are interacting with AI, and AI-generated content is disclosed | AI-04 | CTMS-DOC-0032 | Planned |
+*Provides: Each requirement of Regulation (EU) 2024/1689, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Article 4 | Staff have sufficient AI literacy | QM-06 | CTMS-DOC-0030 | Planned |
+| 2 | Article 5 | Prohibited practices are not used | AI-09 | CTMS-DOC-0032 | Planned |
+| 3 | Classification | Each use is classified by risk and the provider or deployer role recorded | AI-08, AI-01 | CTMS-DOC-0032 | Planned |
+| 4 | Article 10 | Data used for high-risk systems is governed and fit for purpose | DM-03, AI-01 | CTMS-DOC-0028, CTMS-DOC-0032 | Defined |
+| 5 | Article 12 | Events are logged automatically over the system's life | AI-05 | CTMS-DOC-0032 | Defined |
+| 6 | Article 14 | A natural person oversees the system and can intervene | AI-03 | CTMS-DOC-0032 | Planned |
+| 7 | Article 15 | Accuracy, robustness and cybersecurity are appropriate and monitored | AI-06, IS-12 | CTMS-DOC-0031, CTMS-DOC-0032 | Planned |
+| 8 | Article 50 | People are told they are interacting with AI, and AI-generated content is disclosed | AI-04 | CTMS-DOC-0032 | Planned |
 
 ## 4. Map
+
+**Figure 0041.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer Regulation (EU) 2024/1689.*
 
 ```mermaid
 flowchart LR

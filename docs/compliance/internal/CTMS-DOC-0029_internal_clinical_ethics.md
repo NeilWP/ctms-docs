@@ -29,8 +29,10 @@ Each control has a stable code that is never reused or renumbered, so external d
 
 **Table 0029.1. Controls**
 
+*Provides: The 10 controls of the clinical and ethical conduct policy, each with a stable code, statement, owner role, evidence and status.*
+
 | Code | Control | Owner role | Evidence | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | CE-01 | Approvals before enrolment: ethics opinion and regulatory authorisation are recorded for the protocol version in use | TRIAL_MANAGER | Approval record | Planned |
 | CE-02 | Informed consent: consent version, date and signer are recorded for every subject, with re-consent on a new version | CLINICIAN | Consent record | Planned |
 | CE-03 | Protocol adherence and deviations: deviations are recorded, assessed and linked to a corrective action | TRIAL_MANAGER | Deviation log | Planned |

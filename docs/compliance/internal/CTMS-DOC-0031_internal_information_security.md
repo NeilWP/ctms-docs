@@ -29,8 +29,10 @@ Each control has a stable code that is never reused or renumbered, so external d
 
 **Table 0031.1. Controls**
 
+*Provides: The 13 controls of the information security policy, each with a stable code, statement, owner role, evidence and status.*
+
 | Code | Control | Owner role | Evidence | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | IS-01 | Access control: role-based access to the platform; least privilege; no shared accounts | SITE_ADMIN | CTMS-DOC-0012 | Defined |
 | IS-02 | Study access: membership, sensitivity level and blinding decide what a user sees inside a study | TRIAL_ADMIN | CTMS-DOC-0013 | Defined |
 | IS-03 | Authentication and session: strong authentication, session timeout and device controls | SITE_ADMIN | CTMS-DOC-0012 | Defined |

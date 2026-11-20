@@ -29,15 +29,21 @@ Good clinical practice for the clinical investigation of medical devices on huma
 
 **Table 0040.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| Ethical considerations | Ethics review and informed consent before the investigation | CE-01, CE-02 | CTMS-DOC-0029 | Planned |
-| Clinical investigation plan | The plan defines objectives, design and device use, and is followed | CE-03 | CTMS-DOC-0029 | Planned |
-| Device accountability | The device is issued, used and returned under control | CE-08 | CTMS-DOC-0029 | Planned |
-| Adverse events and deficiencies | Adverse events and device deficiencies are recorded and reported | CE-04 | CTMS-DOC-0029 | Planned |
-| Records and data | Data and records are complete, attributable and kept | DM-04, CE-09 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
+*Provides: Each requirement of ISO 14155:2020, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Ethical considerations | Ethics review and informed consent before the investigation | CE-01, CE-02 | CTMS-DOC-0029 | Planned |
+| 2 | Clinical investigation plan | The plan defines objectives, design and device use, and is followed | CE-03 | CTMS-DOC-0029 | Planned |
+| 3 | Device accountability | The device is issued, used and returned under control | CE-08 | CTMS-DOC-0029 | Planned |
+| 4 | Adverse events and deficiencies | Adverse events and device deficiencies are recorded and reported | CE-04 | CTMS-DOC-0029 | Planned |
+| 5 | Records and data | Data and records are complete, attributable and kept | DM-04, CE-09 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
 
 ## 4. Map
+
+**Figure 0040.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer ISO 14155:2020.*
 
 ```mermaid
 flowchart LR

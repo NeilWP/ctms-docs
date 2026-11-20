@@ -29,14 +29,16 @@ Diagrams of the data landscape, the class-to-destination rules and the model cal
 
 **Table 0015.1. Internal models on the local machine**
 
-| Model | Use | Permitted data classes | Notes |
-|---|---|---|---|
-| BioMistral-7B (quantised) | Biomedical drafting and summarising | A, B, C, D | Local only; clinical text understanding |
-| Meditron 7B | Clinical question support | A, B, C, D | Local only |
-| Qwen3 8B | General reasoning, structured output to YAML | A, B, C, D | Local only |
-| Llama 3 8B | General drafting | A, B, C, D | Local only |
-| nomic-embed-text | Embeddings for retrieval | A, B, C, D | Local only |
-| all-minilm | Light embeddings | A, B, C, D | Local only |
+*Provides: The local models run through Ollama on the controlled machine, with the use of each, the data classes it may receive and notes.*
+
+| No. | Model | Use | Permitted data classes | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | BioMistral-7B (quantised) | Biomedical drafting and summarising | A, B, C, D | Local only; clinical text understanding |
+| 2 | Meditron 7B | Clinical question support | A, B, C, D | Local only |
+| 3 | Qwen3 8B | General reasoning, structured output to YAML | A, B, C, D | Local only |
+| 4 | Llama 3 8B | General drafting | A, B, C, D | Local only |
+| 5 | nomic-embed-text | Embeddings for retrieval | A, B, C, D | Local only |
+| 6 | all-minilm | Light embeddings | A, B, C, D | Local only |
 
 All run in Ollama bound to localhost on the desktop, with the context length set explicitly on every call. They are not reachable from other machines. Limits: an 8 GB GPU, so larger models partially offload to memory and run slower.
 
@@ -44,22 +46,26 @@ All run in Ollama bound to localhost on the desktop, with the context length set
 
 **Table 0015.2. Local infrastructure dependencies**
 
-| Component | Role | Location |
-|---|---|---|
-| Ollama | Model serving | Desktop, localhost only |
-| Qdrant | Vector store for retrieval | Local network host, controlled environment |
-| SQL Server 2025 | Register and study data | Local instance during demonstration |
-| Superset | Analytics, later | Controlled environment |
+*Provides: The local components the platform depends on (databases, vector store, model server), with the role and location of each.*
+
+| No. | Component | Role | Location |
+| --- | --- | --- | --- |
+| 1 | Ollama | Model serving | Desktop, localhost only |
+| 2 | Qdrant | Vector store for retrieval | Local network host, controlled environment |
+| 3 | SQL Server 2025 | Register and study data | Local instance during demonstration |
+| 4 | Superset | Analytics, later | Controlled environment |
 
 ## 5. External models
 
 **Table 0015.3. External models**
 
-| Provider and model | Use | Permitted data classes | Conditions |
-|---|---|---|---|
-| Anthropic Claude | Drafting and review of non-subject material | C, D | Bring-your-own key, session-only, never stored; audited through the Claude call service |
-| Google (Gemini family) | Optional second opinion on public and internal material | D only until approved for C | Planned; not enabled; requires a register update and approval |
-| Other external providers | As proposed | D only | Each needs an entry here before first use |
+*Provides: The hosted models the platform may call, with the use of each, the data classes permitted and the conditions that apply.*
+
+| No. | Provider and model | Use | Permitted data classes | Conditions |
+| --- | --- | --- | --- | --- |
+| 1 | Anthropic Claude | Drafting and review of non-subject material | C, D | Bring-your-own key, session-only, never stored; audited through the Claude call service |
+| 2 | Google (Gemini family) | Optional second opinion on public and internal material | D only until approved for C | Planned; not enabled; requires a register update and approval |
+| 3 | Other external providers | As proposed | D only | Each needs an entry here before first use |
 
 Class A and B data are never sent to any external model. If an external model is withdrawn or unreachable, the platform falls back to the local models above, accepting lower quality, and the fallback is noted in the audit entry.
 
@@ -67,15 +73,17 @@ Class A and B data are never sent to any external model. If an external model is
 
 **Table 0015.4. Datasets and knowledge sources**
 
-| Source | Class | Use | Licence and handling |
-|---|---|---|---|
-| EMA and CTIS reference data | D | Regulatory dossier structure | Official wording kept as published |
-| ICH guidance, EU regulations | D | Regulatory catalogue (CTMS-DOC-0006) | Public |
-| MedDRA | D (licensed) | Adverse event coding | Licence required; held in a controlled store |
-| WHO Drug Dictionary | D (licensed) | Concomitant medication coding | Licence required |
-| CDISC CDASH and SDTM standards | D | Data capture and tabulation alignment | Per CDISC terms |
-| Published literature | D | Hypothesis and methodology support | Citation retained with each use |
-| Synthetic subject data | C | Demonstration only | Generated; contains no real subjects |
+*Provides: The reference datasets and knowledge sources, with their data class, use and licence handling.*
+
+| No. | Source | Class | Use | Licence and handling |
+| --- | --- | --- | --- | --- |
+| 1 | EMA and CTIS reference data | D | Regulatory dossier structure | Official wording kept as published |
+| 2 | ICH guidance, EU regulations | D | Regulatory catalogue (CTMS-DOC-0006) | Public |
+| 3 | MedDRA | D (licensed) | Adverse event coding | Licence required; held in a controlled store |
+| 4 | WHO Drug Dictionary | D (licensed) | Concomitant medication coding | Licence required |
+| 5 | CDISC CDASH and SDTM standards | D | Data capture and tabulation alignment | Per CDISC terms |
+| 6 | Published literature | D | Hypothesis and methodology support | Citation retained with each use |
+| 7 | Synthetic subject data | C | Demonstration only | Generated; contains no real subjects |
 
 ## 7. Validation of model use
 

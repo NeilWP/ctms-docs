@@ -19,12 +19,14 @@ This standard defines where each class of CTMS data may be stored and processed,
 
 **Table 0014.1. Data classes**
 
-| Class | Examples | Sensitivity levels |
-|---|---|---|
-| A. Subject data | Subject-level records, wearable streams, questionnaires, safety narratives | 3 and 4 |
-| B. Study confidential | Protocol drafts, randomisation, monitoring findings, unblinded outputs | 3 and 4 |
-| C. Study internal | Designs, plans, schedules, templates | 2 |
-| D. Public reference | Regulations, guidance, published literature, catalogues | 1 |
+*Provides: The four data classes (A subject data, B study confidential, C study internal, D public reference), with examples and the sensitivity levels each covers.*
+
+| No. | Class | Examples | Sensitivity levels |
+| --- | --- | --- | --- |
+| 1 | A. Subject data | Subject-level records, wearable streams, questionnaires, safety narratives | 3 and 4 |
+| 2 | B. Study confidential | Protocol drafts, randomisation, monitoring findings, unblinded outputs | 3 and 4 |
+| 3 | C. Study internal | Designs, plans, schedules, templates | 2 |
+| 4 | D. Public reference | Regulations, guidance, published literature, catalogues | 1 |
 
 ## 3. Residency rules
 

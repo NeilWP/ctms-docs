@@ -29,8 +29,10 @@ Each control has a stable code that is never reused or renumbered, so external d
 
 **Table 0032.1. Controls**
 
+*Provides: The 9 controls of the AI governance policy, each with a stable code, statement, owner role, evidence and status.*
+
 | Code | Control | Owner role | Evidence | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | AI-01 | Model inventory: every model, local or hosted, is registered with owner, purpose, version and licence | SITE_ADMIN | CTMS-DOC-0015, CTMS-DOC-0019 | Defined |
 | AI-02 | Data class gate: each prompt is checked against the data class before any model call | SITE_ADMIN | CTMS-DOC-0014, CTMS-DOC-0016 | Defined |
 | AI-03 | Human oversight: a named person reviews model output before it enters a controlled record | TRIAL_MANAGER | Review record | Planned |

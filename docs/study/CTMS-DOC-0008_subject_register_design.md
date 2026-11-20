@@ -47,16 +47,18 @@ Actual subject information is stored separately from the catalogue, in subject r
 
 **Table 0008.1. Metadata**
 
-| Field | Description |
-|---|---|
-| title | Catalogue name |
-| study_id | Study the catalogue belongs to |
-| protocol_version | Protocol version the catalogue implements |
-| schema_version | Catalogue version |
-| last_updated | Revision date |
-| data_standards | For example CDASH, SDTM, MedDRA, WHO-DD |
-| jurisdictions | Regulatory applicability |
-| notes | Implementation notes |
+*Provides: The metadata fields of the subject register design (identity and control of the design) with a description of each field.*
+
+| No. | Field | Description |
+| --- | --- | --- |
+| 1 | title | Catalogue name |
+| 2 | study_id | Study the catalogue belongs to |
+| 3 | protocol_version | Protocol version the catalogue implements |
+| 4 | schema_version | Catalogue version |
+| 5 | last_updated | Revision date |
+| 6 | data_standards | For example CDASH, SDTM, MedDRA, WHO-DD |
+| 7 | jurisdictions | Regulatory applicability |
+| 8 | notes | Implementation notes |
 
 ## 5. Domain model
 
@@ -64,21 +66,23 @@ Each domain is a logical section of the subject's trial data. Repeatable domains
 
 **Table 0008.2. Domain model**
 
-| Domain | Purpose | Repeatable |
-|---|---|---|
-| subject_identification | Subject identifier, site, screening and randomisation numbers, arm, enrolment status | No |
-| informed_consent | Consent form versions signed, dates, re-consent, optional sub-study consent, withdrawal of consent | Yes |
-| eligibility | Inclusion and exclusion criteria assessed at screening, with outcome and assessor | Yes (per screening attempt) |
-| demographics | Minimal, non-identifying: age band or year of birth, sex at birth, ethnicity, country | No |
-| medical_history | Relevant prior and current conditions, MedDRA coded, with onset and ongoing status | Yes |
-| concomitant_medications | Medications taken during the trial: WHO-DD coded, dose, route, frequency, indication, start and stop | Yes |
-| adverse_events | Adverse events and serious adverse events: term, onset, end, severity, seriousness criteria, causality, action taken, outcome, expectedness, report date | Yes |
-| vital_signs | Protocol-required measurements: blood pressure, heart rate, temperature, weight, oxygen saturation | Yes |
-| clinical_measurements | Protocol-required laboratory, ECG, imaging and biomarker results with units and reference ranges | Yes |
-| questionnaires | Subject-reported outcome instruments (for example KCCQ-12, EQ-5D-5L): responses, score, date, collection mode | Yes |
-| device_data | Wearable device identifier, wear time, data-quality flag and derived summary measures | Yes |
-| protocol_deviations | Departures from the protocol: category, date, description, importance, corrective action reference | Yes |
-| disposition | Trial completion or discontinuation, reason, date and last contact | No |
+*Provides: The domains of subject trial data in the subject register, with the purpose of each and whether it repeats per subject.*
+
+| No. | Domain | Purpose | Repeatable |
+| --- | --- | --- | --- |
+| 1 | subject_identification | Subject identifier, site, screening and randomisation numbers, arm, enrolment status | No |
+| 2 | informed_consent | Consent form versions signed, dates, re-consent, optional sub-study consent, withdrawal of consent | Yes |
+| 3 | eligibility | Inclusion and exclusion criteria assessed at screening, with outcome and assessor | Yes (per screening attempt) |
+| 4 | demographics | Minimal, non-identifying: age band or year of birth, sex at birth, ethnicity, country | No |
+| 5 | medical_history | Relevant prior and current conditions, MedDRA coded, with onset and ongoing status | Yes |
+| 6 | concomitant_medications | Medications taken during the trial: WHO-DD coded, dose, route, frequency, indication, start and stop | Yes |
+| 7 | adverse_events | Adverse events and serious adverse events: term, onset, end, severity, seriousness criteria, causality, action taken, outcome, expectedness, report date | Yes |
+| 8 | vital_signs | Protocol-required measurements: blood pressure, heart rate, temperature, weight, oxygen saturation | Yes |
+| 9 | clinical_measurements | Protocol-required laboratory, ECG, imaging and biomarker results with units and reference ranges | Yes |
+| 10 | questionnaires | Subject-reported outcome instruments (for example KCCQ-12, EQ-5D-5L): responses, score, date, collection mode | Yes |
+| 11 | device_data | Wearable device identifier, wear time, data-quality flag and derived summary measures | Yes |
+| 12 | protocol_deviations | Departures from the protocol: category, date, description, importance, corrective action reference | Yes |
+| 13 | disposition | Trial completion or discontinuation, reason, date and last contact | No |
 
 Visit-level timing and what was performed at each visit are defined by the Subject Schedule (schedule of assessments) and recorded in the Visit Execution Register, not in this catalogue.
 

@@ -17,6 +17,10 @@ Diagrams for the security and sovereignty set. They show where data lives, which
 
 ## 2. Data landscape and trust zones
 
+**Figure 0016.1. Data landscape and trust zones**
+
+*Provides: Map of users, the controlled environment, external services and reference datasets, showing which paths carry which data classes.*
+
 ```mermaid
 flowchart LR
   subgraph USERS["Users (desktop only)"]
@@ -78,6 +82,10 @@ flowchart LR
 
 ## 3. Which data class may reach which destination
 
+**Figure 0016.2. Which data class may reach which destination**
+
+*Provides: Which data classes may reach local models, external models and public services, with the blocked paths marked.*
+
 ```mermaid
 flowchart TB
   A["Class A: subject data (L3, L4)"]
@@ -99,6 +107,10 @@ flowchart TB
 ```
 
 ## 4. Model call sequence
+
+**Figure 0016.3. Model call sequence**
+
+*Provides: Sequence of a model call through the prompt gate, including the data-class check and the audit entry.*
 
 ```mermaid
 sequenceDiagram
@@ -132,6 +144,10 @@ sequenceDiagram
 ```
 
 ## 5. Fallback when an external model is unavailable
+
+**Figure 0016.4. Fallback when an external model is unavailable**
+
+*Provides: What happens when an external model is unavailable: the call falls back to a local model, or stops if the data class forbids an external one.*
 
 ```mermaid
 flowchart LR

@@ -29,16 +29,18 @@ This brief tells generators how to turn the Subject Schedule Catalogue (`study/s
 
 **Table 0011.1. Core entities**
 
-| Table | Purpose | Key columns |
-|---|---|---|
-| study.schedule | One row per schedule version | study_id, protocol_version, arm_label, effective_from, effective_to, status |
-| study.schedule_visit | Visits | visit_code, visit_name, target_day, window_before_days, window_after_days, is_mandatory, visit_type |
-| study.schedule_procedure | Assessments per visit and arm | schedule_visit_id, procedure_code, is_mandatory, arm_label |
-| study.schedule_intervention | Investigational product or intervention per arm | product_code, dose, route, frequency, start_day, end_day, modification_rule |
-| study.schedule_questionnaire | Instruments per visit | instrument_code, schedule_visit_id, collection_mode |
-| study.schedule_device | Wearable provisioning and wear | device_type, provision_visit_code, wear_days, return_visit_code |
-| study.schedule_window_rule | Window and missed-visit rules | rule_code, description, deviation_category |
-| study.schedule_amendment | Protocol amendments | protocol_version, effective_date, summary, applies_to |
+*Provides: The core database tables of the subject schedule build, with the purpose and key columns of each.*
+
+| No. | Table | Purpose | Key columns |
+| --- | --- | --- | --- |
+| 1 | study.schedule | One row per schedule version | study_id, protocol_version, arm_label, effective_from, effective_to, status |
+| 2 | study.schedule_visit | Visits | visit_code, visit_name, target_day, window_before_days, window_after_days, is_mandatory, visit_type |
+| 3 | study.schedule_procedure | Assessments per visit and arm | schedule_visit_id, procedure_code, is_mandatory, arm_label |
+| 4 | study.schedule_intervention | Investigational product or intervention per arm | product_code, dose, route, frequency, start_day, end_day, modification_rule |
+| 5 | study.schedule_questionnaire | Instruments per visit | instrument_code, schedule_visit_id, collection_mode |
+| 6 | study.schedule_device | Wearable provisioning and wear | device_type, provision_visit_code, wear_days, return_visit_code |
+| 7 | study.schedule_window_rule | Window and missed-visit rules | rule_code, description, deviation_category |
+| 8 | study.schedule_amendment | Protocol amendments | protocol_version, effective_date, summary, applies_to |
 
 ## 4. Rules and constraints
 

@@ -22,6 +22,8 @@ Terms, abbreviations and product names used across the CTMS documents, in one pl
 
 **Table 0022.1. Glossary of terms**
 
+*Provides: Glossary of the terms, abbreviations and product names used across the CTMS documents, each with its meaning.*
+
 | No. | Term | Meaning |
 | --- | --- | --- |
 | G-001 | 21 CFR Part 11 | United States rule on electronic records and electronic signatures. |

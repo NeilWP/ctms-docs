@@ -27,12 +27,14 @@ This document defines how a person or an agent gets into the CTMS platform at al
 
 **Table 0012.1. Identities**
 
-| Identity type | Examples | Authentication |
-|---|---|---|
-| Human, internal | Trial manager, data manager, librarian | Single sign-on through the platform's existing auth package (the nrgCore auth reused per architecture decision), multi-factor required |
-| Human, external | Site clinician, monitor, auditor | Invited account, multi-factor required, time-boxed, scoped to named studies and sites |
-| Agent | Scaffolding agent, retrieval agent | Service identity with a registered owner (a human role), key held outside the browser, no interactive login |
-| Break-glass | Emergency access | Two named GLOBALADMIN holders, reason mandatory, reviewed within 24 hours |
+*Provides: The types of identity that can sign in to the platform (people, agents and others), with examples and how each authenticates.*
+
+| No. | Identity type | Examples | Authentication |
+| --- | --- | --- | --- |
+| 1 | Human, internal | Trial manager, data manager, librarian | Single sign-on through the platform's existing auth package (the nrgCore auth reused per architecture decision), multi-factor required |
+| 2 | Human, external | Site clinician, monitor, auditor | Invited account, multi-factor required, time-boxed, scoped to named studies and sites |
+| 3 | Agent | Scaffolding agent, retrieval agent | Service identity with a registered owner (a human role), key held outside the browser, no interactive login |
+| 4 | Break-glass | Emergency access | Two named GLOBALADMIN holders, reason mandatory, reviewed within 24 hours |
 
 ## 4. Roles
 

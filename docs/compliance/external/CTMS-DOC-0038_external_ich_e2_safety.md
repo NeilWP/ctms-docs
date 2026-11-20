@@ -29,16 +29,22 @@ The ICH family on clinical safety data: E2A defines expedited reporting, E2B(R3)
 
 **Table 0038.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| E2A | Definitions of adverse event, serious event and reaction; expedited reporting of serious unexpected reactions | CE-04 | CTMS-DOC-0029 | Planned |
-| E2A | Causality and expectedness are assessed against the reference safety information | CE-04 | CTMS-DOC-0029 | Planned |
-| E2B(R3) | Individual case safety reports use the standard electronic data elements and transmission | DM-06, CE-04 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
-| E2F | A development safety update report summarises safety for the reporting period | CE-04, CE-10 | CTMS-DOC-0029 | Planned |
-| MedDRA | Events are coded in MedDRA at a recorded version | DM-06 | CTMS-DOC-0028 | Planned |
-| Reconciliation | The safety database is reconciled with the clinical database | DM-05 | CTMS-DOC-0028 | Planned |
+*Provides: Each requirement of ICH E2A, E2B(R3), E2F, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | E2A | Definitions of adverse event, serious event and reaction; expedited reporting of serious unexpected reactions | CE-04 | CTMS-DOC-0029 | Planned |
+| 2 | E2A | Causality and expectedness are assessed against the reference safety information | CE-04 | CTMS-DOC-0029 | Planned |
+| 3 | E2B(R3) | Individual case safety reports use the standard electronic data elements and transmission | DM-06, CE-04 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
+| 4 | E2F | A development safety update report summarises safety for the reporting period | CE-04, CE-10 | CTMS-DOC-0029 | Planned |
+| 5 | MedDRA | Events are coded in MedDRA at a recorded version | DM-06 | CTMS-DOC-0028 | Planned |
+| 6 | Reconciliation | The safety database is reconciled with the clinical database | DM-05 | CTMS-DOC-0028 | Planned |
 
 ## 4. Map
+
+**Figure 0038.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer ICH E2A, E2B(R3), E2F.*
 
 ```mermaid
 flowchart LR

@@ -116,15 +116,17 @@ Controller / Validator / pages). It **reuses**, not duplicates:
 
 **Table 0004.1. Sequencing**
 
-| Step | Deliverable | Depends on |
-|---|---|---|
-| 0 | `channels/compliance/` React skeleton + routes + placeholder pages; reconcile the duplicate router first | — |
-| 1 | E1 knowledge base + ingestion + pgvector retrieval + KB page | backend folder (Plan Phase 0), NAS Postgres (Plan Phase 1) |
-| 2 | E2 QA Query end-to-end (retrieval → Claude/Ollama → cited answer) + E6 audit + E7 prompt registry | Module B `ClaudeAuditedCallService` |
-| 3 | E3 Deviation 5M + fishbone UI | E1, E2 |
-| 4 | E4 CAPA (generate-from-deviation) | E3 |
-| 5 | E5 CSV protocol + executable test cases + traceability matrix | E1 |
-| 6 | E8 validation pack + gap-mapping report; enhancements: faithfulness gate, eval harness, e-sig workflow | E2–E5, Module D audit store |
+*Provides: Build order of the compliance co-pilot: each step, what it delivers and which earlier steps it depends on.*
+
+| No. | Step | Deliverable | Depends on |
+| --- | --- | --- | --- |
+| 1 | 0 | `channels/compliance/` React skeleton + routes + placeholder pages; reconcile the duplicate router first | — |
+| 2 | 1 | E1 knowledge base + ingestion + pgvector retrieval + KB page | backend folder (Plan Phase 0), NAS Postgres (Plan Phase 1) |
+| 3 | 2 | E2 QA Query end-to-end (retrieval → Claude/Ollama → cited answer) + E6 audit + E7 prompt registry | Module B `ClaudeAuditedCallService` |
+| 4 | 3 | E3 Deviation 5M + fishbone UI | E1, E2 |
+| 5 | 4 | E4 CAPA (generate-from-deviation) | E3 |
+| 6 | 5 | E5 CSV protocol + executable test cases + traceability matrix | E1 |
+| 7 | 6 | E8 validation pack + gap-mapping report; enhancements: faithfulness gate, eval harness, e-sig workflow | E2–E5, Module D audit store |
 
 **MVP demo:** steps 0–2 — upload a folder of SOPs, ask a plain-language QA question, get a source-cited answer, see the audit row. That alone matches ComplianceGxP's core loop.
 

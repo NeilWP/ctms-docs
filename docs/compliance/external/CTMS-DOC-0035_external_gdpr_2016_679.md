@@ -29,20 +29,26 @@ The EU regulation on the processing of personal data. Health data is a special c
 
 **Table 0035.1. Requirements and controls**
 
-| Source reference | Requirement | Controls | Internal documents | Status |
-|---|---|---|---|---|
-| Article 5 | Lawfulness, purpose limitation, minimisation, accuracy, storage limitation, integrity and accountability | DM-01, DM-07 | CTMS-DOC-0028 | Planned |
-| Articles 6 and 9 | A lawful basis for processing and a condition for special category health data | DM-01, CE-02 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
-| Articles 12 to 22 | Rights of the data subject: information, access, correction, erasure, restriction, objection | DM-11 | CTMS-DOC-0028 | Planned |
-| Article 25 | Data protection by design and by default | DM-02, IS-01 | CTMS-DOC-0028, CTMS-DOC-0031 | Defined |
-| Article 28 | Processors act only on instruction and are bound by contract | QM-09, IS-10 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
-| Article 30 | Records of processing activities are kept | DM-12 | CTMS-DOC-0028 | Planned |
-| Article 32 | Security of processing appropriate to the risk, including encryption and logging | IS-05, IS-01, IS-04 | CTMS-DOC-0031 | Planned |
-| Articles 33 and 34 | Personal data breaches are notified to the authority within 72 hours where required, and to subjects where high risk | IS-06 | CTMS-DOC-0031 | Planned |
-| Article 35 | A data protection impact assessment is made for high-risk processing | DM-12 | CTMS-DOC-0028 | Planned |
-| Chapter V | Transfers outside the EU need a lawful transfer mechanism | DM-10 | CTMS-DOC-0028 | Defined |
+*Provides: Each requirement of Regulation (EU) 2016/679, the internal controls and documents that meet it, and how far each is built.*
+
+| No. | Source reference | Requirement | Controls | Internal documents | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Article 5 | Lawfulness, purpose limitation, minimisation, accuracy, storage limitation, integrity and accountability | DM-01, DM-07 | CTMS-DOC-0028 | Planned |
+| 2 | Articles 6 and 9 | A lawful basis for processing and a condition for special category health data | DM-01, CE-02 | CTMS-DOC-0028, CTMS-DOC-0029 | Planned |
+| 3 | Articles 12 to 22 | Rights of the data subject: information, access, correction, erasure, restriction, objection | DM-11 | CTMS-DOC-0028 | Planned |
+| 4 | Article 25 | Data protection by design and by default | DM-02, IS-01 | CTMS-DOC-0028, CTMS-DOC-0031 | Defined |
+| 5 | Article 28 | Processors act only on instruction and are bound by contract | QM-09, IS-10 | CTMS-DOC-0030, CTMS-DOC-0031 | Planned |
+| 6 | Article 30 | Records of processing activities are kept | DM-12 | CTMS-DOC-0028 | Planned |
+| 7 | Article 32 | Security of processing appropriate to the risk, including encryption and logging | IS-05, IS-01, IS-04 | CTMS-DOC-0031 | Planned |
+| 8 | Articles 33 and 34 | Personal data breaches are notified to the authority within 72 hours where required, and to subjects where high risk | IS-06 | CTMS-DOC-0031 | Planned |
+| 9 | Article 35 | A data protection impact assessment is made for high-risk processing | DM-12 | CTMS-DOC-0028 | Planned |
+| 10 | Chapter V | Transfers outside the EU need a lawful transfer mechanism | DM-10 | CTMS-DOC-0028 | Defined |
 
 ## 4. Map
+
+**Figure 0035.1. Map**
+
+*Provides: Which internal policy documents hold the controls that answer Regulation (EU) 2016/679.*
 
 ```mermaid
 flowchart LR

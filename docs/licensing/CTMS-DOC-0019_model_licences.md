@@ -19,6 +19,8 @@ Register of external models, local and hosted, with licence and provider terms. 
 
 **Table 0019.1. Local models (weights run on the controlled machine)**
 
+*Provides: Register of local model weights, with origin, licence, whether commercial use is allowed, obligations and verification status.*
+
 | No. | Model | Origin | Licence | Commercial use | Key obligations | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | MD-001 | all-minilm | Sentence-transformers project | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
@@ -33,6 +35,8 @@ Models are pulled through Ollama. The Ollama model library entry and the model c
 ## 3. Hosted models (called over a provider API)
 
 **Table 0019.2. Hosted models (called over a provider API)**
+
+*Provides: Register of hosted models called over a provider API, with terms, the data-handling points still to confirm and verification status.*
 
 | No. | Provider and model | Terms | Data handling to confirm | Allowed data classes | Status |
 | --- | --- | --- | --- | --- | --- |

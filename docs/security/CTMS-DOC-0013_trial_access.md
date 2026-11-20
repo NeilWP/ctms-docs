@@ -26,12 +26,14 @@ Having a platform account (CTMS-DOC-0012) does not give access to any trial. Thi
 
 **Table 0013.1. Sensitivity levels**
 
-| Level | Name | Typical content | Who may open |
-|---|---|---|---|
-| 1 | Reference | Public guidance, catalogues | Any signed-in user |
-| 2 | Internal | Designs, plans, templates | Study members |
-| 3 | Confidential | Protocol drafts, schedules, monitoring reports, pseudonymised data | Named roles on the study; access is logged |
-| 4 | Restricted | Identifiable subject data, randomisation, unblinded data, SAE narratives, DMC material | Named people only; a stated reason is required on each open |
+*Provides: The four sensitivity levels (Reference, Internal, Confidential, Restricted), what each typically holds and who may open it.*
+
+| No. | Level | Name | Typical content | Who may open |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | Reference | Public guidance, catalogues | Any signed-in user |
+| 2 | 2 | Internal | Designs, plans, templates | Study members |
+| 3 | 3 | Confidential | Protocol drafts, schedules, monitoring reports, pseudonymised data | Named roles on the study; access is logged |
+| 4 | 4 | Restricted | Identifiable subject data, randomisation, unblinded data, SAE narratives, DMC material | Named people only; a stated reason is required on each open |
 
 Each object carries its level in its frontmatter and in the register, and the access policy file resolves level plus role to allow or deny.
 

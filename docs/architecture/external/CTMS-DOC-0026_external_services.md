@@ -17,6 +17,10 @@ Every external service, dataset and hosting dependency the platform touches, wit
 
 ## 2. External connections
 
+**Figure 0026.1. External connections**
+
+*Provides: The external connections (hosted models, reference datasets, hosting and services) and the data class each may carry.*
+
 ```mermaid
 flowchart LR
   subgraph CORE["CTMS controlled environment"]
@@ -53,17 +57,23 @@ flowchart LR
 
 **Table 0026.1. External dependencies**
 
-| Dependency | Kind | Direction | Data class allowed | Status |
-|---|---|---|---|---|
-| Amazon Web Services | Hosting | Out, later | C, D, until residency is decided | Planned |
-| Anthropic Claude | Model | Out | C if approved, D | In use, session key only |
-| CDISC, ICH, EMA, EUR-Lex, LOINC, PubMed | Datasets | In | D | In use or planned |
-| Cloudflare Tunnel | Hosting | In to engine API | No A or B data | Proof of concept only |
-| GitHub | Hosting | Out | Documentation only, never code or subject data | In use |
-| Google Gemini | Model | Out | D | Planned, not enabled |
-| MedDRA and WHO-DD | Datasets | In | D | Planned, licence to confirm |
+*Provides: The external dependencies (models, datasets, hosting and services), with kind, direction, the data class allowed and status.*
+
+| No. | Dependency | Kind | Direction | Data class allowed | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Amazon Web Services | Hosting | Out, later | C, D, until residency is decided | Planned |
+| 2 | Anthropic Claude | Model | Out | C if approved, D | In use, session key only |
+| 3 | CDISC, ICH, EMA, EUR-Lex, LOINC, PubMed | Datasets | In | D | In use or planned |
+| 4 | Cloudflare Tunnel | Hosting | In to engine API | No A or B data | Proof of concept only |
+| 5 | GitHub | Hosting | Out | Documentation only, never code or subject data | In use |
+| 6 | Google Gemini | Model | Out | D | Planned, not enabled |
+| 7 | MedDRA and WHO-DD | Datasets | In | D | Planned, licence to confirm |
 
 ## 3. External model call
+
+**Figure 0026.2. External model call**
+
+*Provides: Sequence of an external model call, including the fallback to a local model and the audit entry.*
 
 ```mermaid
 sequenceDiagram
@@ -92,6 +102,10 @@ sequenceDiagram
 ```
 
 ## 4. Hosting path for a future production deployment
+
+**Figure 0026.3. Hosting path for a future production deployment**
+
+*Provides: The planned production hosting path from users to edge, API, functions and database, with region and identity provider still open.*
 
 ```mermaid
 flowchart LR
