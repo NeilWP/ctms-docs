@@ -11,8 +11,6 @@ created: 2026-11-20
 
 # Platform access security
 
-# Platform access security
-
 ## 1. Purpose and scope
 
 This document defines how a person or an agent gets into the CTMS platform at all, before any study is opened. Access to an individual trial is covered in the trial access design (CTMS-DOC-0013). Where data may physically go is covered in the data sovereignty standard (CTMS-DOC-0014). Model and dataset dependencies are in the AI dependency register (CTMS-DOC-0015).

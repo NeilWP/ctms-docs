@@ -11,8 +11,6 @@ created: 2026-11-20
 
 # Data sovereignty and residency
 
-# Data sovereignty and residency
-
 ## 1. Purpose and scope
 
 This standard defines where each class of CTMS data may be stored and processed, and what may leave the controlled environment. It governs hosting, backups, model calls, third-party services and exports. It applies to every channel.

@@ -11,8 +11,6 @@ created: 2026-11-20
 
 # Trial access security
 
-# Trial access security
-
 ## 1. Purpose and scope
 
 Having a platform account (CTMS-DOC-0012) does not give access to any trial. This document defines how access to a single study, such as CTMS-CV-001, is granted, limited and evidenced, covering the study objects, the subject data, the blinded and unblinded views, and the people at sites.
