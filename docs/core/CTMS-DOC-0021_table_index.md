@@ -45,7 +45,11 @@ Every table in the numbered documents and in the root standard, listed once, so 
 | T-022 | 0020.2 | CTMS-DOC-0020 | Application stack |
 | T-023 | 0020.3 | CTMS-DOC-0020 | Hosted services |
 | T-024 | 0022.1 | CTMS-DOC-0022 | Glossary of terms |
-| T-025 | 0021.1 | CTMS-DOC-0021 | Index of tables |
+| T-025 | 0023.1 | CTMS-DOC-0023 | Components |
+| T-026 | 0024.1 | CTMS-DOC-0024 | Hosts |
+| T-027 | 0025.1 | CTMS-DOC-0025 | External parties |
+| T-028 | 0026.1 | CTMS-DOC-0026 | External dependencies |
+| T-029 | 0021.1 | CTMS-DOC-0021 | Index of tables |
 
 ## 3. Maintenance
 
