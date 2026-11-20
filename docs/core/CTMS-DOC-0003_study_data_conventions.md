@@ -12,7 +12,7 @@ migrated_from: "precsion-med-react/docs/STUDY_DATA_CONVENTIONS.md"
 
 # Study Workbench data conventions (YAML and Markdown)
 
-# Study Workbench: data conventions (for humans and agents)
+## Study Workbench: data conventions (for humans and agents)
 
 Principle: **YAML and Markdown are the source of truth.** Everything the Study Workbench shows is a plain file under `public/data/study/`. No rebuild is needed to change content. Agents read and write these files directly; the React app is only a viewer/editor over them.
 

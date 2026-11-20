@@ -12,8 +12,6 @@ migrated_from: "MedTec-Compliance/ctms-Code/001 STANDARDS/ctmsRegulatoryStandard
 
 # Regulatory standards catalogue
 
-# Regulatory Standards Catalogue
-
 Machine-readable catalogue of EU/UK/US regulatory standards for:
 1. Formularies
 2. Active Pharmaceutical Ingredients (API) GMP standards

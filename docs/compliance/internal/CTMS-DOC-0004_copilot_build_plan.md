@@ -12,7 +12,7 @@ migrated_from: "precsion-med-react/docs/COMPLIANCE_COPILOT_TODO.md"
 
 # Compliance Co-pilot build plan and TODO
 
-# GxP Compliance Co-pilot — replicate & enhance (TODO)
+## GxP Compliance Co-pilot — replicate & enhance (TODO)
 
 Reference product reviewed 2026-08-30: **ComplianceGxP**
 (`https://compliancegxp-community.llmops.pro/ui/`) — an AI co-pilot that turns a

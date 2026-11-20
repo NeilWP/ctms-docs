@@ -1,0 +1,24 @@
+name: docs-build
+
+# Validates every document against the published rules (CTMS-STD-001 section 4b, CTMS-DOC-0043).
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Validate documents against the document standard
+        run: python build/validate_docs.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Markdown lint (single heading, table shape)
+        run: npx --yes markdownlint-cli2 "docs/**/*.md"

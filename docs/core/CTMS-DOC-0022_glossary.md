@@ -12,8 +12,6 @@ migrated_from: ""
 
 # Glossary
 
-# Glossary
-
 ## 1. Purpose
 
 Terms, abbreviations and product names used across the CTMS documents, in one place so an auditor, sponsor or new team member reads each term the same way. Entries are alphabetical and numbered G-001 onward. Numbers are positional in this version: cite a term by its name, and use the number only with the document version. A term not listed here is added by changing this document, through the register tool.

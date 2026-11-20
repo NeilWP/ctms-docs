@@ -12,7 +12,7 @@ migrated_from: "precsion-med-react/docs/REGULATORY_ENGINE_PLAN.md"
 
 # Regulatory research and dossier compilation engine plan
 
-# Regulatory Research & Dossier Compilation Engine — End-to-End Solution Plan
+## Regulatory Research & Dossier Compilation Engine — End-to-End Solution Plan
 
 Status: **Planning document (Phase 1 deliverable). No application code, database, or infrastructure changes have been made yet.**
 
