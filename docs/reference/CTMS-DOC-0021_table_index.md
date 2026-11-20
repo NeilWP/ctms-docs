@@ -26,9 +26,9 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [core](#core): 1 page, 1 table
 - [licensing](#licensing): 4 pages, 7 tables
 - [security](#security): 5 pages, 10 tables
-- [study](#study): 6 pages, 7 tables
+- [study](#study): 7 pages, 10 tables
 
-53 tables on 40 pages.
+56 tables on 41 pages.
 
 ## 3. Tables by page
 
@@ -304,6 +304,14 @@ Every table in the numbered documents and the root standard, grouped by the page
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
 | [0051.1](../study/CTMS-DOC-0051_trial_design.md#4-proposed-tables-not-created) | Proposed tables (not created) | Proposed tables (not created) | 13 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0052 Declaring a trial: screens, database objects and the data dictionary](../study/CTMS-DOC-0052_declare_trial.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0052.1](../study/CTMS-DOC-0052_declare_trial.md#3-database-objects-rdb8-schema-study) | Database objects (RDB8, schema study) | Database objects (RDB8, schema study) | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0052.2](../study/CTMS-DOC-0052_declare_trial.md#4-how-the-database-describes-itself-to-a-machine) | How the database describes itself to a machine | How the database describes itself to a machine | 4 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0052.3](../study/CTMS-DOC-0052_declare_trial.md#6-the-trial-api) | The trial API | The trial API | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ## 4. Maintenance
 
