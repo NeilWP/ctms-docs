@@ -15,7 +15,7 @@ created: 2026-11-20
 
 This register lists every model and dataset the platform relies on, whether it runs on the local machine or at an external provider, what data classes may reach it, and what happens when it is unavailable. Data classes are those of the data sovereignty standard (CTMS-DOC-0014). The register is reviewed whenever a dependency is added, changed or retired.
 
-Diagrams of the data landscape, the class-to-destination rules and the model call sequence are in CTMS-DOC-0016.
+Diagrams of the data landscape, the class-to-destination rules and the model call sequence are in CTMS-DOC-0016. The licences of the models, datasets and software listed here are recorded in CTMS-DOC-0017 to CTMS-DOC-0020.
 
 ## 2. Principles
 
