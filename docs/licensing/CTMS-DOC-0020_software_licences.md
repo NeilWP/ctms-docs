@@ -55,6 +55,7 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 | SW-023 | R | Biostatistics, later | GPL | Copyleft; fine for use, review before distributing R code bundled with the product | RESTRICTED |
 | SW-024 | React and React DOM | Front end | MIT | Version 19 | TO_VERIFY |
 | SW-025 | React Router | Routing | MIT | Version 7 | TO_VERIFY |
+| SW-026 | Rust toolchain (rustc, cargo, standard library) | Systems components and command-line tools, if adopted | MIT or Apache 2.0, at the user's option | Each crate carries its own licence; record them from a generated list (for example cargo-license or cargo-deny), and watch for copyleft crates | TO_VERIFY |
 
 ## 4. Hosted services
 
@@ -62,9 +63,9 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 
 | No. | Service | Used for | Terms | Notes |
 | --- | --- | --- | --- | --- |
-| SW-026 | Amazon Web Services | Lambda functions and hosting, later | AWS customer agreement | Region undecided (CTMS-STD-001 section 12) |
-| SW-027 | Cloudflare Tunnel | Engine API exposure for the proof of concept | Cloudflare terms | Proof of concept only |
-| SW-028 | GitHub | Documentation repository | GitHub terms of service | Documentation only; code is never pushed |
+| SW-027 | Amazon Web Services | Lambda functions and hosting, later | AWS customer agreement | Region undecided (CTMS-STD-001 section 12) |
+| SW-028 | Cloudflare Tunnel | Engine API exposure for the proof of concept | Cloudflare terms | Proof of concept only |
+| SW-029 | GitHub | Documentation repository | GitHub terms of service | Documentation only; code is never pushed |
 
 ## 5. Rules specific to software
 
@@ -76,7 +77,8 @@ Databases are listed by what the platform runs or may adopt. Only SQL Server 202
 ## 6. Open items
 
 - Confirm the SQL Server edition and licence for any production use.
-- Choose the software bill of materials tool.
+- Choose the software bill of materials tool. Rust crates need their own source, for example cargo-deny.
+- Rust is not yet in the language decision of CTMS-DOC-0002 (Python, R, T-SQL, JavaScript, PowerShell). Record where Rust may be used and add it there.
 - Decide whether PostgreSQL replaces SQL Server (open decision in CTMS-STD-001 section 12), which would change this register.
 - Decide whether the NAS stays on TrueNAS CORE or moves to TrueNAS SCALE; CORE is the BSD line and SCALE the Linux line, and the choice changes the licence mix and the support position.
 - Decide whether MongoDB and Neo4j are adopted at all. If MongoDB is hosted for other organisations, take legal advice on SSPL. If graph data holds anything above Level 2, Neo4j Community cannot enforce role access and Enterprise or another store is needed.
