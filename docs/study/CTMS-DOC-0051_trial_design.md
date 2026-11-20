@@ -94,11 +94,11 @@ These are names and purposes for review. They would be created through the CTMS 
 | 5 | design_review | Each fortnightly review: date, attendees, summary |
 | 6 | design_snapshot | The unchangeable copy of the design at a review |
 | 7 | questionnaire_version | The versions of a questionnaire: number, status (draft, in review, approved, rejected, live, retired), dates, reason, review |
-| questionnaire_review | Each review of a version: reviewer, role, outcome (approved or rejected), comments, date |
-| 8 | questionnaire_item | Items with stable ids: text, kind of measure, range, live or hidden, and why |
-| 9 | response | One completed questionnaire: subject, visit, questionnaire, version, who administered it, when |
-| 10 | response_answer | One answer: response, item, value, who entered it, when; superseded entries kept |
-| 11 | backfill_task | Subject, questionnaire, item, why, review, open or filled or not obtainable |
+| 8 | questionnaire_review | Each review of a version: reviewer, role, outcome (approved or rejected), comments, date |
+| 9 | questionnaire_item | Items with stable ids: text, kind of measure, range, live or hidden, and why |
+| 10 | response | One completed questionnaire: subject, visit, questionnaire, version, who administered it, when |
+| 11 | response_answer | One answer: response, item, value, who entered it, when; superseded entries kept |
+| 12 | backfill_task | Subject, questionnaire, item, why, review, open or filled or not obtainable |
 
 Every table carries who and when, and changes are written to the audit trail (hash-chained, as for the rest of CTMS). Sensitivity follows the data: responses are at least Confidential and are pseudonymised for anyone without clinical access.
 
