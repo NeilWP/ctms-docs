@@ -25,6 +25,8 @@ This document defines how a person or an agent gets into the CTMS platform at al
 
 ## 3. Identities
 
+**Table 0012.1. Identities**
+
 | Identity type | Examples | Authentication |
 |---|---|---|
 | Human, internal | Trial manager, data manager, librarian | Single sign-on through the platform's existing auth package (the nrgCore auth reused per architecture decision), multi-factor required |

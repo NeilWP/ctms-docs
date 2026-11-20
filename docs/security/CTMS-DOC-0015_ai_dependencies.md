@@ -27,6 +27,8 @@ Diagrams of the data landscape, the class-to-destination rules and the model cal
 
 ## 3. Internal models on the local machine
 
+**Table 0015.1. Internal models on the local machine**
+
 | Model | Use | Permitted data classes | Notes |
 |---|---|---|---|
 | BioMistral-7B (quantised) | Biomedical drafting and summarising | A, B, C, D | Local only; clinical text understanding |
@@ -40,6 +42,8 @@ All run in Ollama bound to localhost on the desktop, with the context length set
 
 ## 4. Local infrastructure dependencies
 
+**Table 0015.2. Local infrastructure dependencies**
+
 | Component | Role | Location |
 |---|---|---|
 | Ollama | Model serving | Desktop, localhost only |
@@ -48,6 +52,8 @@ All run in Ollama bound to localhost on the desktop, with the context length set
 | Superset | Analytics, later | Controlled environment |
 
 ## 5. External models
+
+**Table 0015.3. External models**
 
 | Provider and model | Use | Permitted data classes | Conditions |
 |---|---|---|---|
@@ -58,6 +64,8 @@ All run in Ollama bound to localhost on the desktop, with the context length set
 Class A and B data are never sent to any external model. If an external model is withdrawn or unreachable, the platform falls back to the local models above, accepting lower quality, and the fallback is noted in the audit entry.
 
 ## 6. Datasets and knowledge sources
+
+**Table 0015.4. Datasets and knowledge sources**
 
 | Source | Class | Use | Licence and handling |
 |---|---|---|---|

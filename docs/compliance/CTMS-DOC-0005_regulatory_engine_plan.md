@@ -112,6 +112,8 @@ No module calls the Claude API directly — all paths go through this service, s
 
 ## 6. Phased Roadmap
 
+**Table 0005.1. Phased Roadmap**
+
 | Phase | Scope | Demo-able outcome | Blocked on |
 |---|---|---|---|
 | 0 — Foundation | Scaffold the new backend folder (sibling to `precsion-med-react`, outside the React repo), local SQL Server dev instance, generalized MVC+Validator convention, reconcile the duplicate routing files | Backend boots, empty schema migrates cleanly against local SQL Server, React app still runs unchanged | Backend folder name confirmation (§7); local SQL Server stand-up |
@@ -131,6 +133,8 @@ Resolved 2026-08-07:
 3. **Superset & Claude integration** — Superset is a separate new NAS instance (credentials requested when that step is reached). Claude is bring-your-own-key: no key is ever stored by the app; each user enters their own Anthropic API key each session (browser session storage only, cleared on close); the Claude interaction is mocked/mimicked first to land the React UX before the real API is wired in.
 
 ## 8. Compliance Notes
+
+**Table 0005.2. Compliance Notes**
 
 | Requirement | Design element that satisfies it |
 |---|---|

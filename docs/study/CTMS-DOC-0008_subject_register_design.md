@@ -45,6 +45,8 @@ Actual subject information is stored separately from the catalogue, in subject r
 
 `subject_register_metadata` carries governance information:
 
+**Table 0008.1. Metadata**
+
 | Field | Description |
 |---|---|
 | title | Catalogue name |
@@ -59,6 +61,8 @@ Actual subject information is stored separately from the catalogue, in subject r
 ## 5. Domain model
 
 Each domain is a logical section of the subject's trial data. Repeatable domains hold many records per subject.
+
+**Table 0008.2. Domain model**
 
 | Domain | Purpose | Repeatable |
 |---|---|---|

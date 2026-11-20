@@ -17,6 +17,8 @@ This standard defines where each class of CTMS data may be stored and processed,
 
 ## 2. Data classes
 
+**Table 0014.1. Data classes**
+
 | Class | Examples | Sensitivity levels |
 |---|---|---|
 | A. Subject data | Subject-level records, wearable streams, questionnaires, safety narratives | 3 and 4 |

@@ -27,6 +27,8 @@ This brief tells generators how to turn the Subject Schedule Catalogue (`study/s
 
 ## 3. Core entities
 
+**Table 0011.1. Core entities**
+
 | Table | Purpose | Key columns |
 |---|---|---|
 | study.schedule | One row per schedule version | study_id, protocol_version, arm_label, effective_from, effective_to, status |

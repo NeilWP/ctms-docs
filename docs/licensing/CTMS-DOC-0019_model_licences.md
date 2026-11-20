@@ -17,23 +17,27 @@ Register of external models, local and hosted, with licence and provider terms. 
 
 ## 2. Local models (weights run on the controlled machine)
 
-| Model | Origin | Licence | Commercial use | Key obligations | Status |
-|---|---|---|---|---|---|
-| Llama 3 8B | Meta | Meta Llama 3 Community Licence | Yes, with conditions | Include licence and the required attribution; acceptable-use policy applies; very-large-scale user threshold; derived models must carry the name conditions | TO_VERIFY |
-| Qwen3 8B | Alibaba Cloud | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
-| BioMistral 7B | BioMistral project, based on Mistral 7B | Apache 2.0 stated for the model; training used open-access biomedical text | Yes | Keep notices; review the training-data terms in the model card | TO_VERIFY |
-| Meditron 7B | EPFL, based on Llama 2 | Llama 2 Community Licence | Yes, with conditions | Llama 2 acceptable-use policy applies; attribution; research intent noted by the authors, so confirm fitness for a commercial trial platform | RESTRICTED |
-| nomic-embed-text | Nomic AI | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
-| all-minilm | Sentence-transformers project | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
+**Table 0019.1. Local models (weights run on the controlled machine)**
+
+| No. | Model | Origin | Licence | Commercial use | Key obligations | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| MD-001 | all-minilm | Sentence-transformers project | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
+| MD-002 | BioMistral 7B | BioMistral project, based on Mistral 7B | Apache 2.0 stated for the model; training used open-access biomedical text | Yes | Keep notices; review the training-data terms in the model card | TO_VERIFY |
+| MD-003 | Llama 3 8B | Meta | Meta Llama 3 Community Licence | Yes, with conditions | Include licence and the required attribution; acceptable-use policy applies; very-large-scale user threshold; derived models must carry the name conditions | TO_VERIFY |
+| MD-004 | Meditron 7B | EPFL, based on Llama 2 | Llama 2 Community Licence | Yes, with conditions | Llama 2 acceptable-use policy applies; attribution; research intent noted by the authors, so confirm fitness for a commercial trial platform | RESTRICTED |
+| MD-005 | nomic-embed-text | Nomic AI | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
+| MD-006 | Qwen3 8B | Alibaba Cloud | Apache 2.0 | Yes | Keep notices | TO_VERIFY |
 
 Models are pulled through Ollama. The Ollama model library entry and the model card are the source for each licence and are archived with the retrieval date.
 
 ## 3. Hosted models (called over a provider API)
 
-| Provider and model | Terms | Data handling to confirm | Allowed data classes | Status |
-|---|---|---|---|---|
-| Anthropic Claude | Anthropic commercial terms and usage policy | Retention, whether prompts are used for training, regional processing | C, D (CTMS-DOC-0015) | TO_VERIFY |
-| Google Gemini | Google API terms and generative AI additional terms | Retention, training use, regional processing | D only until approved | TO_VERIFY, not enabled |
+**Table 0019.2. Hosted models (called over a provider API)**
+
+| No. | Provider and model | Terms | Data handling to confirm | Allowed data classes | Status |
+| --- | --- | --- | --- | --- | --- |
+| MD-007 | Anthropic Claude | Anthropic commercial terms and usage policy | Retention, whether prompts are used for training, regional processing | C, D (CTMS-DOC-0015) | TO_VERIFY |
+| MD-008 | Google Gemini | Google API terms and generative AI additional terms | Retention, training use, regional processing | D only until approved | TO_VERIFY, not enabled |
 
 Bring-your-own keys mean each user's own account terms apply to that user's calls. This is recorded so that a sponsor knows the platform does not hold a provider contract on the user's behalf.
 

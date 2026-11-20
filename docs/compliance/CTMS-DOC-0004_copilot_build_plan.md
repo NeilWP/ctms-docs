@@ -114,6 +114,8 @@ Controller / Validator / pages). It **reuses**, not duplicates:
 
 ## Sequencing
 
+**Table 0004.1. Sequencing**
+
 | Step | Deliverable | Depends on |
 |---|---|---|
 | 0 | `channels/compliance/` React skeleton + routes + placeholder pages; reconcile the duplicate router first | — |

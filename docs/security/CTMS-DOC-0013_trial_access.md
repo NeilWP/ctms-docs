@@ -24,6 +24,8 @@ Having a platform account (CTMS-DOC-0012) does not give access to any trial. Thi
 
 ## 3. Sensitivity levels
 
+**Table 0013.1. Sensitivity levels**
+
 | Level | Name | Typical content | Who may open |
 |---|---|---|---|
 | 1 | Reference | Public guidance, catalogues | Any signed-in user |

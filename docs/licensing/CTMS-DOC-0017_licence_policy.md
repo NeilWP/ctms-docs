@@ -28,6 +28,8 @@ This standard governs how CTMS records, checks and complies with the licences of
 
 ## 3. Licence classes
 
+**Table 0017.1. Licence classes**
+
 | Class | Meaning | Examples | Handling |
 |---|---|---|---|
 | Permissive | Use, modify, redistribute with notice | MIT, BSD, Apache 2.0 | Keep notices; record in register |

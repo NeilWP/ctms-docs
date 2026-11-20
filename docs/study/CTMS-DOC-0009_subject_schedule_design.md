@@ -39,6 +39,8 @@ Data specification: `study/subject_schedule` data file (`spec.yaml`). Build rule
 
 ## 3. Domains
 
+**Table 0009.1. Domains**
+
 | Domain | Purpose |
 |---|---|
 | schedule_definition | The schedule as a whole: study, protocol version, arm, effective dates, status |

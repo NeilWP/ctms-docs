@@ -38,6 +38,8 @@ One name per function, used identically in every layer. An auditor (or an agent)
 
 Given channel `study` and feature `study_object`:
 
+**Table STD-001.1. Name derivation rules (the core standard)**
+
 | Layer | Rule | Result |
 |---|---|---|
 | Feature folder | `src/channels/<channel>/<feature>/` | `src/channels/study/study_object/` |

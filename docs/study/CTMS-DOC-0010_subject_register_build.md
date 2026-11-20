@@ -41,6 +41,8 @@ The catalogue defines metadata only. Generators produce tables, views, indexes, 
 
 ## 5. Core entities
 
+**Table 0010.1. Core entities**
+
 | Table | From domain | Notes |
 |---|---|---|
 | study.subject | subject_identification | Subject identifier (naming convention), study, site, screening and randomisation numbers, arm label, status |
