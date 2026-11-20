@@ -46,7 +46,7 @@ The editor is how a person builds a formula. The working proposal is the open so
 
 ## 6. Proprietary engine and IP protection
 
-The formula engine (expression tree, validation, mapping and the export adapters to R, SAS, Python, SPSS, Stata and others, plus query generation) is to be proprietary and written in Rust. It runs server-side. Code that is compiled to WebAssembly and sent to a browser can be extracted, so the browser only hosts the editor and never the engine or the adapters.
+The formula engine (expression tree, validation, mapping and the export adapters to R, SAS, Python, SPSS, Stata and others, plus query generation) is to be proprietary and written in Rust. It runs server-side as a standalone compiled Rust application (a service with its own API), called by the CTMS Node API and never by the browser directly. Only the compiled binary is deployed, with no source on the server. Code that is compiled to WebAssembly and sent to a browser can be extracted, so the browser only hosts the editor and never the engine or the adapters.
 
 Rust is not among the languages permitted by decision CTMS-DOC-0002 (Python, R, T-SQL, JS for UI only, PowerShell for host admin only). A new decision document is needed to add it before any Rust is written.
 
