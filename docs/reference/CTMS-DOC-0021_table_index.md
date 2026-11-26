@@ -18,17 +18,21 @@ Every table in the numbered documents and the root standard, grouped by the page
 ## 2. Contents
 
 - [repository root](#repository-root): 1 page, 3 tables
+- [analytics](#analytics): 1 page, 2 tables
 - [architecture, internal](#architecture-internal): 2 pages, 2 tables
 - [architecture, external](#architecture-external): 2 pages, 2 tables
-- [compliance](#compliance): 2 pages, 3 tables
+- [chemistry](#chemistry): 2 pages, 3 tables
+- [compliance](#compliance): 4 pages, 6 tables
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
-- [core](#core): 2 pages, 2 tables
-- [licensing](#licensing): 4 pages, 7 tables
+- [computecost](#computecost): 1 page, 2 tables
+- [core](#core): 3 pages, 4 tables
+- [licensing](#licensing): 5 pages, 9 tables
+- [reference](#reference): 1 page, 2 tables
 - [security](#security): 5 pages, 10 tables
-- [study](#study): 7 pages, 10 tables
+- [study](#study): 9 pages, 15 tables
 
-57 tables on 42 pages.
+78 tables on 53 pages.
 
 ## 3. Tables by page
 
@@ -41,6 +45,15 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [STD-001.1](../../STANDARDS_NAMING_AND_STRUCTURE.md#4-name-derivation-rules-the-core-standard) | Name derivation rules (the core standard) | Name derivation rules (the core standard) | 32 rows, 4 columns | How every layer's name is derived from a channel and a feature name: folders, files, database objects, routes, AWS resources, roles and audit events. |
 | [STD-001.2](../../STANDARDS_NAMING_AND_STRUCTURE.md#4a-collations-and-external-reference-names) | Collation prefixes and external reference names | Collations and external reference names | 11 rows, 4 columns | The rules for internal and external collations: name prefixes, sub-folders, official external reference names, control codes and how moves are recorded. |
 | [STD-001.3](../../STANDARDS_NAMING_AND_STRUCTURE.md#4b-published-rules-and-the-build-outside-docs) | Published rules and build folders | Published rules and the build (outside docs/) | 4 rows, 5 columns | The three folders outside docs/ that publish the naming and document rules as data and run the build that validates every document, with what each holds, who writes it and the rule it follows. |
+
+### analytics
+
+#### [CTMS-DOC-0061 CTMS product scope: analytics](../analytics/CTMS-DOC-0061_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0061.1](../analytics/CTMS-DOC-0061_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 5 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0061.2](../analytics/CTMS-DOC-0061_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### architecture, internal
 
@@ -70,6 +83,21 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0026.1](../architecture/external/CTMS-DOC-0026_external_services.md#2-external-connections) | External dependencies | External connections | 7 rows, 6 columns | The external dependencies (models, datasets, hosting and services), with kind, direction, the data class allowed and status. |
 
+### chemistry
+
+#### [CTMS-DOC-0055 Molecule library, formulary and periodic table](../chemistry/CTMS-DOC-0055_molecule_library.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0055.1](../chemistry/CTMS-DOC-0055_molecule_library.md#4-external-dependencies) | External components | External dependencies | 4 rows, 6 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0062 CTMS product scope: chemistry and formulary](../chemistry/CTMS-DOC-0062_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0062.1](../chemistry/CTMS-DOC-0062_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 4 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0062.2](../chemistry/CTMS-DOC-0062_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
 ### compliance
 
 #### [CTMS-DOC-0027 Compliance register](../compliance/CTMS-DOC-0027_compliance_register.md)
@@ -84,6 +112,19 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0045.1](../compliance/CTMS-DOC-0045_regulatory_watch.md#3-what-ctms-asks-for) | CTMS's subscription | What CTMS asks for | 4 rows, 4 columns | What CTMS registers for with the regulatory-watch service: its sector, its jurisdictions, and the part of its own catalogue each choice answers to. |
 | [0045.2](../compliance/CTMS-DOC-0045_regulatory_watch.md#5-where-ctms-shows-it) | How a change moves through CTMS | Where CTMS shows it | 5 rows, 4 columns | The steps from a change arriving to a recorded decision, who acts at each step, and what is written to the audit trail, so that an auditor can see that no change went unreviewed. |
+
+#### [CTMS-DOC-0054 Country standards in the Knowledge Base and a Standards Agent](../compliance/CTMS-DOC-0054_country_standards.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0054.1](../compliance/CTMS-DOC-0054_country_standards.md#3-decisions-to-take) | Decisions to take | Decisions to take | 6 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0063 CTMS product scope: compliance assistant](../compliance/CTMS-DOC-0063_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0063.1](../compliance/CTMS-DOC-0063_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 8 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0063.2](../compliance/CTMS-DOC-0063_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### compliance, internal
 
@@ -192,6 +233,15 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0042.1](../compliance/external/CTMS-DOC-0042_external_iso_27001.md#3-requirements-and-controls) | Requirements and controls | Requirements and controls | 9 rows, 6 columns | Each requirement of ISO/IEC 27001:2022, the internal controls and documents that meet it, and how far each is built. |
 
+### computecost
+
+#### [CTMS-DOC-0065 CTMS product scope: compute cost estimate](../computecost/CTMS-DOC-0065_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0065.1](../computecost/CTMS-DOC-0065_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 1 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0065.2](../computecost/CTMS-DOC-0065_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
 ### core
 
 #### [CTMS-DOC-0043 Document standard: tables, diagrams and metadata](../core/CTMS-DOC-0043_document_standard.md)
@@ -205,6 +255,13 @@ Every table in the numbered documents and the root standard, grouped by the page
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
 | [0053.1](../core/CTMS-DOC-0053_tooling_retrofit.md#2-what-was-retrofitted) | What was retrofitted | What was retrofitted | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0059 CTMS product scope: platform and access](../core/CTMS-DOC-0059_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0059.1](../core/CTMS-DOC-0059_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 6 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0059.2](../core/CTMS-DOC-0059_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### licensing
 
@@ -234,6 +291,22 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0020.1](../licensing/CTMS-DOC-0020_software_licences.md#2-platform-and-infrastructure) | Platform and infrastructure | Platform and infrastructure | 13 rows, 7 columns | Register of platform and infrastructure software (databases, model server, vector store, analytics, NAS and host operating system), with use, licence, cost, notes and verification status. |
 | [0020.2](../licensing/CTMS-DOC-0020_software_licences.md#3-application-stack) | Application stack | Application stack | 13 rows, 6 columns | Register of application stack software (front end, back end, languages and libraries), with use, licence, notes and verification status. |
 | [0020.3](../licensing/CTMS-DOC-0020_software_licences.md#4-hosted-services) | Hosted services | Hosted services | 3 rows, 5 columns | Register of hosted services the platform uses or plans to use, with use, terms and notes. |
+
+#### [CTMS-DOC-0064 CTMS product scope: licence management](../licensing/CTMS-DOC-0064_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0064.1](../licensing/CTMS-DOC-0064_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 2 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0064.2](../licensing/CTMS-DOC-0064_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+### reference
+
+#### [CTMS-DOC-0058 CTMS product scope: overview](CTMS-DOC-0058_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0058.1](CTMS-DOC-0058_product_scope.md#2-how-to-read-the-status-of-a-capability) | How to read the status of a capability | How to read the status of a capability | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0058.2](CTMS-DOC-0058_product_scope.md#4-product-areas) | Product areas | Product areas | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### security
 
@@ -318,6 +391,21 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0052.1](../study/CTMS-DOC-0052_declare_trial.md#3-database-objects-rdb8-schema-study) | Database objects (RDB8, schema study) | Database objects (RDB8, schema study) | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
 | [0052.2](../study/CTMS-DOC-0052_declare_trial.md#4-how-the-database-describes-itself-to-a-machine) | How the database describes itself to a machine | How the database describes itself to a machine | 4 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
 | [0052.3](../study/CTMS-DOC-0052_declare_trial.md#6-the-trial-api) | The trial API | The trial API | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0057 Trial initiation, versioned hypothesis and sub-projects](../study/CTMS-DOC-0057_trial_initiation.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0057.1](../study/CTMS-DOC-0057_trial_initiation.md#2-screens) | Screens | Screens | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0057.2](../study/CTMS-DOC-0057_trial_initiation.md#4-versions) | Versions | Versions | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0057.3](../study/CTMS-DOC-0057_trial_initiation.md#5-dependency-on-the-survey-design) | Dependency on the survey design | Dependency on the survey design | 8 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0060 CTMS product scope: trial design and management](../study/CTMS-DOC-0060_product_scope.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0060.1](../study/CTMS-DOC-0060_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 9 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0060.2](../study/CTMS-DOC-0060_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 10 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ## 4. Maintenance
 

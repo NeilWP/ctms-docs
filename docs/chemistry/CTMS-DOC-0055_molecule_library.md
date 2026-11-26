@@ -36,14 +36,14 @@ Scientists who design new drugs and formulations need three things in one place:
 
 Everything below is outside our control. Each is recorded in the Licence Register (CTMS-DFL-0008) as an external dependency with its licence, and each is called only in the way described. None is a licensed commercial standard; all are free to use for this purpose.
 
-**Table 1. External components**
+**Table 0055.1. External components**
 
 | No. | Component | Kind | Licence | What we use it for | How it is used |
 | --- | --- | --- | --- | --- | --- |
-| SW-037 | Ketcher (EPAM), packages `ketcher-react`, `ketcher-core`, `ketcher-standalone` | Software library, runs in the browser | Apache 2.0 | The drawing editor for the Molecule Designer | Bundled into the React app and run entirely in the browser, with its built-in standalone structure service so no structure leaves the browser. Notice file kept. |
-| SW-038 | RDKit (`@rdkit/rdkit`, WebAssembly build) | Software library, runs in the browser | BSD 3-clause | Check a structure is valid, compute formula, molecular weight, exact mass, InChIKey and canonical SMILES; draw a molecule from SMILES | Loaded in the browser on demand when a chemistry page needs it, from our own copy under /vendor/rdkit. The same RDKit (Python `rdkit`) runs in the seed job. |
-| DS-011 | PubChem (US National Library of Medicine, NCBI) | Public dataset, web service (PUG REST) | NCBI data policy: data freely usable; some depositor-contributed records carry their own terms | The source of structure, formula, weight and identifiers for the seed molecules | Called only by the seed job, never by the running site, at no more than 5 requests a second as the service requires. We keep the PubChem CID so every molecule can be traced to its record. |
-| DS-012 | ChEMBL (EMBL-EBI) | Public dataset | CC BY-SA 3.0 | Candidate source for drug-like molecules in a later increment | Not used yet. If adopted, attribution is shown and any derived dataset is shared on the same terms; a decision is needed first. |
+| 1 | Ketcher (EPAM), packages `ketcher-react`, `ketcher-core`, `ketcher-standalone` | Software library, runs in the browser | Apache 2.0 | The drawing editor for the Molecule Designer | Bundled into the React app and run entirely in the browser, with its built-in standalone structure service so no structure leaves the browser. Notice file kept. |
+| 2 | RDKit (`@rdkit/rdkit`, WebAssembly build) | Software library, runs in the browser | BSD 3-clause | Check a structure is valid, compute formula, molecular weight, exact mass, InChIKey and canonical SMILES; draw a molecule from SMILES | Loaded in the browser on demand when a chemistry page needs it, from our own copy under /vendor/rdkit. The same RDKit (Python `rdkit`) runs in the seed job. |
+| 3 | PubChem (US National Library of Medicine, NCBI) | Public dataset, web service (PUG REST) | NCBI data policy: data freely usable; some depositor-contributed records carry their own terms | The source of structure, formula, weight and identifiers for the seed molecules | Called only by the seed job, never by the running site, at no more than 5 requests a second as the service requires. We keep the PubChem CID so every molecule can be traced to its record. |
+| 4 | ChEMBL (EMBL-EBI) | Public dataset | CC BY-SA 3.0 | Candidate source for drug-like molecules in a later increment | Not used yet. If adopted, attribution is shown and any derived dataset is shared on the same terms; a decision is needed first. |
 
 Excluded on licence grounds (reference only, not ingested): DrugBank (not free for commercial use), the WHO ATC/DDD index (copyright, permission needed), RxNorm (UMLS licence), ChemDraw and Marvin (commercial editors). If any of these is wanted it goes through the Licence Manager first, as for other licensed content (CTMS-DOC-0047).
 

@@ -26,13 +26,17 @@ This replaces the Create Trial form of CTMS-DOC-0052. Trial code, short code and
 
 ## 2. Screens
 
-| Route | Screen |
-|---|---|
-| `/trials-manager/create` | Create Trial |
-| `/trials-manager/design/{trial_uid}` | Trial design |
-| `/trials-manager/{trial code}` | Earlier details and questionnaires form, for trials that have a code |
+**Table 0057.1. Screens**
+
+| No. | Route | Screen |
+| --- | --- | --- |
+| 1 | `/trials-manager/create` | Create Trial |
+| 2 | `/trials-manager/design/{trial_uid}` | Trial design |
+| 3 | `/trials-manager/{trial code}` | Earlier details and questionnaires form, for trials that have a code |
 
 ## 3. Data model (RDB8, schema study)
+
+**Figure 0057.1. Data model (RDB8, schema study)**
 
 ```mermaid
 erDiagram
@@ -53,12 +57,14 @@ Columns and lookup values are in `register/data_dictionary_RDB8.yaml`. The API i
 
 ## 4. Versions
 
-| Save | Number |
-|---|---|
-| Draft | Minor rises: 0.1, 0.2; after 1.0: 1.1 |
-| First working version | 1.0 |
-| Amendment, substantial | Next major: 2.0 |
-| Amendment, not substantial | Next minor |
+**Table 0057.2. Versions**
+
+| No. | Save | Number |
+| --- | --- | --- |
+| 1 | Draft | Minor rises: 0.1, 0.2; after 1.0: 1.1 |
+| 2 | First working version | 1.0 |
+| 3 | Amendment, substantial | Next major: 2.0 |
+| 4 | Amendment, not substantial | Next minor |
 
 An amendment needs a reason. Every save is a new row with a sequence number and a SHA-256 hash chained to the one before. A trigger refuses update and delete.
 
@@ -66,16 +72,18 @@ An amendment needs a reason. Every save is a new row with a sequence number and 
 
 This feature depends on the Survey Manager study design, SVM-DOC-0002, located through `documents/surveys.json` in the code repository.
 
-| Taken from SVM-DOC-0002 | State in CTMS |
-|---|---|
-| Claim types (section 3) | Built as `study.claim_type` |
-| Drafts, working version, major.minor, hash chain (section 6) | Built |
-| Database history is the record; git is an optional mirror (section 6) | Git choice recorded; mirror not built |
-| Link by `study_ref` (section 6) | `trial_uid` is offered as the reference |
-| Approval by a second person, and Superseded state | Not built |
-| Gates, input statuses, open items (sections 5 and 6) | Not built: fixing a version needs only wording and a claim type |
-| Pools, sample plan, constructs (sections 3 and 4) | Not built |
-| Versioning schemes other than major.minor | Not built |
+**Table 0057.3. Dependency on the survey design**
+
+| No. | Taken from SVM-DOC-0002 | State in CTMS |
+| --- | --- | --- |
+| 1 | Claim types (section 3) | Built as `study.claim_type` |
+| 2 | Drafts, working version, major.minor, hash chain (section 6) | Built |
+| 3 | Database history is the record; git is an optional mirror (section 6) | Git choice recorded; mirror not built |
+| 4 | Link by `study_ref` (section 6) | `trial_uid` is offered as the reference |
+| 5 | Approval by a second person, and Superseded state | Not built |
+| 6 | Gates, input statuses, open items (sections 5 and 6) | Not built: fixing a version needs only wording and a claim type |
+| 7 | Pools, sample plan, constructs (sections 3 and 4) | Not built |
+| 8 | Versioning schemes other than major.minor | Not built |
 
 Its decisions P1 to P12 are still open. This build assumes P1 (one primary hypothesis, here one per trial and per sub-project), P7, P8 and P10.
 

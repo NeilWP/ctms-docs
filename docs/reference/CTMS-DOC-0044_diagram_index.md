@@ -22,9 +22,11 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 - [compliance](#compliance): 1 page, 1 diagram
 - [compliance, external](#compliance-external): 10 pages, 10 diagrams
 - [core](#core): 1 page, 1 diagram
+- [reference](#reference): 1 page, 1 diagram
 - [security](#security): 2 pages, 5 diagrams
+- [study](#study): 2 pages, 2 diagrams
 
-27 diagrams on 18 pages.
+30 diagrams on 21 pages.
 
 ## 3. Diagrams by page
 
@@ -140,6 +142,14 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 |---|---|---|---|---|
 | [0043.1](../core/CTMS-DOC-0043_document_standard.md#5-how-the-standard-is-enforced) | Enforcement flow | How the standard is enforced | Flowchart, 5 nodes, 5 links | How a table or diagram is checked from authoring to publication: collation, the audit against this standard, and the block on publishing a non-compliant document. |
 
+### reference
+
+#### [CTMS-DOC-0058 CTMS product scope: overview](CTMS-DOC-0058_product_scope.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0058.1](CTMS-DOC-0058_product_scope.md#5-how-the-areas-relate) | How the areas relate | How the areas relate | Flowchart, 6 nodes, 2 links | EXCEPTION: no description (see doc_audit.py) |
+
 ### security
 
 #### [CTMS-DOC-0016 Data landscape diagrams](../security/CTMS-DOC-0016_data_landscape.md)
@@ -156,6 +166,20 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 | No. | Title | Section | Type | Provides |
 |---|---|---|---|---|
 | [0046.1](../security/CTMS-DOC-0046_registration.md#3-how-a-person-registers) | Registration and email verification | How a person registers | Sequence diagram, 4 participants, 10 messages | The calls between the browser, the Node API, the database and the mail server from the register form to an active account. |
+
+### study
+
+#### [CTMS-DOC-0057 Trial initiation, versioned hypothesis and sub-projects](../study/CTMS-DOC-0057_trial_initiation.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0057.1](../study/CTMS-DOC-0057_trial_initiation.md#3-data-model-rdb8-schema-study) | Data model (RDB8, schema study) | Data model (RDB8, schema study) | Entity-relationship diagram, 2 nodes, 0 links | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0060 CTMS product scope: trial design and management](../study/CTMS-DOC-0060_product_scope.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0060.1](../study/CTMS-DOC-0060_product_scope.md#4-hypothesis-version-life-cycle) | Hypothesis version life cycle | Hypothesis version life cycle | Diagram, 1 nodes, 6 links | EXCEPTION: no description (see doc_audit.py) |
 
 ## 4. Maintenance
 

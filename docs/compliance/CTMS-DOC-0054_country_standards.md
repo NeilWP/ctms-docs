@@ -25,14 +25,16 @@ The Data Standards page names the regulator and standard for four regions (EU, U
 
 ## 3. Decisions to take
 
-| # | Question | Recommendation |
-|---|---|---|
-| 1 | Where does country content live | In the Knowledge Base, one namespace per jurisdiction (`std-eu`, `std-us`, `std-uk`, `std-jp`), plus `std-ich` for the shared ICH base. The Data Standards page then reads its region list from the Knowledge Base, not from code. |
-| 2 | How a country is tagged | Every document and every chunk carries `jurisdiction`, `regulator`, `standard_code`, `version`, `effective_from`, `effective_to`, `source_url`, `status`. Metadata is the filter; text search is only the second step. |
-| 3 | Versions | Never overwrite. A new version closes the old one's `effective_to`. Queries take an "as at" date, defaulting to today. |
-| 4 | Who adds content | LIBRARIAN only, through a registered ingestion feature. Each addition records source, retrieval date and reviewer. |
-| 5 | Which sources | Official publications only (regulator sites, legislation, ICH). Licensed standards (for example CDISC, ISO) are held as references and our own summaries, not copied text, until the licence register (CTMS-DOC-0049) allows more. |
-| 6 | Where the agent runs | Local only: Qdrant for retrieval, Ollama for the model, as for the Compliance Co-pilot. No standard text leaves the environment. |
+**Table 0054.1. Decisions to take**
+
+| No. | # | Question | Recommendation |
+| --- | --- | --- | --- |
+| 1 | 1 | Where does country content live | In the Knowledge Base, one namespace per jurisdiction (`std-eu`, `std-us`, `std-uk`, `std-jp`), plus `std-ich` for the shared ICH base. The Data Standards page then reads its region list from the Knowledge Base, not from code. |
+| 2 | 2 | How a country is tagged | Every document and every chunk carries `jurisdiction`, `regulator`, `standard_code`, `version`, `effective_from`, `effective_to`, `source_url`, `status`. Metadata is the filter; text search is only the second step. |
+| 3 | 3 | Versions | Never overwrite. A new version closes the old one's `effective_to`. Queries take an "as at" date, defaulting to today. |
+| 4 | 4 | Who adds content | LIBRARIAN only, through a registered ingestion feature. Each addition records source, retrieval date and reviewer. |
+| 5 | 5 | Which sources | Official publications only (regulator sites, legislation, ICH). Licensed standards (for example CDISC, ISO) are held as references and our own summaries, not copied text, until the licence register (CTMS-DOC-0049) allows more. |
+| 6 | 6 | Where the agent runs | Local only: Qdrant for retrieval, Ollama for the model, as for the Compliance Co-pilot. No standard text leaves the environment. |
 
 ## 4. Ingestion
 
