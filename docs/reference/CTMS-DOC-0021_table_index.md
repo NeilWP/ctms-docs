@@ -52,8 +52,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0061.1](../analytics/CTMS-DOC-0061_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 5 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0061.2](../analytics/CTMS-DOC-0061_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0061.1](../analytics/CTMS-DOC-0061_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 5 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0061.2](../analytics/CTMS-DOC-0061_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### architecture, internal
 
@@ -95,8 +95,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0062.1](../chemistry/CTMS-DOC-0062_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 4 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0062.2](../chemistry/CTMS-DOC-0062_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0062.1](../chemistry/CTMS-DOC-0062_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 4 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0062.2](../chemistry/CTMS-DOC-0062_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 5 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### compliance
 
@@ -123,8 +123,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0063.1](../compliance/CTMS-DOC-0063_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 8 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0063.2](../compliance/CTMS-DOC-0063_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0063.1](../compliance/CTMS-DOC-0063_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 8 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0063.2](../compliance/CTMS-DOC-0063_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### compliance, internal
 
@@ -239,8 +239,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0065.1](../computecost/CTMS-DOC-0065_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 1 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0065.2](../computecost/CTMS-DOC-0065_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0065.1](../computecost/CTMS-DOC-0065_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 1 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0065.2](../computecost/CTMS-DOC-0065_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### core
 
@@ -260,8 +260,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0059.1](../core/CTMS-DOC-0059_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 6 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0059.2](../core/CTMS-DOC-0059_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0059.1](../core/CTMS-DOC-0059_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 6 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0059.2](../core/CTMS-DOC-0059_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### licensing
 
@@ -296,8 +296,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0064.1](../licensing/CTMS-DOC-0064_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 2 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0064.2](../licensing/CTMS-DOC-0064_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0064.1](../licensing/CTMS-DOC-0064_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 2 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0064.2](../licensing/CTMS-DOC-0064_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 2 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ### reference
 
@@ -305,8 +305,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0058.1](CTMS-DOC-0058_product_scope.md#2-how-to-read-the-status-of-a-capability) | How to read the status of a capability | How to read the status of a capability | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0058.2](CTMS-DOC-0058_product_scope.md#4-product-areas) | Product areas | Product areas | 7 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0058.1](CTMS-DOC-0058_product_scope.md#2-how-to-read-the-status-of-a-capability) | How to read the status of a capability | How to read the status of a capability | 4 rows, 3 columns | The four status values used in every area document and what a reader may rely on for each. |
+| [0058.2](CTMS-DOC-0058_product_scope.md#4-product-areas) | Product areas | Product areas | 7 rows, 4 columns | The product areas, what each covers and the reference prefix of its capabilities. |
 
 ### security
 
@@ -404,8 +404,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 
 | No. | Title | Section | Size | Provides |
 |---|---|---|---|---|
-| [0060.1](../study/CTMS-DOC-0060_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 9 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
-| [0060.2](../study/CTMS-DOC-0060_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 10 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0060.1](../study/CTMS-DOC-0060_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 9 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
+| [0060.2](../study/CTMS-DOC-0060_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 10 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
 
 ## 4. Maintenance
 

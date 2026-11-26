@@ -148,7 +148,7 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 
 | No. | Title | Section | Type | Provides |
 |---|---|---|---|---|
-| [0058.1](CTMS-DOC-0058_product_scope.md#5-how-the-areas-relate) | How the areas relate | How the areas relate | Flowchart, 6 nodes, 2 links | EXCEPTION: no description (see doc_audit.py) |
+| [0058.1](CTMS-DOC-0058_product_scope.md#5-how-the-areas-relate) | How the areas relate | How the areas relate | Flowchart, 6 nodes, 2 links | The main flow of work between the product areas, showing intended use; each area document gives the current status of its links. |
 
 ### security
 
@@ -179,7 +179,7 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 
 | No. | Title | Section | Type | Provides |
 |---|---|---|---|---|
-| [0060.1](../study/CTMS-DOC-0060_product_scope.md#4-hypothesis-version-life-cycle) | Hypothesis version life cycle | Hypothesis version life cycle | Diagram, 1 nodes, 6 links | EXCEPTION: no description (see doc_audit.py) |
+| [0060.1](../study/CTMS-DOC-0060_product_scope.md#4-hypothesis-version-life-cycle) | Hypothesis version life cycle | Hypothesis version life cycle | State diagram, 1 nodes, 6 links | How a hypothesis moves from draft to working version and on through amendments, with the version number given at each step. |
 
 ## 4. Maintenance
 

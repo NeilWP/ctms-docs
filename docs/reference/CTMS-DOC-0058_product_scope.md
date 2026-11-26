@@ -20,9 +20,9 @@ It describes the development build as at 26 November 2026. It does not state tha
 
 ## 2. How to read the status of a capability
 
-*Provides: The four status values used in every area document and what a reader may rely on for each.*
-
 **Table 0058.1. How to read the status of a capability**
+
+*Provides: The four status values used in every area document and what a reader may rely on for each.*
 
 | No. | Status | Meaning |
 | --- | --- | --- |
@@ -37,9 +37,9 @@ No computer system validation has been completed, and this set claims no certifi
 
 ## 4. Product areas
 
-*Provides: The product areas, what each covers and the reference prefix of its capabilities.*
-
 **Table 0058.2. Product areas**
+
+*Provides: The product areas, what each covers and the reference prefix of its capabilities.*
 
 | No. | Area | Covers | Prefix |
 | --- | --- | --- | --- |
@@ -53,9 +53,9 @@ No computer system validation has been completed, and this set claims no certifi
 
 ## 5. How the areas relate
 
-*Provides: The main flow of work between the product areas, showing intended use; each area document gives the current status of its links.*
-
 **Figure 0058.1. How the areas relate**
+
+*Provides: The main flow of work between the product areas, showing intended use; each area document gives the current status of its links.*
 
 ```mermaid
 flowchart LR

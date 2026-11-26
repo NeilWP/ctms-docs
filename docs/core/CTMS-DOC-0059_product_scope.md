@@ -20,9 +20,9 @@ Status values used below are defined in the product scope overview: **Working**,
 
 ## 2. Screens and capabilities
 
-*Provides: Each capability of this area with its reference, what a user can do and its current status.*
-
 **Table 0059.1. Screens and capabilities**
+
+*Provides: Each capability of this area with its reference, what a user can do and its current status.*
 
 | No. | Reference | Capability | What a user can do | Status |
 | --- | --- | --- | --- | --- |
@@ -35,9 +35,9 @@ Status values used below are defined in the product scope overview: **Working**,
 
 ## 3. Logic and controls
 
-*Provides: The rules the product applies in this area, which an auditor can test against the running system.*
-
 **Table 0059.2. Logic and controls**
+
+*Provides: The rules the product applies in this area, which an auditor can test against the running system.*
 
 | No. | Rule | What the product does |
 | --- | --- | --- |
