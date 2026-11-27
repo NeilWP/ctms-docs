@@ -30,9 +30,9 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [licensing](#licensing): 5 pages, 9 tables
 - [reference](#reference): 1 page, 2 tables
 - [security](#security): 5 pages, 10 tables
-- [study](#study): 9 pages, 15 tables
+- [study](#study): 10 pages, 17 tables
 
-78 tables on 53 pages.
+80 tables on 54 pages.
 
 ## 3. Tables by page
 
@@ -406,6 +406,13 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0060.1](../study/CTMS-DOC-0060_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 9 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
 | [0060.2](../study/CTMS-DOC-0060_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 10 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
+
+#### [CTMS-DOC-0066 Trial project plan: React, Node and Rust options](../study/CTMS-DOC-0066_project_plan_options.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0066.1](../study/CTMS-DOC-0066_project_plan_options.md#2-react) | React Gantt components | React | 6 rows, 4 columns | The main choices for drawing the plan, with licence and fit. |
+| [0066.2](../study/CTMS-DOC-0066_project_plan_options.md#4-rust) | Rust candidates | Rust | 3 rows, 3 columns | What was found for a Rust scheduling engine. |
 
 ## 4. Maintenance
 
