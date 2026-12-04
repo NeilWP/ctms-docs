@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0071
 title: "Manage Menu Order and Controlled Substances"
 doc_type: design
 channel: core
-version: "0.1"
+version: "0.2"
 status: DRAFT
 owner: GLOBALADMIN
 created: 2026-12-04
@@ -14,7 +14,7 @@ migrated_from: ""
 
 ## 1. Purpose and status
 
-Suggestions for ordering the Manage menu by the work each role does, and for restricting and watching controlled substances. **Nothing here is built.**
+Suggestions for ordering the Manage menu by the work each role does, and for restricting and watching controlled substances. **The menu order in section 2 was accepted and built on 2026-12-04; controlled substances are not built.**
 
 ## 2. Suggested menu: three tiers
 
@@ -67,7 +67,7 @@ The server enforces each restriction; hiding a button is not a control. Which li
 
 ## 6. Decisions needed
 
-1. Accept the six first tier entries in the order shown?
+1. Accept the six first tier entries in the order shown? **Accepted 2026-12-04.**
 2. Do chemistry and biology share one entry?
 3. Which countries do the first trials run in?
 4. Will the system record physical stock, or only watch for appearances?
