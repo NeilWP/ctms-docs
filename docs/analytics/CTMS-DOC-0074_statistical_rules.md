@@ -201,5 +201,7 @@ One private bucket holds the exports. Each run has its own folder:
 | Separate from working copies | The 7-day expiry of section 9.3 does not apply here. |
 | Failure | If the export cannot be written, the run is reported as failed and no result is given. |
 
-To decide before building: how long exports are kept; whether they are locked against any removal, which would also prevent removal after a withdrawal of consent; and how an answer is assigned to a phase, since answers do not yet record one.
+Decided: exports are locked against removal. This also means that a locked export cannot be removed after a withdrawal of consent while its lock lasts.
+
+To decide before building: how long exports are kept and locked; and how an answer is assigned to a phase, since answers do not yet record one.
 
