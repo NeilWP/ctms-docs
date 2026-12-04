@@ -79,4 +79,6 @@ Agreed in discussion: add probabilities and Monte Carlo simulation (with a recor
 | 3 | Survival | Kaplan-Meier, log-rank, incidence rate ratio | Yes |
 | 3 | Models | Cox, logistic and mixed models, ANCOVA | No: exported package code |
 
+**Batch 1 built.** The tests are collated in six families: descriptive, probability, proportions and risk, means and ranks, diagnostics and agreement, and models (39 tests, each with its test rule). A family can be run as a whole: each value is entered once, every test that can answer does, and the others say what they still need or why they refuse. Distributions come from jStat 1.9.6 (MIT, in the licence register, still to be verified). Results are checked against published table values and hand-worked examples; they are not validated for trial analysis. Batches 2 and 3 are not built.
+
 Each added test needs its formula, test rule, test cases against published reference values and a biostatistician's review.
