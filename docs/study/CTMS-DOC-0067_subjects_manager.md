@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0067
 title: "Subjects Manager: controls for the sample of a clinical trial"
 doc_type: design
 channel: study
-version: "0.1"
+version: "0.2"
 status: DRAFT
 owner: TRIAL_MANAGER
 created: 2026-12-04
@@ -175,3 +175,53 @@ stateDiagram-v2
 4. Whether randomisation is built here or connected from an external system.
 5. A data protection impact assessment, computer system validation and an electronic signature method.
 6. Regulatory review of section 2 for each jurisdiction. The references name subjects addressed and are not a statement of conformity.
+
+## 8. Population definition
+
+Added in version 0.2. **Planned.** The five definition areas have tiles in the Subjects Manager; none can yet be used.
+
+### 8.1 One entry, both a definition and a rule
+
+Each entry is written once. A person reads it as a sentence; a machine applies it. It holds: area, attribute, comparison, value and unit, include or exclude, time window, where the evidence comes from, the question that collects it, why it is needed, and its version. It is a rule in the Rules Manager (CTMS-DOC-0068), belonging to one trial, so it is not stated twice. Controls D1 to D5 in section 4.1 draw on these entries.
+
+### 8.2 The five areas
+
+**Table 0067.8. Definition areas**
+
+*Provides: What each area defines, an example rule and the data it captures.*
+
+| No. | Area | Defines | Example rule | Captured for each person |
+| --- | --- | --- | --- | --- |
+| 1 | Demographic | Age, sex, ethnicity, location, language | Include: age 18 to 75 years at consent | Birth year or age, sex, justified factors |
+| 2 | Clinical | Conditions, diagnoses, stage, severity, symptoms, function | Include: confirmed type 2 diabetes | Coded condition, date, severity, evidence |
+| 3 | Biological | Laboratory values, biomarkers, genetics, body measurements | Exclude: eGFR below 45 | Result, unit, method, date |
+| 4 | Treatment history | Medicines, procedures, response, intolerance | Exclude: previous treatment with the study drug class | Coded treatment, start, stop, outcome |
+| 5 | Temporal | Windows, durations, washout, order of events | Include: diagnosed at least 6 months before screening | Dates the other rules are measured against |
+
+Temporal conditions apply to rules in the other areas as well as standing alone. A measurement or reading is collected as a questionnaire, whoever fills it in.
+
+### 8.3 Population and subsets
+
+**Figure 0067.3. Population and subsets**
+
+*Provides: How the whole trial population and its sub-projects relate to the rules.*
+
+```mermaid
+flowchart TD
+  R["Rules in the five areas"] --> P["Trial sample population"]
+  P --> A["Sub-project A: population plus added rules"]
+  P --> B["Sub-project B: population plus added rules"]
+```
+
+A subset may only narrow the trial population. **Block:** a subset rule that would admit a person the trial excludes. Changing a population rule needs a protocol amendment (rule 3) and shows every subset it affects.
+
+### 8.4 Limits on what is captured
+
+Each rule states why its data is needed, and nothing is collected that no rule or protocol objective uses. Genetic, ethnic and health data carry the highest sensitivity and are held under section 3.
+
+### 8.5 Decisions needed
+
+1. Subsets only narrow the population (recommended).
+2. Rules are reusable from a shared library, copied into a trial and versioned there (recommended).
+3. Which coded vocabularies are used for conditions, laboratory tests and medicines, and who holds any licence.
+4. First area to build: Demographic with Temporal is recommended, as the others depend on ages and dates.
