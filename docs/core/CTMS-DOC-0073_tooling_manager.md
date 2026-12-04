@@ -110,7 +110,7 @@ The alternative, moving signing into the CTMS interface, would place long-lived 
 
 ## 9. Bucket, trial division and folder tree
 
-A PrecMed bucket already exists, `prec-med-ctis`, in the Paris region with public access blocked and versioning off. It holds the CTIS reference lists. A separate bucket for the document library, `prec-med-library`, was created on 4 December 2026 with the owner's approval, so that versioning, locking and permissions can be set for documents without affecting those lists. It is in the Paris region with all public access blocked, versioning on, encryption at rest, unencrypted connections refused and browser uploads allowed only from the PrecMed site. Object lock is not set. The gateway has not yet been given access to it.
+A PrecMed bucket already exists, `prec-med-ctis`, in the Paris region with public access blocked and versioning off. It holds the CTIS reference lists. A separate bucket for the document library, `prec-med-library`, was created on 4 December 2026 with the owner's approval, so that versioning, locking and permissions can be set for documents without affecting those lists. It is in the Paris region with all public access blocked, versioning on, encryption at rest, unencrypted connections refused and browser uploads allowed only from the PrecMed site. Object lock is not set. The gateway's role was given leave to add and read objects under the trial division of this bucket only; it cannot list or delete.
 
 The librarian creates and names the folder tree for each trial. The tree is held in the database, not in the bucket: a bucket has no real folders, only object names. Object names are therefore built from permanent identifiers that never change.
 
@@ -130,3 +130,22 @@ The librarian creates and names the folder tree for each trial. The tree is held
 Inserting, renaming or moving a branch changes only database records: no file is copied, links keep working and locked versions stay locked. Each change is kept with who, when and why, so the tree as it stood on any date can be shown. Packs already distributed keep the paths they were sent with. A branch that holds documents cannot be removed, only closed to new items. If the paths in storage copied the folder names, every amendment would mean copying and renaming files, which is why they do not.
 
 A download or a distributed pack is given the readable folder path and file name at the moment it is produced.
+
+## 10. Build record, 4 December 2026
+
+The filing foundation is built and committed locally. The database structures and procedures were tested on a local scratch database, the interface refusals were tested locally and the gateway compiles. Nothing has been applied to the live database or deployed, so no file has yet been filed from end to end. There are no screens yet.
+
+Everything below the trial division is driven by the librarian: object types, naming conventions, allowed extensions, size limits, sensitivity and the folder tree are data the librarian enters, not code.
+
+**Table 0073.9. What was built**
+
+*Provides: the parts of the document library built so far and what each one does.*
+
+| No. | Part | What it does |
+| --- | --- | --- |
+| 1 | Five database tables and a role check (CTMS-TBL-0062 to 0066, CTMS-FNC-0002) | Types, folders, folder history, documents and versions; checked versions and history cannot be changed |
+| 2 | Six procedures (CTMS-PRC-0070 to 0075) | Define a type, change the tree, list the library, begin a filing, record the check, find a download |
+| 3 | CTMS interface (CTMS-API-0012) | Session and shared key checks; holds no storage credentials |
+| 4 | Gateway service | Signs uploads for 15 minutes and downloads for 5, checks size and file signature, fingerprints the file |
+
+Filing is by librarians and global administrators. A file is at most 100 MB. Approval by a second person, distribution packs and the screens are not built.

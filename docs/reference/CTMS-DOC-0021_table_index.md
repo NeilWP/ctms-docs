@@ -26,13 +26,13 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [computecost](#computecost): 1 page, 2 tables
-- [core](#core): 6 pages, 21 tables
+- [core](#core): 6 pages, 22 tables
 - [licensing](#licensing): 5 pages, 9 tables
 - [reference](#reference): 1 page, 2 tables
 - [security](#security): 5 pages, 10 tables
 - [study](#study): 13 pages, 33 tables
 
-116 tables on 61 pages.
+117 tables on 61 pages.
 
 ## 3. Tables by page
 
@@ -302,6 +302,7 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0073.6](../core/CTMS-DOC-0073_tooling_manager.md#8-storage-in-s3-through-the-shared-gateway) | Filing a document in S3 | Storage in S3 through the shared gateway | 5 rows, 3 columns | the order of calls between the browser, the gateway, the CTMS interface and the storage bucket when a file is added. |
 | [0073.7](../core/CTMS-DOC-0073_tooling_manager.md#8-storage-in-s3-through-the-shared-gateway) | What has to be set up | Storage in S3 through the shared gateway | 4 rows, 3 columns | the items needed before filing in S3 can work, each of which needs the owner's approval. |
 | [0073.8](../core/CTMS-DOC-0073_tooling_manager.md#9-bucket-trial-division-and-folder-tree) | What the person sees and what the bucket holds | Bucket, trial division and folder tree | 4 rows, 4 columns | how the trial, folder and document names a person sees relate to the permanent identifiers used in storage. |
+| [0073.9](../core/CTMS-DOC-0073_tooling_manager.md#10-build-record-4-december-2026) | What was built | Build record, 4 December 2026 | 4 rows, 3 columns | the parts of the document library built so far and what each one does. |
 
 ### licensing
 
