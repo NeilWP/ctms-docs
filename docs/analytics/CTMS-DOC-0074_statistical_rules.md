@@ -119,11 +119,61 @@ The function is set to 2,048 MB and 300 seconds. The 200 MB limit has not been m
 
 ### 9.5 The web SQL Server
 
-| Way | What it means |
-| --- | --- |
-| Recommended: the Node API reads the data | The Node API beside the database reads it, removes subject identifiers, stores or sends the values and records the run. The function holds no database password. |
-| Direct from the function | Needs a database login limited to a few procedures, its password in AWS Secrets Manager, and the SQL Server open to any AWS address unless a paid fixed address is added. Subject data then leaves the database without passing through the Node API. |
+Decided: requests are routed by the shared gateway (BFF), both to AWS and to the Node API. The Node API controls access to data. The run function reads its data directly from the web SQL Server, only through the dedicated views of section 10.
 
 ### 9.6 Still to build
 
-Deployment of the function and its bucket; the Node API route that prepares, stores and calls; the Ubuntu runner and tunnel; run record, usage ledger and payment stub; data sets.
+Deployment of the function and its bucket; the Node API route that prepares, stores and calls; the Ubuntu runner and tunnel; run record, usage ledger and payment stub; data sets. The views, login and generator of section 10.
+
+## 10. Data views for runs (designed, not built)
+
+### 10.1 Rule
+
+One view serves one trial and one test. A view never holds rows of another trial or another test. There is no shared view filtered by an identifier.
+
+### 10.2 Route of a run
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| 1 | Browser, through the gateway | Asks the Node API to run a test for a trial. |
+| 2 | Node API | Checks the person's right to the trial and that the test and its data bindings are approved, makes the view if it does not exist, records the run. |
+| 3 | Gateway | Calls the run function with the run number, trial, test and view name issued by the Node API. No values are sent. |
+| 4 | Run function | Confirms the view name belongs to that trial and test, reads the view, works the test and returns the results with the rules fingerprint. |
+| 5 | Node API | Records the outcome and the usage. |
+
+The Ubuntu fallback of section 9.1 reads the same views.
+
+### 10.3 Objects
+
+| Object | Purpose |
+| --- | --- |
+| Schema analytics_run | Holds the run views and nothing that people edit. |
+| View analytics_run.vw_trial_<trial>_test_<test> | The data of one test in one trial. A second use of the same test in the same trial gets its own view with a running number. |
+| Binding table | Which question, and which participant group, supplies each input of the test for the trial. Versioned and approved. |
+| View register | One row per view: trial, test, binding version, fingerprint of the definition, who made it and when, whether it is in use. |
+| Generator procedure | The only way a view is made. It accepts identifiers, never SQL text, and describes the view and its columns. |
+| Reader login | May select from schema analytics_run and nothing else. |
+
+### 10.4 What a view holds
+
+| Column | Content |
+| --- | --- |
+| input_name | The input of the test, as named in the test rule. |
+| observation_no | A number within this view that keeps paired values together. It is not the subject's identifier or code. |
+| value_number | The value. |
+
+Corrected answers appear only in their latest form. No name, subject code, site or date is shown. Subjects without consent in force are left out. Only synthetic subjects exist until the decisions of CTMS-DOC-0067 section 7 are made.
+
+A view is not removed. A new binding version replaces its definition and the register keeps the history; a view no longer needed loses the reader's access.
+
+### 10.5 What this design accepts
+
+| Matter | Consequence | Possible reduction |
+| --- | --- | --- |
+| One reader login | Each view is separate, but the login can read every run view of every trial. | A login per trial, at the cost of a password per trial. |
+| Direct connection from AWS | The web SQL Server must accept connections from any AWS address, protected by the login password and encryption only. | A fixed outgoing address in AWS, which carries a monthly charge. |
+| Password in AWS | The reader password is held in AWS Secrets Manager. | None needed beyond rotation. |
+
+### 10.6 To confirm before building
+
+The host of the web SQL Server must allow the schema, the login and its connection from AWS; this has not been checked. Views made while the system runs cannot each be created by the register tool, so the standard needs an entry that registers the generator and treats the view register as the list of views.
