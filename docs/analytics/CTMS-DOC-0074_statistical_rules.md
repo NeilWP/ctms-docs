@@ -82,3 +82,48 @@ Agreed in discussion: add probabilities and Monte Carlo simulation (with a recor
 **Batch 1 built.** The tests are collated in six families: descriptive, probability, proportions and risk, means and ranks, diagnostics and agreement, and models (39 tests, each with its test rule). A family can be run as a whole: each value is entered once, every test that can answer does, and the others say what they still need or why they refuse. Distributions come from jStat 1.9.6 (MIT, in the licence register, still to be verified). Results are checked against published table values and hand-worked examples; they are not validated for trial analysis. Batches 2 and 3 are not built.
 
 Each added test needs its formula, test rule, test cases against published reference values and a biostatistician's review.
+
+## 9. Run service
+
+### 9.1 Order of running
+
+Lambda first; if it cannot be reached, a tunnel to a Node API on the local Ubuntu machine; otherwise the run is reported as not available. The Ubuntu machine sleeps from 20:00 to 00:01 Europe/Zurich, so there is no second runner then. This replaces the local fallback described in section 6.
+
+### 9.2 What is built (not deployed)
+
+The run function CTMS-LMB-0001 in Node.js. It runs one test or one family with the same code as the browser, with the rules built into the package, and returns their fingerprint with every answer. It is called directly, has no public address and no database access, and never logs values.
+
+### 9.3 Size and delivery
+
+| Size of the request | Delivery |
+| --- | --- |
+| Up to 5 MB | Values sent with the call (AWS allows 6 MB). |
+| Up to 200 MB uncompressed | The data set is put in a private bucket, compressed; the call carries its key and fingerprint. The copy expires after 7 days. |
+| Larger | Refused. Splitting a run is not designed. |
+
+Every answer reports the bytes sent, the number of values, the time taken and the memory used.
+
+### 9.4 Measurements
+
+Measured on the development machine with the packaged function; figures in Lambda will differ.
+
+| Test | Values per list | JSON | Compressed | Read and work | Peak memory |
+| --- | --- | --- | --- | --- | --- |
+| Sample standard deviation | 100,000 | 0.6 MB | 0.2 MB | 0.1 s | 65 MB |
+| Sample standard deviation | 1,000,000 | 5.6 MB | 1.9 MB | 0.5 s | 135 MB |
+| Sample standard deviation | 5,000,000 | 28 MB | 9.4 MB | 2.5 s | 388 MB |
+| Sample standard deviation | 18,000,000 | 101 MB | 34 MB | 9.6 s | 1,241 MB |
+| Wilcoxon signed-rank | 5,000,000 | 82 MB | 13 MB | 4.3 s | 943 MB |
+
+The function is set to 2,048 MB and 300 seconds. The 200 MB limit has not been measured; ranking tests need the most memory.
+
+### 9.5 The web SQL Server
+
+| Way | What it means |
+| --- | --- |
+| Recommended: the Node API reads the data | The Node API beside the database reads it, removes subject identifiers, stores or sends the values and records the run. The function holds no database password. |
+| Direct from the function | Needs a database login limited to a few procedures, its password in AWS Secrets Manager, and the SQL Server open to any AWS address unless a paid fixed address is added. Subject data then leaves the database without passing through the Node API. |
+
+### 9.6 Still to build
+
+Deployment of the function and its bucket; the Node API route that prepares, stores and calls; the Ubuntu runner and tunnel; run record, usage ledger and payment stub; data sets.
