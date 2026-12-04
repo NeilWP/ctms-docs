@@ -107,3 +107,26 @@ The owner proposed S3 storage reached through the shared gateway (BFF), with the
 | 4 | Gateway routes for add, complete and download, and a gateway deployment | The gateway is shared with other sites |
 
 The alternative, moving signing into the CTMS interface, would place long-lived AWS access keys on the web host. It is not recommended.
+
+## 9. Bucket, trial division and folder tree
+
+A PrecMed bucket already exists, `prec-med-ctis`, in the Paris region with public access blocked and versioning off. It holds the CTIS reference lists. A separate new bucket is proposed for the document library, so that versioning, locking and permissions can be set for documents without affecting those lists.
+
+The librarian creates and names the folder tree for each trial. The tree is held in the database, not in the bucket: a bucket has no real folders, only object names. Object names are therefore built from permanent identifiers that never change.
+
+**Table 0073.8. What the person sees and what the bucket holds**
+
+*Provides: how the trial, folder and document names a person sees relate to the permanent identifiers used in storage.*
+
+| No. | Level | Person sees | Bucket object name uses |
+| --- | --- | --- | --- |
+| 1 | Trial | Trial name and code | Trial identifier |
+| 2 | Folders | The librarian's tree and names | Nothing |
+| 3 | Document | Name built by the naming convention | Document identifier |
+| 4 | Version | Version number and status | Version identifier and file extension |
+
+### 9.1 Amending the tree later
+
+Inserting, renaming or moving a branch changes only database records: no file is copied, links keep working and locked versions stay locked. Each change is kept with who, when and why, so the tree as it stood on any date can be shown. Packs already distributed keep the paths they were sent with. A branch that holds documents cannot be removed, only closed to new items. If the paths in storage copied the folder names, every amendment would mean copying and renaming files, which is why they do not.
+
+A download or a distributed pack is given the readable folder path and file name at the moment it is produced.
