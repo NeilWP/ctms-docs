@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0068
 title: "Rules Manager: rules a machine applies and a person reads"
 doc_type: design
 channel: compliance
-version: "0.3"
+version: "0.4"
 status: DRAFT
 owner: TRIAL_ADMIN
 created: 2026-12-04
@@ -48,6 +48,10 @@ flowchart LR
   R7(("SUB-007 Full audit")) -- governs --> F1
   R7 -- governs --> F2
 ```
+
+### Sources, knowledge gaps and tasks
+
+Each regulation, guideline or internal document a rule addresses is also a node, joined to the rule. Where the knowledge base holds no approved version, a task is raised for the Librarian in a site-wide task list. An icon in the top bar carries the number of tasks waiting, up to three digits. The task closes itself once an approved version is held, or a person closes it and says why. There is not yet a screen for adding a source to the knowledge base.
 
 ## 3. Example
 
