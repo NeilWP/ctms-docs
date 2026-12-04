@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0067
 title: "Subjects Manager: controls for the sample of a clinical trial"
 doc_type: design
 channel: study
-version: "0.4"
+version: "0.5"
 status: DRAFT
 owner: TRIAL_MANAGER
 created: 2026-12-04
@@ -178,7 +178,7 @@ stateDiagram-v2
 
 ## 8. Population definition
 
-Added in version 0.2. **Planned.** The five definition areas have tiles in the Subjects Manager; none can yet be used.
+Added in version 0.2. The five definition areas have tiles in the Subjects Manager; no screen can yet be used. The structures behind them are described in 8.7.
 
 ### 8.1 One entry, both a definition and a rule
 
@@ -240,4 +240,27 @@ The rule is kept apart from the question, so one question (age) serves trials wi
 
 ### 8.6 Decisions
 
-Agreed 2026-12-04: definitions are categorised questionnaires (8.5); subsets only narrow the population; questionnaires are shared across trials with each trial's limits held as its own rules; Demographic with Temporal is built first. Medical vocabularies run locally, and the further ones to source are set out in CTMS-DOC-0072. Nothing in this section is built.
+Agreed 2026-12-04: definitions are categorised questionnaires (8.5); subsets only narrow the population; questionnaires are shared across trials with each trial's limits held as its own rules; Demographic with Temporal is built first. Medical vocabularies run locally, and the further ones to source are set out in CTMS-DOC-0072. Screens are not built; see 8.7.
+
+### 8.7 Structures built
+
+Added in version 0.5. Written and tested on a scratch database; **not yet applied to the site database or deployed.** All schema is `study`.
+
+**Table 0067.10. Structures**
+
+*Provides: What now exists to hold definitions and receive data.*
+
+| No. | Purpose | Tables |
+| --- | --- | --- |
+| 1 | Categorised definition questionnaires and editions | definition_area, definition_edition (questions in questionnaire_question) |
+| 2 | Trial population, subsets and rules | population, population_edition, population_rule |
+| 3 | Medical vocabularies, loaded only when the licence is cleared | code_system, concept |
+| 4 | Subjects by code, and consent | subject, subject_consent |
+| 5 | Receiving manual or automated data | intake_source, intake_batch, intake_item |
+| 6 | Captured answers and rule outcomes | subject_answer, eligibility_result |
+
+Typed and automated values pass through one interface (CTMS-API-0011): a delivery is staged, checked, then accepted or refused with the reason; a repeated delivery is not counted twice.
+
+Safeguards enforced by the database: only synthetic subjects (section 7 decisions are open); no answer without consent in force; a subset inherits all rules above it and so can only narrow; versions, consents, answers and outcomes cannot be changed or removed; a locked definition needs an amendment reference; an eligibility outcome is advisory.
+
+Not yet built: entry screens; the identity store; sign-in for unattended automated senders, which for now need a person's session. Population rules are held with the trial and are not yet shown in the Rules Manager, which section 8.1 intends.
