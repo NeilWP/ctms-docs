@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0067
 title: "Subjects Manager: controls for the sample of a clinical trial"
 doc_type: design
 channel: study
-version: "0.2"
+version: "0.3"
 status: DRAFT
 owner: TRIAL_MANAGER
 created: 2026-12-04
@@ -219,9 +219,28 @@ A subset may only narrow the trial population. **Block:** a subset rule that wou
 
 Each rule states why its data is needed, and nothing is collected that no rule or protocol objective uses. Genetic, ethnic and health data carry the highest sensitivity and are held under section 3.
 
-### 8.5 Decisions needed
+### 8.5 Definitions as questionnaires
+
+Added in version 0.3, from the proposal that definitions are questionnaires of a special category. Each of the five areas is a category of questionnaire. Its questions are held in the questions database, and the trials manager re-uses a questionnaire or enhances it.
+
+**Table 0067.9. How a definition is a questionnaire**
+
+*Provides: What each part of a definition becomes.*
+
+| No. | Part | Becomes |
+| --- | --- | --- |
+| 1 | Area | The questionnaire's category |
+| 2 | Attribute | A question, with its answer type and unit |
+| 3 | Comparison and value, include or exclude, time window | The rule attached to that question in this questionnaire |
+| 4 | Re-use | The same questionnaire edition assigned to another trial |
+| 5 | Enhance | A new edition that adds questions or takes a newer question version; trials keep the edition they use |
+| 6 | Answers | The data captured for each person, and the input to the rules |
+
+The rule is kept apart from the question, so one question (age) serves trials with different limits. An enhanced edition never changes a live trial by itself: moving to it is a deliberate step, with a protocol amendment where criteria change. A subset adds questions or tighter rules on top of the trial's editions.
+
+### 8.6 Decisions needed
 
 1. Subsets only narrow the population (recommended).
-2. Rules are reusable from a shared library, copied into a trial and versioned there (recommended).
+2. Definition questionnaires are shared across trials, with each trial's limits held as its own rules (recommended).
 3. Which coded vocabularies are used for conditions, laboratory tests and medicines, and who holds any licence.
 4. First area to build: Demographic with Temporal is recommended, as the others depend on ages and dates.
