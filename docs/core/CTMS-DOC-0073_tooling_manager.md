@@ -78,3 +78,32 @@ A web page cannot read or write folders on a person's computer or network by the
 | 2 | What distributed means | Packs of approved versions that named people download |
 | 3 | Numbering | One number sequence per object type, never reused |
 | 4 | Who is the tooling manager | A new role, Tooling Manager, with global administrators included |
+
+## 8. Storage in S3 through the shared gateway
+
+The owner proposed S3 storage reached through the shared gateway (BFF), with the existing credential facility. That facility is in the gateway, not in nrgCore: the gateway reads shared keys from the AWS secret store and signs short-lived upload addresses with its own cloud role. The site's podcast upload already works this way. The CTMS interface (Node) therefore needs no AWS credentials, and the signing does not need to be moved into it.
+
+**Table 0073.6. Filing a document in S3**
+
+*Provides: the order of calls between the browser, the gateway, the CTMS interface and the storage bucket when a file is added.*
+
+| No. | Step | Who does it |
+| --- | --- | --- |
+| 1 | The browser asks to add a file of a given type and trial | Browser to gateway |
+| 2 | The session and permission are checked, the number and name allocated and the item recorded as pending | CTMS interface, called by the gateway with a shared key |
+| 3 | A signed upload address valid for a short time is returned | Gateway |
+| 4 | The file is uploaded straight to the bucket | Browser |
+| 5 | The stored file is checked and fingerprinted, and the item marked filed or refused | Gateway, then CTMS interface |
+
+**Table 0073.7. What has to be set up**
+
+*Provides: the items needed before filing in S3 can work, each of which needs the owner's approval.*
+
+| No. | Item | Note |
+| --- | --- | --- |
+| 1 | A private bucket with versioning, in the Paris region | Optional object lock keeps approved versions unalterable; it cannot be shortened once set |
+| 2 | Gateway role limited to that bucket | No access keys are created |
+| 3 | One shared key in the secret store and in the CTMS interface settings | Proves a call comes from the gateway |
+| 4 | Gateway routes for add, complete and download, and a gateway deployment | The gateway is shared with other sites |
+
+The alternative, moving signing into the CTMS interface, would place long-lived AWS access keys on the web host. It is not recommended.

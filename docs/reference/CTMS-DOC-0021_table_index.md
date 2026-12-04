@@ -26,13 +26,13 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [computecost](#computecost): 1 page, 2 tables
-- [core](#core): 6 pages, 18 tables
+- [core](#core): 6 pages, 20 tables
 - [licensing](#licensing): 5 pages, 9 tables
 - [reference](#reference): 1 page, 2 tables
 - [security](#security): 5 pages, 10 tables
 - [study](#study): 13 pages, 33 tables
 
-113 tables on 61 pages.
+115 tables on 61 pages.
 
 ## 3. Tables by page
 
@@ -299,6 +299,8 @@ Every table in the numbered documents and the root standard, grouped by the page
 | [0073.3](../core/CTMS-DOC-0073_tooling_manager.md#5-folder-picker) | Folder picker | Folder picker | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 | [0073.4](../core/CTMS-DOC-0073_tooling_manager.md#6-phases) | Phases | Phases | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 | [0073.5](../core/CTMS-DOC-0073_tooling_manager.md#7-decisions-needed) | Decisions needed | Decisions needed | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0073.6](../core/CTMS-DOC-0073_tooling_manager.md#8-storage-in-s3-through-the-shared-gateway) | Filing a document in S3 | Storage in S3 through the shared gateway | 5 rows, 3 columns | the order of calls between the browser, the gateway, the CTMS interface and the storage bucket when a file is added. |
+| [0073.7](../core/CTMS-DOC-0073_tooling_manager.md#8-storage-in-s3-through-the-shared-gateway) | What has to be set up | Storage in S3 through the shared gateway | 4 rows, 3 columns | the items needed before filing in S3 can work, each of which needs the owner's approval. |
 
 ### licensing
 
