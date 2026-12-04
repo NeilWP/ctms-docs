@@ -1,0 +1,64 @@
+---
+doc_id: CTMS-DOC-0074
+title: "Statistical symbol rules, test rules and paid formula runs"
+doc_type: design
+channel: analytics
+version: "0.1"
+status: DRAFT
+owner: DATA_MANAGER
+created: 2026-12-04
+migrated_from: ""
+---
+
+# Statistical symbol rules, test rules and paid formula runs
+
+## 1. Purpose
+
+Rules are attached to statistical symbols and to formulas, so that a formula can be checked, fed from data, run and charged for. A symbol or letter with no rule is reported and never guessed.
+
+## 2. What is built
+
+| Part | Content |
+| --- | --- |
+| Symbol dictionary (CTMS-DFL-0009) | 43 symbols added to the first 125, giving 168. |
+| Symbol rules (CTMS-DFL-0011) | 173 rules: one for each symbol (the ten digits share one), and for layouts and named functions. |
+| Test rules (CTMS-DFL-0011) | One for each of the 17 built-in formulas, with test cases that include a refusal. |
+| Formula editor (CTMS-RFE-0071) | A rules panel: rules attached, letters and what they stand for, missing parts, values refused, values worked out from others. |
+| Rules Manager (CTMS-DOC-0068) | Two kinds of rule, symbol and test, in area STATISTICS; a button loads them as drafts. |
+| Saved formulas | What each letter stands for is saved with each version. |
+
+## 3. Is the symbol list complete?
+
+No, and no list can be. The first list lacked, among others, the partial derivative, set, implication, quantifier, floor and ceiling signs and the number sets; these are now included. A sign outside the list is shown as having no rule.
+
+## 4. How a formula is judged
+
+1. Every sign must have a symbol rule.
+2. Every sign must have what its rule asks for beside it; empty boxes and unpaired brackets are named.
+3. Every letter must have a meaning. A built-in formula, or a copy using the same letters, takes it from its test rule; otherwise the person chooses.
+4. Values must meet the limits of each letter and the checks of the test. A value left empty is worked out where a rule says how (count, total, mean, sample standard deviation).
+5. A formula is ready to run when all of this holds, it has a test rule and the calculator can work out every sign.
+
+The same JavaScript decides this in the browser and in the Node API.
+
+## 5. Status of the rules
+
+All rules are drafts written by us and need review by a biostatistician. The editor uses the copy built into the site. The Rules Manager holds the copies that are approved; a second Rule Manager approves each. Using the approved copies in place of the built-in ones comes with the run service.
+
+## 6. Not yet built
+
+| Stage | Content |
+| --- | --- |
+| Run service | Node API prepares the values, builds a run request without subject identifiers and runs it; run record and usage ledger. |
+| Payment stub | Two calls, entitled and meter, shaped for AWS Marketplace; AWS limits to be checked against its documentation when the real adapter is written. |
+| Lambda | Node.js in eu-west-3 with the same code and test cases; if unavailable, the approved rules run locally, the result is marked local and is not metered. |
+| Approved snapshot | The approved rules exported with a fingerprint for the run service and the local fallback. |
+| Data sets | Subject answers (synthetic only), then file upload. |
+
+Checks that need a record for each subject (one row for each subject, the same subjects twice) wait for data sets.
+
+## 7. Languages
+
+Rules are YAML, requests and rule copies JSON, documents Markdown, and the checker and calculator JavaScript. No Spark. P-values will need an open source JavaScript statistics library, to be entered in the licence register and tested against published reference values. ANCOVA, mixed models and ordinal regression fitting remain exported package code.
+
+**Proposed amendment to the scripting decision (CTMS-DOC-0002), for approval:** JavaScript may also hold rules shared by the browser, the Node API and Node Lambdas; Python remains for the register tool, data jobs and machine learning.
