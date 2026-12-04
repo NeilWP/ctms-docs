@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0068
 title: "Rules Manager: rules a machine applies and a person reads"
 doc_type: design
 channel: compliance
-version: "0.2"
+version: "0.3"
 status: DRAFT
 owner: TRIAL_ADMIN
 created: 2026-12-04
@@ -14,7 +14,7 @@ migrated_from: ""
 
 ## 1. Purpose and status
 
-The Rules Manager holds each rule once, in a form a machine applies and a person reads. It serves the whole site: a rule may govern one function or many. **Built for release check; not yet released. No governed function exists yet to enforce a rule.** Its first rules are those of the Subjects Manager (CTMS-DOC-0067, section 2).
+The Rules Manager holds each rule once, in a form a machine applies and a person reads. It serves the whole site: a rule may govern one function or many. **Released 4 December 2026; end-to-end verification while signed in is outstanding. The first eight rules were drafted by an AI agent and approved by the owner's instruction, without independent or regulatory review. No governed function exists yet to enforce a rule.** Its first rules are those of the Subjects Manager (CTMS-DOC-0067, section 2).
 
 ## 2. One definition, two views
 
