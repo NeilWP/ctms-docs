@@ -110,7 +110,7 @@ The alternative, moving signing into the CTMS interface, would place long-lived 
 
 ## 9. Bucket, trial division and folder tree
 
-A PrecMed bucket already exists, `prec-med-ctis`, in the Paris region with public access blocked and versioning off. It holds the CTIS reference lists. A separate new bucket is proposed for the document library, so that versioning, locking and permissions can be set for documents without affecting those lists.
+A PrecMed bucket already exists, `prec-med-ctis`, in the Paris region with public access blocked and versioning off. It holds the CTIS reference lists. A separate bucket for the document library, `prec-med-library`, was created on 4 December 2026 with the owner's approval, so that versioning, locking and permissions can be set for documents without affecting those lists. It is in the Paris region with all public access blocked, versioning on, encryption at rest, unencrypted connections refused and browser uploads allowed only from the PrecMed site. Object lock is not set. The gateway has not yet been given access to it.
 
 The librarian creates and names the folder tree for each trial. The tree is held in the database, not in the bucket: a bucket has no real folders, only object names. Object names are therefore built from permanent identifiers that never change.
 
