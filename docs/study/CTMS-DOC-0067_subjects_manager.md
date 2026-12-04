@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0067
 title: "Subjects Manager: controls for the sample of a clinical trial"
 doc_type: design
 channel: study
-version: "0.3"
+version: "0.4"
 status: DRAFT
 owner: TRIAL_MANAGER
 created: 2026-12-04
@@ -238,9 +238,6 @@ Added in version 0.3, from the proposal that definitions are questionnaires of a
 
 The rule is kept apart from the question, so one question (age) serves trials with different limits. An enhanced edition never changes a live trial by itself: moving to it is a deliberate step, with a protocol amendment where criteria change. A subset adds questions or tighter rules on top of the trial's editions.
 
-### 8.6 Decisions needed
+### 8.6 Decisions
 
-1. Subsets only narrow the population (recommended).
-2. Definition questionnaires are shared across trials, with each trial's limits held as its own rules (recommended).
-3. Which coded vocabularies are used for conditions, laboratory tests and medicines, and who holds any licence.
-4. First area to build: Demographic with Temporal is recommended, as the others depend on ages and dates.
+Agreed 2026-12-04: definitions are categorised questionnaires (8.5); subsets only narrow the population; questionnaires are shared across trials with each trial's limits held as its own rules; Demographic with Temporal is built first. Medical vocabularies run locally, and the further ones to source are set out in CTMS-DOC-0072. Nothing in this section is built.
