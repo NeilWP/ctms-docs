@@ -18,17 +18,19 @@ One place that shows every task across a trial, who holds it and when it is due,
 
 ## 2. What a task is
 
-| Field | Meaning |
-| --- | --- |
-| Trial | The trial it belongs to |
-| Activity | Protocol, regulatory, subjects, questionnaires, analysis, data, quality or other |
-| Title and detail | What is to be done |
-| Assignee | A named person, or a role until a person takes it |
-| Planned start and due date | When it should happen |
-| Finished date and note | When and how it ended |
-| Status | Not started, in progress, waiting, done, not needed |
-| Source | A regulatory milestone, something the system noticed, or added by hand |
-| Depends on | Tasks that must finish first |
+**Table 0070.1. What a task is**
+
+| No. | Field | Meaning |
+| --- | --- | --- |
+| 1 | Trial | The trial it belongs to |
+| 2 | Activity | Protocol, regulatory, subjects, questionnaires, analysis, data, quality or other |
+| 3 | Title and detail | What is to be done |
+| 4 | Assignee | A named person, or a role until a person takes it |
+| 5 | Planned start and due date | When it should happen |
+| 6 | Finished date and note | When and how it ended |
+| 7 | Status | Not started, in progress, waiting, done, not needed |
+| 8 | Source | A regulatory milestone, something the system noticed, or added by hand |
+| 9 | Depends on | Tasks that must finish first |
 
 The present site task manager holds tasks by role with no trial, person or dates. It is extended, so that there is one task record and not two.
 
@@ -63,20 +65,24 @@ The plan is a second view of the same tasks, drawn by our own component in the s
 
 ## 7. Control
 
-| Rule | Effect |
-| --- | --- |
-| Every change is recorded | Who, when, old value, new value |
-| Moving an agreed date needs a reason | Slippage can be explained to an auditor |
-| Nothing is deleted | A task is marked not needed, with a reason |
-| The server decides who may assign | The screen only hides what a person cannot do |
+**Table 0070.2. Control**
+
+| No. | Rule | Effect |
+| --- | --- | --- |
+| 1 | Every change is recorded | Who, when, old value, new value |
+| 2 | Moving an agreed date needs a reason | Slippage can be explained to an auditor |
+| 3 | Nothing is deleted | A task is marked not needed, with a reason |
+| 4 | The server decides who may assign | The screen only hides what a person cannot do |
 
 ## 8. Delivery in phases
 
-| Phase | Delivers |
-| --- | --- |
-| 1 | Task records, task view, assignees, dates, count on the trial card |
-| 2 | Our own plan, replacing the present chart |
-| 3 | Tasks raised automatically by activities, baseline comparison, reminders |
+**Table 0070.3. Delivery in phases**
+
+| No. | Phase | Delivers |
+| --- | --- | --- |
+| 1 | 1 | Task records, task view, assignees, dates, count on the trial card |
+| 2 | 2 | Our own plan, replacing the present chart |
+| 3 | 3 | Tasks raised automatically by activities, baseline comparison, reminders |
 
 ## 9. Decisions needed
 

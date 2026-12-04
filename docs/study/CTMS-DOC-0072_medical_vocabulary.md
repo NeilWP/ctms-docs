@@ -22,7 +22,7 @@ A **vocabulary** is the authoritative list of terms and codes: a rule refers to 
 
 ## 3. Held now
 
-**Table V.1. Local models held now**
+**Table 0072.1. Local models held now**
 
 *Provides: The local models already on the controlled machine and what each can do for medical terms.*
 
@@ -35,7 +35,7 @@ A **vocabulary** is the authoritative list of terms and codes: a rule refers to 
 
 ## 4. Vocabularies to source
 
-**Table V.2. Vocabularies**
+**Table 0072.2. Vocabularies**
 
 *Provides: Each vocabulary, the definition area it serves and the licence position to confirm.*
 
@@ -53,7 +53,7 @@ A **vocabulary** is the authoritative list of terms and codes: a rule refers to 
 
 ## 5. Further local models to try
 
-**Table V.3. Candidate models**
+**Table 0072.3. Candidate models**
 
 *Provides: Models that could be run locally to find and code medical terms, with the licence concern for each.*
 

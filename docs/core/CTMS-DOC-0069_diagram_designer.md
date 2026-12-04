@@ -33,10 +33,12 @@ The open source library Mermaid (MIT licence) draws diagrams in the visitor's br
 
 **Agreed:** Mermaid lays diagrams out itself. A user cannot drag a box to a chosen position.
 
-| Option | Drag and position | Sequence diagrams | Stored as text | Verdict |
-| --- | --- | --- | --- | --- |
-| Mermaid with forms | No | Yes | Yes | Agreed |
-| A drag canvas such as React Flow | Yes | No, to be built | No | Possible later for flowcharts only |
+**Table 0069.1. The drawing engine**
+
+| No. | Option | Drag and position | Sequence diagrams | Stored as text | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Mermaid with forms | No | Yes | Yes | Agreed |
+| 2 | A drag canvas such as React Flow | Yes | No, to be built | No | Possible later for flowcharts only |
 
 ## 4. Screens
 
@@ -50,37 +52,43 @@ One component, used two ways: on its own page, like the molecule designer, and i
 
 A diagram is always used as a trial's own version. One diagram can be associated with many trials; adding a trial copies a chosen version, and later changes in one trial do not touch the others.
 
-| Rule | Effect |
-| --- | --- |
-| Each trial has its own run of versions | The history shows which trial and version each was copied from |
-| A draft can be changed by its authors | Each save is recorded |
-| The author may approve their own diagram | Independent review happens when the document containing it is approved |
-| An approved version never changes | A change creates the next version for that trial |
-| A new version needs a reason | The reason shows in history |
-| A document holds one named version of its own trial | It does not change until someone chooses to update it |
-| Nothing is deleted | A diagram is withdrawn and stays readable where used |
+**Table 0069.2. Trials, versions and control**
+
+| No. | Rule | Effect |
+| --- | --- | --- |
+| 1 | Each trial has its own run of versions | The history shows which trial and version each was copied from |
+| 2 | A draft can be changed by its authors | Each save is recorded |
+| 3 | The author may approve their own diagram | Independent review happens when the document containing it is approved |
+| 4 | An approved version never changes | A change creates the next version for that trial |
+| 5 | A new version needs a reason | The reason shows in history |
+| 6 | A document holds one named version of its own trial | It does not change until someone chooses to update it |
+| 7 | Nothing is deleted | A diagram is withdrawn and stays readable where used |
 
 Document approval by a second person, to the regulatory standard, is a later design.
 
 ## 6. Records
 
-| Record | Holds |
-| --- | --- |
-| Diagram | Code, title, type, owner, tags, withdrawn state |
-| Trial diagram | The link between a diagram and a trial, and the version it was copied from |
-| Diagram version | Trial diagram, number, source text, status, reason, author, approval, time |
-| Diagram use | Which document holds which version |
+**Table 0069.3. Records**
+
+| No. | Record | Holds |
+| --- | --- | --- |
+| 1 | Diagram | Code, title, type, owner, tags, withdrawn state |
+| 2 | Trial diagram | The link between a diagram and a trial, and the version it was copied from |
+| 3 | Diagram version | Trial diagram, number, source text, status, reason, author, approval, time |
+| 4 | Diagram use | Which document holds which version |
 
 Objects are created through the register tooling and fully described. Writing goes through stored procedures behind the Node API.
 
 ## 7. Joining the document editor
 
-| Part | Contract |
-| --- | --- |
-| Designer | Opens on a new or named version; returns the saved code and version |
-| Viewer | Draws a named version, read only |
-| Document block | Stores the diagram code and version, never a loose picture |
-| Document export | Writes the stored version into the exported file as a picture |
+**Table 0069.4. Joining the document editor**
+
+| No. | Part | Contract |
+| --- | --- | --- |
+| 1 | Designer | Opens on a new or named version; returns the saved code and version |
+| 2 | Viewer | Draws a named version, read only |
+| 3 | Document block | Stores the diagram code and version, never a loose picture |
+| 4 | Document export | Writes the stored version into the exported file as a picture |
 
 The document editor can then offer "Insert diagram", "Edit diagram" and "Update to newest version".
 
@@ -88,13 +96,15 @@ The document editor can then offer "Insert diagram", "Edit diagram" and "Update 
 
 Exports are made in the browser. Each carries the title, trial, version, status and date.
 
-| Format | Opens in |
-| --- | --- |
-| Word (docx) | Microsoft Word, Apple Pages, LibreOffice |
-| RTF | Word, Apple TextEdit, LibreOffice |
-| OpenDocument (odt) | OpenOffice, LibreOffice, Word |
-| SVG and PNG | Pictures for any other use |
-| Source text | The diagram notation |
+**Table 0069.5. Export**
+
+| No. | Format | Opens in |
+| --- | --- | --- |
+| 1 | Word (docx) | Microsoft Word, Apple Pages, LibreOffice |
+| 2 | RTF | Word, Apple TextEdit, LibreOffice |
+| 3 | OpenDocument (odt) | OpenOffice, LibreOffice, Word |
+| 4 | SVG and PNG | Pictures for any other use |
+| 5 | Source text | The diagram notation |
 
 Inside a document file the diagram is a picture; it is edited in the designer. A version not yet approved is marked as a draft on the export.
 
@@ -108,17 +118,21 @@ Inside a document file the diagram is a picture; it is edited in the designer. A
 
 ## 10. Delivery in phases
 
-| Phase | Delivers |
-| --- | --- |
-| 1 | Designer page, flowchart and sequence, live picture, trial versions, author approval, all exports |
-| 2 | Forms for adding items, other diagram types, comparison |
-| 3 | Embedding and "where used", with the document editor |
+**Table 0069.6. Delivery in phases**
+
+| No. | Phase | Delivers |
+| --- | --- | --- |
+| 1 | 1 | Designer page, flowchart and sequence, live picture, trial versions, author approval, all exports |
+| 2 | 2 | Forms for adding items, other diagram types, comparison |
+| 3 | 3 | Embedding and "where used", with the document editor |
 
 ## 11. Decisions
 
-| Question | Decision |
-| --- | --- |
-| Layout | Automatic; no dragging |
-| Approval | The author approves; independent review comes with document approval |
-| Scope | Trial specific versions; one diagram can serve many trials |
-| Export | Word, RTF and OpenDocument, as well as pictures and source |
+**Table 0069.7. Decisions**
+
+| No. | Question | Decision |
+| --- | --- | --- |
+| 1 | Layout | Automatic; no dragging |
+| 2 | Approval | The author approves; independent review comes with document approval |
+| 3 | Scope | Trial specific versions; one diagram can serve many trials |
+| 4 | Export | Word, RTF and OpenDocument, as well as pictures and source |

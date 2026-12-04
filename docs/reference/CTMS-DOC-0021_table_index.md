@@ -22,17 +22,17 @@ Every table in the numbered documents and the root standard, grouped by the page
 - [architecture, internal](#architecture-internal): 2 pages, 2 tables
 - [architecture, external](#architecture-external): 2 pages, 2 tables
 - [chemistry](#chemistry): 2 pages, 3 tables
-- [compliance](#compliance): 4 pages, 6 tables
+- [compliance](#compliance): 5 pages, 9 tables
 - [compliance, internal](#compliance-internal): 7 pages, 8 tables
 - [compliance, external](#compliance-external): 10 pages, 10 tables
 - [computecost](#computecost): 1 page, 2 tables
-- [core](#core): 3 pages, 4 tables
+- [core](#core): 6 pages, 18 tables
 - [licensing](#licensing): 5 pages, 9 tables
 - [reference](#reference): 1 page, 2 tables
 - [security](#security): 5 pages, 10 tables
-- [study](#study): 10 pages, 17 tables
+- [study](#study): 13 pages, 33 tables
 
-80 tables on 54 pages.
+113 tables on 61 pages.
 
 ## 3. Tables by page
 
@@ -125,6 +125,14 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0063.1](../compliance/CTMS-DOC-0063_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 8 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
 | [0063.2](../compliance/CTMS-DOC-0063_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
+
+#### [CTMS-DOC-0068 Rules Manager: rules a machine applies and a person reads](../compliance/CTMS-DOC-0068_rules_manager.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0068.1](../compliance/CTMS-DOC-0068_rules_manager.md#4-how-the-first-rules-can-be-enforced) | Enforcement of the Subjects Manager rules | How the first rules can be enforced | 8 rows, 4 columns | For each rule of CTMS-DOC-0067, whether a machine decides it, the design of the platform guarantees it, or a person must attest to it. |
+| [0068.2](../compliance/CTMS-DOC-0068_rules_manager.md#5-what-the-user-does) | Capabilities | What the user does | 7 rows, 3 columns | The screens and actions of the Rules Manager. |
+| [0068.3](../compliance/CTMS-DOC-0068_rules_manager.md#6-controls) | Controls | Controls | 7 rows, 2 columns | The safeguards on the rules themselves. |
 
 ### compliance, internal
 
@@ -262,6 +270,35 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0059.1](../core/CTMS-DOC-0059_product_scope.md#2-screens-and-capabilities) | Screens and capabilities | Screens and capabilities | 6 rows, 5 columns | Each capability of this area with its reference, what a user can do and its current status. |
 | [0059.2](../core/CTMS-DOC-0059_product_scope.md#3-logic-and-controls) | Logic and controls | Logic and controls | 3 rows, 3 columns | The rules the product applies in this area, which an auditor can test against the running system. |
+
+#### [CTMS-DOC-0069 Diagram Designer: create, version and reuse diagrams](../core/CTMS-DOC-0069_diagram_designer.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0069.1](../core/CTMS-DOC-0069_diagram_designer.md#3-the-drawing-engine) | The drawing engine | The drawing engine | 2 rows, 6 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.2](../core/CTMS-DOC-0069_diagram_designer.md#5-trials-versions-and-control) | Trials, versions and control | Trials, versions and control | 7 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.3](../core/CTMS-DOC-0069_diagram_designer.md#6-records) | Records | Records | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.4](../core/CTMS-DOC-0069_diagram_designer.md#7-joining-the-document-editor) | Joining the document editor | Joining the document editor | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.5](../core/CTMS-DOC-0069_diagram_designer.md#8-export) | Export | Export | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.6](../core/CTMS-DOC-0069_diagram_designer.md#10-delivery-in-phases) | Delivery in phases | Delivery in phases | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0069.7](../core/CTMS-DOC-0069_diagram_designer.md#11-decisions) | Decisions | Decisions | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0071 Manage Menu Order and Controlled Substances](../core/CTMS-DOC-0071_manage_menu.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0071.1](../core/CTMS-DOC-0071_manage_menu.md#2-suggested-menu-three-tiers) | Suggested menu: three tiers | Suggested menu: three tiers | 10 rows, 5 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0071.2](../core/CTMS-DOC-0071_manage_menu.md#3-controlled-substances) | Controlled substances | Controlled substances | 8 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0073 Tooling Manager and document library: proposal](../core/CTMS-DOC-0073_tooling_manager.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0073.1](../core/CTMS-DOC-0073_tooling_manager.md#3-what-the-tooling-manager-defines) | What the tooling manager defines | What the tooling manager defines | 4 rows, 4 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0073.2](../core/CTMS-DOC-0073_tooling_manager.md#4-how-a-document-is-filed) | How a document is filed | How a document is filed | 5 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0073.3](../core/CTMS-DOC-0073_tooling_manager.md#5-folder-picker) | Folder picker | Folder picker | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0073.4](../core/CTMS-DOC-0073_tooling_manager.md#6-phases) | Phases | Phases | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0073.5](../core/CTMS-DOC-0073_tooling_manager.md#7-decisions-needed) | Decisions needed | Decisions needed | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
 
 ### licensing
 
@@ -413,6 +450,37 @@ Every table in the numbered documents and the root standard, grouped by the page
 |---|---|---|---|---|
 | [0066.1](../study/CTMS-DOC-0066_project_plan_options.md#2-react) | React Gantt components | React | 6 rows, 4 columns | The main choices for drawing the plan, with licence and fit. |
 | [0066.2](../study/CTMS-DOC-0066_project_plan_options.md#4-rust) | Rust candidates | Rust | 3 rows, 3 columns | What was found for a Rust scheduling engine. |
+
+#### [CTMS-DOC-0067 Subjects Manager: controls for the sample of a clinical trial](../study/CTMS-DOC-0067_subjects_manager.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0067.1](../study/CTMS-DOC-0067_subjects_manager.md#2-non-negotiable-rules) | Rules | Non-negotiable rules | 8 rows, 3 columns | The rules every control enforces and the subject of the regulation or guideline each addresses. |
+| [0067.2](../study/CTMS-DOC-0067_subjects_manager.md#41-define) | Define | 1 Define | 5 rows, 4 columns | The controls that state who the trial is about. |
+| [0067.3](../study/CTMS-DOC-0067_subjects_manager.md#42-populate) | Populate | 2 Populate | 6 rows, 4 columns | The controls that bring a person from a source to enrolment. |
+| [0067.4](../study/CTMS-DOC-0067_subjects_manager.md#43-communicate) | Communicate | 3 Communicate | 6 rows, 4 columns | The controls for contact with candidates and subjects. |
+| [0067.5](../study/CTMS-DOC-0067_subjects_manager.md#44-organise) | Organise | 4 Organise | 5 rows, 4 columns | The controls for arranging and following the sample. |
+| [0067.6](../study/CTMS-DOC-0067_subjects_manager.md#45-label) | Label | 5 Label | 4 rows, 4 columns | The controls that identify and mark subjects and their materials. |
+| [0067.7](../study/CTMS-DOC-0067_subjects_manager.md#5-who-may-do-what) | Roles | Who may do what | 5 rows, 4 columns | The proposed duties of each role, to be confirmed against trial access security. |
+| [0067.8](../study/CTMS-DOC-0067_subjects_manager.md#82-the-five-areas) | Definition areas | 2 The five areas | 5 rows, 5 columns | What each area defines, an example rule and the data it captures. |
+| [0067.9](../study/CTMS-DOC-0067_subjects_manager.md#85-definitions-as-questionnaires) | How a definition is a questionnaire | 5 Definitions as questionnaires | 6 rows, 3 columns | What each part of a definition becomes. |
+| [0067.10](../study/CTMS-DOC-0067_subjects_manager.md#87-structures-built) | Structures | 7 Structures built | 6 rows, 3 columns | What now exists to hold definitions and receive data. |
+
+#### [CTMS-DOC-0070 Trial Tasks and Project Plan](../study/CTMS-DOC-0070_trial_tasks.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0070.1](../study/CTMS-DOC-0070_trial_tasks.md#2-what-a-task-is) | What a task is | What a task is | 9 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0070.2](../study/CTMS-DOC-0070_trial_tasks.md#7-control) | Control | Control | 4 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+| [0070.3](../study/CTMS-DOC-0070_trial_tasks.md#8-delivery-in-phases) | Delivery in phases | Delivery in phases | 3 rows, 3 columns | EXCEPTION: no description (see doc_audit.py) |
+
+#### [CTMS-DOC-0072 Medical vocabularies and local models for population definitions](../study/CTMS-DOC-0072_medical_vocabulary.md)
+
+| No. | Title | Section | Size | Provides |
+|---|---|---|---|---|
+| [0072.1](../study/CTMS-DOC-0072_medical_vocabulary.md#3-held-now) | Local models held now | Held now | 4 rows, 4 columns | The local models already on the controlled machine and what each can do for medical terms. |
+| [0072.2](../study/CTMS-DOC-0072_medical_vocabulary.md#4-vocabularies-to-source) | Vocabularies | Vocabularies to source | 9 rows, 4 columns | Each vocabulary, the definition area it serves and the licence position to confirm. |
+| [0072.3](../study/CTMS-DOC-0072_medical_vocabulary.md#5-further-local-models-to-try) | Candidate models | Further local models to try | 6 rows, 4 columns | Models that could be run locally to find and code medical terms, with the licence concern for each. |
 
 ## 4. Maintenance
 

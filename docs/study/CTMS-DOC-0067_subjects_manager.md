@@ -59,11 +59,11 @@ Sponsor-side users address a message to codes or a cohort. The identity side res
 
 | No. | Control | What the user does | Safeguard |
 | --- | --- | --- | --- |
-| D1 | Population builder | States target, accessible population and sampling frame, and who is left out | Gaps must be recorded |
-| D2 | Criteria builder | Writes inclusion and exclusion criteria as testable rules, versioned with the protocol; each yields a screening question | Block: untestable or contradictory criterion |
-| D3 | Group and sample plan | Extends the existing participant groups with allocation, strata, expected screen failure and loss, and the basis of each number | Warn: shortfall against source capacity |
-| D4 | Vulnerability safeguards | Declares minors, adults unable to consent, pregnancy and breastfeeding, dependent or emergency settings | Block: group opened without its consent route (legal representative, assent, witness) and justification |
-| D5 | Representation plan | Sets intended spread by age band, sex and other justified factors | Warn: unjustified exclusion or drift from plan |
+| 1 | Population builder | States target, accessible population and sampling frame, and who is left out | Gaps must be recorded |
+| 2 | Criteria builder | Writes inclusion and exclusion criteria as testable rules, versioned with the protocol; each yields a screening question | Block: untestable or contradictory criterion |
+| 3 | Group and sample plan | Extends the existing participant groups with allocation, strata, expected screen failure and loss, and the basis of each number | Warn: shortfall against source capacity |
+| 4 | Vulnerability safeguards | Declares minors, adults unable to consent, pregnancy and breastfeeding, dependent or emergency settings | Block: group opened without its consent route (legal representative, assent, witness) and justification |
+| 5 | Representation plan | Sets intended spread by age band, sex and other justified factors | Warn: unjustified exclusion or drift from plan |
 
 ### 4.2 Populate
 
@@ -73,12 +73,12 @@ Sponsor-side users address a message to codes or a cohort. The identity side res
 
 | No. | Control | What the user does | Safeguard |
 | --- | --- | --- | --- |
-| P1 | Recruitment sources | Registers each source, its lawful basis and approved material | Block: unapproved source |
-| P2 | Candidate intake and screening log | Adds one at a time or imports a site file, with a preview | Only the minimum data before consent; unused candidates are erased on schedule |
-| P3 | Duplicate and co-enrolment check | Reviews likely repeats within the identity store | A person decides; no silent merge |
-| P4 | Consent record | Records version, language, signatories, date and time, copy given, optional parts, re-consent | Rule 1 |
-| P5 | Eligibility assessment | Answers each criterion with evidence | Investigator signs; rule 3 |
-| P6 | Enrolment and randomisation hand-off | Enrols, then requests allocation | Block unless P4 and P5 are complete |
+| 1 | Recruitment sources | Registers each source, its lawful basis and approved material | Block: unapproved source |
+| 2 | Candidate intake and screening log | Adds one at a time or imports a site file, with a preview | Only the minimum data before consent; unused candidates are erased on schedule |
+| 3 | Duplicate and co-enrolment check | Reviews likely repeats within the identity store | A person decides; no silent merge |
+| 4 | Consent record | Records version, language, signatories, date and time, copy given, optional parts, re-consent | Rule 1 |
+| 5 | Eligibility assessment | Answers each criterion with evidence | Investigator signs; rule 3 |
+| 6 | Enrolment and randomisation hand-off | Enrols, then requests allocation | Block unless P4 and P5 are complete |
 
 ### 4.3 Communicate
 
@@ -88,12 +88,12 @@ Sponsor-side users address a message to codes or a cohort. The identity side res
 
 | No. | Control | What the user does | Safeguard |
 | --- | --- | --- | --- |
-| C1 | Approved message library | Keeps invitations, reminders and notices by version and language, with approval evidence | Rule 4; fields limited to an approved list |
-| C2 | Contact permissions | Records channel, times, language, accessibility needs and who may be contacted | Block: contact outside permission |
-| C3 | Send and schedule | Chooses a cohort, previews, sends; reminders follow the visit schedule | One recipient per message; no health detail in subject lines or text messages; frequency cap against pressure |
-| C4 | Replies and safety triage | Reads and answers replies | Every reply reaches a named site person; a possible adverse event starts the safety clock only after their assessment, timed from receipt |
-| C5 | New safety information and re-consent | Targets everyone affected and tracks acknowledgement | Open items stay visible until closed |
-| C6 | Results to participants | Sends the approved lay summary | Honours the choice not to be told |
+| 1 | Approved message library | Keeps invitations, reminders and notices by version and language, with approval evidence | Rule 4; fields limited to an approved list |
+| 2 | Contact permissions | Records channel, times, language, accessibility needs and who may be contacted | Block: contact outside permission |
+| 3 | Send and schedule | Chooses a cohort, previews, sends; reminders follow the visit schedule | One recipient per message; no health detail in subject lines or text messages; frequency cap against pressure |
+| 4 | Replies and safety triage | Reads and answers replies | Every reply reaches a named site person; a possible adverse event starts the safety clock only after their assessment, timed from receipt |
+| 5 | New safety information and re-consent | Targets everyone affected and tracks acknowledgement | Open items stay visible until closed |
+| 6 | Results to participants | Sends the approved lay summary | Honours the choice not to be told |
 
 ### 4.4 Organise
 
@@ -103,11 +103,11 @@ Sponsor-side users address a message to codes or a cohort. The identity side res
 
 | No. | Control | What the user does | Safeguard |
 | --- | --- | --- | --- |
-| O1 | Subject board | Lists, filters and expands subjects using the existing slide out row control | A site sees only its own subjects |
-| O2 | Status life cycle | Moves a subject through the states in Figure 0067.2 | Only permitted moves; reason where required |
-| O3 | Cohorts and strata | Builds saved or fixed cohorts | Frozen cohorts are versioned; rule 6 |
-| O4 | Recruitment funnel | Sees planned against actual: approached, consented, screened, enrolled, completed | Small counts suppressed outside the site |
-| O5 | Withdrawal and retention | Records scope: treatment, follow-up, optional parts, samples, further data use; sets retention dates | Rule 5; lawful retention is explained, not hidden |
+| 1 | Subject board | Lists, filters and expands subjects using the existing slide out row control | A site sees only its own subjects |
+| 2 | Status life cycle | Moves a subject through the states in Figure 0067.2 | Only permitted moves; reason where required |
+| 3 | Cohorts and strata | Builds saved or fixed cohorts | Frozen cohorts are versioned; rule 6 |
+| 4 | Recruitment funnel | Sees planned against actual: approached, consented, screened, enrolled, completed | Small counts suppressed outside the site |
+| 5 | Withdrawal and retention | Records scope: treatment, follow-up, optional parts, samples, further data use; sets retention dates | Rule 5; lawful retention is explained, not hidden |
 
 **Figure 0067.2. Subject status**
 
@@ -141,10 +141,10 @@ stateDiagram-v2
 
 | No. | Control | What the user does | Safeguard |
 | --- | --- | --- | --- |
-| L1 | Subject code | Issues codes under the trial naming convention with a check character | No initials or birth date; never changed or reused |
-| L2 | Controlled tags | Applies tags from an approved list with meaning and owner | No free text; sensitivity inherited; rule 6 |
-| L3 | Printed labels and scan codes | Prints for samples, kits, devices and questionnaires | Code, trial, visit and item only; scan verifies the match |
-| L4 | Analysis population flags | Derives screened, safety, intention to treat and per protocol sets from written rules | Rules fixed and sets locked before unblinding |
+| 1 | Subject code | Issues codes under the trial naming convention with a check character | No initials or birth date; never changed or reused |
+| 2 | Controlled tags | Applies tags from an approved list with meaning and owner | No free text; sensitivity inherited; rule 6 |
+| 3 | Printed labels and scan codes | Prints for samples, kits, devices and questionnaires | Code, trial, visit and item only; scan verifies the match |
+| 4 | Analysis population flags | Derives screened, safety, intention to treat and per protocol sets from written rules | Rules fixed and sets locked before unblinding |
 
 ## 5. Who may do what
 

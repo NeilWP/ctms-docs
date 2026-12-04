@@ -19,14 +19,14 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 
 - [architecture, internal](#architecture-internal): 2 pages, 5 diagrams
 - [architecture, external](#architecture-external): 2 pages, 5 diagrams
-- [compliance](#compliance): 1 page, 1 diagram
+- [compliance](#compliance): 2 pages, 3 diagrams
 - [compliance, external](#compliance-external): 10 pages, 10 diagrams
 - [core](#core): 1 page, 1 diagram
 - [reference](#reference): 1 page, 1 diagram
 - [security](#security): 2 pages, 5 diagrams
-- [study](#study): 2 pages, 2 diagrams
+- [study](#study): 3 pages, 5 diagrams
 
-30 diagrams on 21 pages.
+35 diagrams on 23 pages.
 
 ## 3. Diagrams by page
 
@@ -71,6 +71,13 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 | No. | Title | Section | Type | Provides |
 |---|---|---|---|---|
 | [0027.1](../compliance/CTMS-DOC-0027_compliance_register.md#4-how-the-halves-connect) | How the halves connect | How the halves connect | Flowchart, 20 nodes, 28 links | How each external compliance instrument maps to the internal policies that meet its requirements. |
+
+#### [CTMS-DOC-0068 Rules Manager: rules a machine applies and a person reads](../compliance/CTMS-DOC-0068_rules_manager.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0068.1](../compliance/CTMS-DOC-0068_rules_manager.md#2-one-definition-two-views) | From definition to use | One definition, two views | Flowchart, 7 nodes, 5 links | How one rule definition produces both the readable rule and the enforced decision. |
+| [0068.2](../compliance/CTMS-DOC-0068_rules_manager.md#rules-and-what-they-govern-form-a-graph) | Rule graph | Rules and what they govern form a graph | Flowchart, 4 nodes, 4 links | How rules connect to the functions they govern, one rule to many functions and one function to many rules. |
 
 ### compliance, external
 
@@ -180,6 +187,14 @@ Every diagram in the numbered documents and the root standard, grouped by the pa
 | No. | Title | Section | Type | Provides |
 |---|---|---|---|---|
 | [0060.1](../study/CTMS-DOC-0060_product_scope.md#4-hypothesis-version-life-cycle) | Hypothesis version life cycle | Hypothesis version life cycle | State diagram, 1 nodes, 6 links | How a hypothesis moves from draft to working version and on through amendments, with the version number given at each step. |
+
+#### [CTMS-DOC-0067 Subjects Manager: controls for the sample of a clinical trial](../study/CTMS-DOC-0067_subjects_manager.md)
+
+| No. | Title | Section | Type | Provides |
+|---|---|---|---|---|
+| [0067.1](../study/CTMS-DOC-0067_subjects_manager.md#3-three-separated-stores) | Separation | Three separated stores | Flowchart, 3 nodes, 2 links | Which store holds what, and the only link between them. |
+| [0067.2](../study/CTMS-DOC-0067_subjects_manager.md#44-organise) | Subject status | 4 Organise | Diagram, 1 nodes, 16 links | The states a person passes through and the permitted moves. |
+| [0067.3](../study/CTMS-DOC-0067_subjects_manager.md#83-population-and-subsets) | Population and subsets | 3 Population and subsets | Flowchart, 4 nodes, 3 links | How the whole trial population and its sub-projects relate to the rules. |
 
 ## 4. Maintenance
 
