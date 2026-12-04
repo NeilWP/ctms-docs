@@ -138,7 +138,7 @@ One view serves one trial and one test. A view never holds rows of another trial
 | 1 | Browser, through the gateway | Asks the Node API to run a test for a trial. |
 | 2 | Node API | Checks the person's right to the trial and that the test and its data bindings are approved, makes the view if it does not exist, records the run. |
 | 3 | Gateway | Calls the run function with the run number, trial, test and view name issued by the Node API. No values are sent. |
-| 4 | Run function | Confirms the view name belongs to that trial and test, reads the view, works the test and returns the results with the rules fingerprint. |
+| 4 | Run function | Confirms the view name belongs to that trial and test, reads the view, keeps an export of what it read (section 10.7), works the test and returns the results with the rules fingerprint. |
 | 5 | Node API | Records the outcome and the usage. |
 
 The Ubuntu fallback of section 9.1 reads the same views.
@@ -177,3 +177,29 @@ A view is not removed. A new binding version replaces its definition and the reg
 ### 10.6 To confirm before building
 
 The host of the web SQL Server must allow the schema, the login and its connection from AWS; this has not been checked. Views made while the system runs cannot each be created by the register tool, so the standard needs an entry that registers the generator and treats the view register as the list of views.
+
+### 10.7 Export of the data used
+
+Each run keeps a copy of exactly what the function read, so a result can later be checked against its data.
+
+One private bucket holds the exports. Each run has its own folder:
+
+`trial-<trial>_<trial name>/phase-<phase>/test-<test>/iteration-<number>/`
+
+| File | Content |
+| --- | --- |
+| data.json | The rows read from the view. |
+| schema.json | A JSON Schema describing data.json. |
+| results.json | The results returned. |
+| manifest.json | Trial, phase, test, iteration, run number, view name, binding version, time, person who asked, rules fingerprint and the fingerprint of every other file. |
+
+| Rule | Meaning |
+| --- | --- |
+| Iteration | Numbered by the Node API for each trial, phase and test. A repeated run is a new iteration. |
+| No overwriting | A file already written is never replaced. The function may add files and may not delete them. Versioning is on. |
+| One bucket | The folders identify trial, phase, test and iteration. A bucket for each would run into the AWS limit on buckets. |
+| Separate from working copies | The 7-day expiry of section 9.3 does not apply here. |
+| Failure | If the export cannot be written, the run is reported as failed and no result is given. |
+
+To decide before building: how long exports are kept; whether they are locked against any removal, which would also prevent removal after a withdrawal of consent; and how an answer is assigned to a phase, since answers do not yet record one.
+
