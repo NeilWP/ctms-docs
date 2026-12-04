@@ -62,3 +62,21 @@ Checks that need a record for each subject (one row for each subject, the same s
 Rules are YAML, requests and rule copies JSON, documents Markdown, and the checker and calculator JavaScript. No Spark. P-values will need an open source JavaScript statistics library, to be entered in the licence register and tested against published reference values. ANCOVA, mixed models and ordinal regression fitting remain exported package code.
 
 **Proposed amendment to the scripting decision (CTMS-DOC-0002), for approval:** JavaScript may also hold rules shared by the browser, the Node API and Node Lambdas; Python remains for the register tool, data jobs and machine learning.
+
+## 8. Candidate tests and probability tools (proposed, not approved)
+
+Agreed in discussion: add probabilities and Monte Carlo simulation (with a recorded seed, so a run can be repeated). Black-Scholes is left out.
+
+| Batch | Area | Candidates | Runs in JavaScript |
+| --- | --- | --- | --- |
+| 1 | Probability | Normal, t, chi-square, F, binomial and Poisson distributions; Bayes' rule; p-values for the present tests | Yes, with the statistics library |
+| 1 | Proportions and risk | One and two proportion tests, exact binomial, McNemar, risk difference, relative risk, number needed to treat | Yes |
+| 1 | Means and ranks | One sample t, one-way ANOVA, Wilcoxon signed-rank, Friedman | Yes |
+| 1 | Diagnostics and agreement | Sensitivity, specificity, predictive values, Cohen's kappa, Bland-Altman, Cronbach's alpha | Yes |
+| 2 | Design | Sample size and power, equivalence and non-inferiority, Bonferroni, Holm and Hochberg corrections | Yes |
+| 2 | Simulation | Monte Carlo power, probability of success, bootstrap intervals, permutation tests | Yes; large runs need the Lambda |
+| 2 | Association and assumptions | Pearson and Spearman correlation, simple linear regression, Levene, Shapiro-Wilk | Yes; to be validated with care |
+| 3 | Survival | Kaplan-Meier, log-rank, incidence rate ratio | Yes |
+| 3 | Models | Cox, logistic and mixed models, ANCOVA | No: exported package code |
+
+Each added test needs its formula, test rule, test cases against published reference values and a biostatistician's review.
