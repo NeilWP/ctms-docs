@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0069
 title: "Diagram Designer: create, version and reuse diagrams"
 doc_type: design
 channel: core
-version: "0.1"
+version: "0.2"
 status: DRAFT
 owner: SITE_ADMIN
 created: 2026-12-04
@@ -23,44 +23,52 @@ People create flow, sequence and other diagrams, save and version them, export t
 - Add steps, participants, messages and links from forms, without learning the notation.
 - Save a draft, approve a version, and start a new version from any earlier one.
 - Compare two versions as pictures and as text.
-- Export as SVG, PNG or source text, or copy the picture.
+- Export as Word, RTF, OpenDocument, SVG, PNG or source text, or copy the picture.
+- Associate a diagram with more than one trial, each trial holding its own version.
 - See which documents use each version.
 
 ## 3. The drawing engine
 
 The open source library Mermaid (MIT licence) draws diagrams in the visitor's browser. Hosting serves static files, as today. A diagram is stored as text, so it can be compared, searched and reviewed.
 
-**The limit to accept:** Mermaid lays diagrams out itself. A user cannot drag a box to a chosen position.
+**Agreed:** Mermaid lays diagrams out itself. A user cannot drag a box to a chosen position.
 
 | Option | Drag and position | Sequence diagrams | Stored as text | Verdict |
 | --- | --- | --- | --- | --- |
-| Mermaid with forms | No | Yes | Yes | Recommended |
+| Mermaid with forms | No | Yes | Yes | Agreed |
 | A drag canvas such as React Flow | Yes | No, to be built | No | Possible later for flowcharts only |
 
 ## 4. Screens
 
 One component, used two ways: on its own page, like the molecule designer, and inside another screen.
 
-- **Diagram Library**: search by title, type, tag, owner and status; cards with a preview.
+- **Diagram Library**: search by trial, title, type, tag, owner and status; cards with a preview.
 - **Designer**: forms and source on one side, picture on the other with zoom and fit; on a phone, one under the other.
 - **History**: versions, who, when, why, comparison and where used.
 
-## 5. Versions and control
+## 5. Trials, versions and control
+
+A diagram is always used as a trial's own version. One diagram can be associated with many trials; adding a trial copies a chosen version, and later changes in one trial do not touch the others.
 
 | Rule | Effect |
 | --- | --- |
+| Each trial has its own run of versions | The history shows which trial and version each was copied from |
 | A draft can be changed by its authors | Each save is recorded |
-| An approved version never changes | A change creates the next version |
+| The author may approve their own diagram | Independent review happens when the document containing it is approved |
+| An approved version never changes | A change creates the next version for that trial |
 | A new version needs a reason | The reason shows in history |
-| A document holds one named version | It does not change until someone chooses to update it |
+| A document holds one named version of its own trial | It does not change until someone chooses to update it |
 | Nothing is deleted | A diagram is withdrawn and stays readable where used |
+
+Document approval by a second person, to the regulatory standard, is a later design.
 
 ## 6. Records
 
 | Record | Holds |
 | --- | --- |
 | Diagram | Code, title, type, owner, tags, withdrawn state |
-| Diagram version | Number, source text, status, reason, author, time |
+| Trial diagram | The link between a diagram and a trial, and the version it was copied from |
+| Diagram version | Trial diagram, number, source text, status, reason, author, approval, time |
 | Diagram use | Which document holds which version |
 
 Objects are created through the register tooling and fully described. Writing goes through stored procedures behind the Node API.
@@ -76,25 +84,41 @@ Objects are created through the register tooling and fully described. Writing go
 
 The document editor can then offer "Insert diagram", "Edit diagram" and "Update to newest version".
 
-## 8. Safety
+## 8. Export
+
+Exports are made in the browser. Each carries the title, trial, version, status and date.
+
+| Format | Opens in |
+| --- | --- |
+| Word (docx) | Microsoft Word, Apple Pages, LibreOffice |
+| RTF | Word, Apple TextEdit, LibreOffice |
+| OpenDocument (odt) | OpenOffice, LibreOffice, Word |
+| SVG and PNG | Pictures for any other use |
+| Source text | The diagram notation |
+
+Inside a document file the diagram is a picture; it is edited in the designer. A version not yet approved is marked as a draft on the export.
+
+## 9. Safety
 
 - Diagrams are drawn in strict mode, so source text cannot run script or add active links.
-- No diagram is sent to an outside drawing service.
+- No diagram is sent to an outside drawing or conversion service.
 - The library loads only on pages that show a diagram, so other pages stay as fast.
 - Exports use plain text labels so pictures open correctly in office documents.
 - A diagram must not carry subject identity.
 
-## 9. Delivery in phases
+## 10. Delivery in phases
 
 | Phase | Delivers |
 | --- | --- |
-| 1 | Designer page, flowchart and sequence, live picture, save, versions, export |
-| 2 | Forms for adding items, other diagram types, comparison, approval |
+| 1 | Designer page, flowchart and sequence, live picture, trial versions, author approval, all exports |
+| 2 | Forms for adding items, other diagram types, comparison |
 | 3 | Embedding and "where used", with the document editor |
 
-## 10. Decisions needed
+## 11. Decisions
 
-1. Accept automatic layout, with no dragging of boxes?
-2. Who may approve a version: the author, or a second person?
-3. Is the library site wide, or also split by trial?
-4. Is export to Word needed in phase 1, beyond SVG and PNG?
+| Question | Decision |
+| --- | --- |
+| Layout | Automatic; no dragging |
+| Approval | The author approves; independent review comes with document approval |
+| Scope | Trial specific versions; one diagram can serve many trials |
+| Export | Word, RTF and OpenDocument, as well as pictures and source |
