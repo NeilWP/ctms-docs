@@ -3,7 +3,7 @@ doc_id: CTMS-DOC-0068
 title: "Rules Manager: rules a machine applies and a person reads"
 doc_type: design
 channel: compliance
-version: "0.1"
+version: "0.2"
 status: DRAFT
 owner: TRIAL_ADMIN
 created: 2026-12-04
@@ -14,7 +14,7 @@ migrated_from: ""
 
 ## 1. Purpose and status
 
-The Rules Manager holds each rule once, in a form a machine applies and a person reads. **Proposal only: nothing is built.** Its first rules are those of the Subjects Manager (CTMS-DOC-0067, section 2).
+The Rules Manager holds each rule once, in a form a machine applies and a person reads. It serves the whole site: a rule may govern one function or many. **Built for release check; not yet released. No governed function exists yet to enforce a rule.** Its first rules are those of the Subjects Manager (CTMS-DOC-0067, section 2).
 
 ## 2. One definition, two views
 
@@ -31,6 +31,22 @@ flowchart LR
   A --> H["Readable rule, generated"]
   A --> E["Rule engine decides"]
   E --> L["Decision log"]
+```
+
+### Rules and what they govern form a graph
+
+A rule is a node, a governed function is a node, and an assignment is an edge between them. An edge records who assigned it, when and why. Removing an assignment closes the edge; it is never deleted.
+
+**Figure 0068.2. Rule graph**
+
+*Provides: How rules connect to the functions they govern, one rule to many functions and one function to many rules.*
+
+```mermaid
+flowchart LR
+  R1(("SUB-001 Consent first")) -- governs --> F1["Consent record"]
+  R1 -- governs --> F2["Eligibility assessment"]
+  R7(("SUB-007 Full audit")) -- governs --> F1
+  R7 -- governs --> F2
 ```
 
 ## 3. Example
@@ -119,8 +135,12 @@ Not every rule can be decided by a formula, and the Rules Manager says which is 
 | 6 | The server decides; the screen only explains |
 | 7 | Artificial intelligence may draft a rule but never approves or decides one |
 
-## 7. Decisions needed
+## 7. Audit evidence
 
-1. Who authors and who approves rules (proposed: TRIAL_ADMIN authors, TRIAL_MANAGER approves, SITE_ADMIN owns core rules).
-2. Whether rules cover only subjects first (recommended) or every channel.
+Every save, approval, retirement, assignment and removal is added to a history in which each entry carries a fingerprint of the one before. A check reports altered entries, versions or assignments. Removal of the newest entries can be detected only if the latest fingerprint is also kept outside the system; a person with full control of the database is not otherwise prevented.
+
+## 8. Decisions needed
+
+1. Naming the second Rule Manager: the author of a rule cannot approve it.
+2. Where the latest history fingerprint is kept outside the system.
 3. Review of each rule against its sources by a regulatory adviser.
