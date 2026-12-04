@@ -12,8 +12,6 @@ migrated_from: ""
 
 # Subjects Manager: controls for the sample of a clinical trial
 
-# Subjects Manager: controls for the sample of a clinical trial
-
 ## 1. Purpose and status
 
 The Subjects Manager lets a trial team define, populate, communicate with, organise and label the people in a clinical trial. This is a proposal: **every capability here is Planned. Nothing is built.** It extends the subject register design (CTMS-DOC-0008), the subject schedule design (CTMS-DOC-0009) and trial access security (CTMS-DOC-0013).
